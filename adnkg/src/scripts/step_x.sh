@@ -15,7 +15,6 @@ echo "Direct entity deduplication evaluation"
 echo "Run ID: ${RUN_ID}"
 echo "=========================================================="
 
-"${PYTHON}" "${SRC_ROOT}/reproduce/prepare_entity_dedup_gold.py"
 "${PYTHON}" "${SRC_ROOT}/reproduce/run_entity_dedup_eval.py" \
     --run-id "${RUN_ID}" \
     --output-dir "${OUTPUT_DIR}" \

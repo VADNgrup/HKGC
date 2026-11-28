@@ -11,9 +11,12 @@ load_dotenv(Path(__file__).with_name(".env"), override=False)
 
 
 
-LLM_ENDPOINT = os.getenv("QNA_EVAL_ENDPOINT", "http://localhost:11434/v1/chat/completions")
-LLM_API_KEY = os.getenv("QNA_EVAL_API_KEY", "ollama")
-MODEL_NAME = os.getenv("QNA_EVAL_MODEL", "qwen3.5:9b")
+LLM_ENDPOINT = os.getenv(
+    "QNA_EVAL_ENDPOINT",
+    "https://brilliant-fridge-comp-conditional.trycloudflare.com/v1/chat/completions",
+)
+LLM_API_KEY = os.getenv("QNA_EVAL_API_KEY", "")
+MODEL_NAME = os.getenv("QNA_EVAL_MODEL", "/model")
 
 def evaluate_response(question, gold, rag):
     prompt = f"""You are an expert judge evaluating a Question Answering system.
@@ -30,8 +33,9 @@ System Response: {rag}"""
 
     headers = {
         "Content-Type": "application/json",
-        "Authorization": f"Bearer {LLM_API_KEY}",
     }
+    if LLM_API_KEY:
+        headers["Authorization"] = f"Bearer {LLM_API_KEY}"
     data = {
         "model": MODEL_NAME,
         "messages": [

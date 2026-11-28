@@ -22,14 +22,13 @@ From this directory, in Bash:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-entity-dedup.txt
+python -m pip install -r requirements.txt
 cp -n src/.env.example src/.env
-ollama pull qwen3.5:9b
 ollama pull qwen3-embedding:latest
 bash ./src/scripts/step_x.sh
 ```
 
-Set `LLM_HOST` in `src/.env` to the Ollama host. The example uses `http://localhost:11434`, Qwen3.5 9B, and a 4096-dimensional `qwen3-embedding` model. Set `RUN_ID` to preserve a distinct run directory; existing directories are never overwritten.
+Chat completion uses the OpenAI-compatible Qwen 4B endpoint in `src/.env`: `LLM_BASE_URL` points to the `/v1` endpoint, `LLM_MODEL` is `/model`, and `LLM_API_KEY` may remain empty. Set `LLM_BASE_URL` to the current service URL if the tunnel changes. Ollama is used only for embeddings through `EMBED_HOST` and `EMBED_MODEL` (4096 dimensions). The experiment runner reads the existing `dataset/entities_gold.json`; it does not regenerate or overwrite the reviewed gold. Set `RUN_ID` to preserve a distinct run directory; existing directories are never overwritten.
 
 ### Outputs
 

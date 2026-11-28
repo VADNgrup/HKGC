@@ -387,6 +387,91 @@ async def _merge_edges_then_upsert(
     return edge_data
 
 
+def _build_extraction_checkpoint_fingerprint(global_config: dict) -> dict:
+    """Build a JSON-serializable config fingerprint for extraction checkpoints."""
+    return {
+        "llm_model_name": str(global_config.get("llm_model_name", "")),
+        "use_minirag_prompt": bool(global_config.get("use_minirag_prompt", False)),
+        "entity_extract_max_gleaning": int(
+            global_config.get("entity_extract_max_gleaning", 1)
+        ),
+        "temperature": (global_config.get("llm_model_kwargs") or {}).get("temperature"),
+    }
+
+
+def _serialize_chunk_extraction(
+    chunk_key: str,
+    maybe_nodes: dict,
+    maybe_edges: dict,
+    fingerprint: dict,
+) -> dict:
+    """Convert a single chunk's extracted nodes and tuple-keyed edges into JSON-safe dict."""
+    return {
+        "chunk_key": chunk_key,
+        "fingerprint": fingerprint,
+        "nodes": maybe_nodes,
+        "edges": [
+            {"src_id": k[0], "tgt_id": k[1], "records": v}
+            for k, v in maybe_edges.items()
+        ],
+    }
+
+
+def _deserialize_chunk_extraction(record: dict) -> tuple[dict, dict]:
+    """Reconstruct (maybe_nodes, maybe_edges) from a serialized checkpoint record."""
+    maybe_nodes = record.get("nodes", {})
+    maybe_edges = {
+        (item["src_id"], item["tgt_id"]): item["records"]
+        for item in record.get("edges", [])
+    }
+    return maybe_nodes, maybe_edges
+
+
+def _load_extraction_checkpoint(
+    checkpoint_path: str,
+    expected_fingerprint: dict,
+) -> tuple[dict[str, tuple[dict, dict]], int]:
+    """Load matching chunk extractions from a JSONL checkpoint file."""
+    if not os.path.isfile(checkpoint_path):
+        return {}, 0
+
+    loaded: dict[str, tuple[dict, dict]] = {}
+    skipped_mismatch = 0
+    with open(checkpoint_path, "r", encoding="utf-8") as f:
+        for line_number, raw_line in enumerate(f, start=1):
+            line = raw_line.strip()
+            if not line:
+                continue
+            try:
+                record = json.loads(line)
+                if not isinstance(record, dict):
+                    raise TypeError("Checkpoint record must be a JSON object")
+                chunk_key = record["chunk_key"]
+                fingerprint = record.get("fingerprint")
+                if fingerprint != expected_fingerprint:
+                    skipped_mismatch += 1
+                    continue
+                loaded[chunk_key] = _deserialize_chunk_extraction(record)
+            except (json.JSONDecodeError, KeyError, TypeError) as exc:
+                logger.warning(
+                    "Skipping invalid extraction checkpoint line %s in %s: %s",
+                    line_number,
+                    checkpoint_path,
+                    exc,
+                )
+    return loaded, skipped_mismatch
+
+
+def _append_extraction_checkpoint(checkpoint_path: str, record: dict) -> None:
+    """Append one completed chunk extraction record to the JSONL checkpoint and flush."""
+    parent_dir = os.path.dirname(checkpoint_path)
+    if parent_dir:
+        os.makedirs(parent_dir, exist_ok=True)
+    with open(checkpoint_path, "a", encoding="utf-8") as f:
+        f.write(json.dumps(record, ensure_ascii=False) + "\n")
+        f.flush()
+
+
 async def extract_entities(
     chunks: dict[str, TextChunkSchema],
     knowledge_graph_inst: BaseGraphStorage,
@@ -426,21 +511,61 @@ async def extract_entities(
 
     if_loop_prompt = target_prompts["entiti_if_loop_extraction"]
 
+    enable_checkpoint = bool(global_config.get("enable_extraction_checkpoint", True))
+    checkpoint_path = global_config.get("extraction_checkpoint_path")
+    if enable_checkpoint and not checkpoint_path and global_config.get("working_dir"):
+        checkpoint_path = os.path.join(
+            global_config["working_dir"], "extract_checkpoint.jsonl"
+        )
+    checkpoint_fingerprint = _build_extraction_checkpoint_fingerprint(global_config)
+    cached_extractions: dict[str, tuple[dict, dict]] = {}
+    if enable_checkpoint and checkpoint_path:
+        cached_extractions, skipped_mismatch = _load_extraction_checkpoint(
+            checkpoint_path, checkpoint_fingerprint
+        )
+        if skipped_mismatch:
+            logger.warning(
+                "Ignored %s checkpoint entries in %s due to mismatched LLM/prompt/temperature config.",
+                skipped_mismatch,
+                checkpoint_path,
+            )
+
     already_processed = 0
     already_entities = 0
     already_relations = 0
+    llm_requests_started = 0
 
     async def _call_llm(prompt: str, chunk_key: str, history_messages=None):
+        nonlocal llm_requests_started
         attempts = 0
         while True:
             try:
+                llm_requests_started += 1
+                request_number = llm_requests_started
+                logger.debug(
+                    "LLM request %s started for chunk %s",
+                    request_number,
+                    chunk_key,
+                )
                 with _suppress_httpx_logs():
                     if history_messages is not None:
-                        return await use_llm_func(
+                        result = await use_llm_func(
                             prompt, history_messages=history_messages
                         )
-                    return await use_llm_func(prompt)
-            except (APITimeoutError, APIConnectionError, RateLimitError) as exc:
+                    else:
+                        result = await use_llm_func(prompt)
+                logger.debug(
+                    "LLM request %s completed for chunk %s",
+                    request_number,
+                    chunk_key,
+                )
+                return result
+            except (
+                APITimeoutError,
+                APIConnectionError,
+                RateLimitError,
+                json.JSONDecodeError,
+            ) as exc:
                 attempts += 1
                 if attempts > retry_max:
                     if skip_on_error:
@@ -471,14 +596,16 @@ async def extract_entities(
         hint_prompt = entity_extract_prompt.format(**context_base, input_text=content)
         final_result = await _call_llm(hint_prompt, chunk_key)
         if final_result is None:
-            return {}, {}
+            return {}, {}, False
 
+        extraction_complete = True
         history = pack_user_ass_to_openai_messages(hint_prompt, final_result)
         for now_glean_index in range(entity_extract_max_gleaning):
             glean_result = await _call_llm(
                 continue_prompt, chunk_key, history_messages=history
             )
             if glean_result is None:
+                extraction_complete = False
                 break
 
             history += pack_user_ass_to_openai_messages(continue_prompt, glean_result)
@@ -490,6 +617,7 @@ async def extract_entities(
                 if_loop_prompt, chunk_key, history_messages=history
             )
             if if_loop_result is None:
+                extraction_complete = False
                 break
             if_loop_result = str(if_loop_result)
             if_loop_result = if_loop_result.strip().strip('"').strip("'").lower()
@@ -528,25 +656,93 @@ async def extract_entities(
         already_processed += 1
         already_entities += len(maybe_nodes)
         already_relations += len(maybe_edges)
-        now_ticks = PROMPTS["process_tickers"][
-            already_processed % len(PROMPTS["process_tickers"])
-        ]
-        print(
-            f"{now_ticks} Processed {already_processed} chunks, {already_entities} entities(duplicated), {already_relations} relations(duplicated)\r",
-            end="",
-            flush=False,
-        )
-        return dict(maybe_nodes), dict(maybe_edges)
+        return dict(maybe_nodes), dict(maybe_edges), extraction_complete
 
     # use_llm_func is wrapped in ascynio.Semaphore, limiting max_async callings
     # use_llm_func is wrapped in ascynio.Semaphore, limiting max_async callings
     print(f"Starting entity and relationship extraction on {len(ordered_chunks)} chunks...")
-    
-    # 1. Parallel raw entity/relation extraction via LLM
-    results = await asyncio.gather(
-        *[_process_single_content(c) for c in ordered_chunks], return_exceptions=True
-    )
-    print()  # clear progress/status info
+
+    results = [None] * len(ordered_chunks)
+    pending_items = []
+    cached_count = 0
+    for index, chunk_item in enumerate(ordered_chunks):
+        chunk_key = chunk_item[0]
+        if chunk_key in cached_extractions:
+            m_nodes, m_edges = cached_extractions[chunk_key]
+            results[index] = (m_nodes, m_edges)
+            already_processed += 1
+            already_entities += len(m_nodes)
+            already_relations += len(m_edges)
+            cached_count += 1
+        else:
+            pending_items.append((index, chunk_item))
+
+    if cached_count > 0:
+        print(
+            f"Loaded {cached_count}/{len(ordered_chunks)} chunks from extraction checkpoint "
+            f"({checkpoint_path}); {len(pending_items)} remaining."
+        )
+
+    # 1. Parallel raw entity/relation extraction via LLM. Preserve input order
+    # for deterministic downstream merging while updating tqdm as chunks finish.
+    async def _process_indexed(index: int, chunk_item):
+        try:
+            m_nodes, m_edges, extraction_complete = await _process_single_content(
+                chunk_item
+            )
+            return index, (m_nodes, m_edges), extraction_complete
+        except Exception as exc:
+            return index, exc, False
+
+    tasks = [
+        asyncio.create_task(_process_indexed(index, chunk_item))
+        for index, chunk_item in pending_items
+    ]
+    failed_tasks = 0
+    with tqdm.tqdm(
+        total=len(ordered_chunks),
+        initial=cached_count,
+        desc="Entity extraction",
+        unit="chunk",
+        dynamic_ncols=True,
+    ) as progress:
+        if cached_count > 0:
+            progress.set_postfix(
+                processed=already_processed,
+                entities=already_entities,
+                relations=already_relations,
+                failed=failed_tasks,
+            )
+        for completed_task in asyncio.as_completed(tasks):
+            index, result, extraction_complete = await completed_task
+            results[index] = result
+            if isinstance(result, Exception):
+                failed_tasks += 1
+                logger.error(
+                    "Entity extraction task failed for chunk %s (%s): %s",
+                    ordered_chunks[index][0],
+                    type(result).__name__,
+                    result,
+                )
+            elif enable_checkpoint and checkpoint_path and extraction_complete:
+                m_nodes, m_edges = result
+                _append_extraction_checkpoint(
+                    checkpoint_path,
+                    _serialize_chunk_extraction(
+                        ordered_chunks[index][0],
+                        m_nodes,
+                        m_edges,
+                        checkpoint_fingerprint,
+                    ),
+                )
+            progress.update(1)
+            progress.set_postfix(
+                processed=already_processed,
+                entities=already_entities,
+                relations=already_relations,
+                failed=failed_tasks,
+            )
+    print()
     print(f"Finished raw LLM entity and relationship extraction. Total processed chunks: {already_processed}")
 
     # 2. KG merging with fuzzy logic
@@ -627,7 +823,12 @@ async def extract_entities(
         print()  # clear the progress bar
         maybe_nodes = defaultdict(list)
         maybe_edges = defaultdict(list)
-        for m_nodes, m_edges in results:
+        for result in results:
+            if isinstance(result, Exception) or not result:
+                continue
+            m_nodes, m_edges = result
+            if not m_nodes and not m_edges:
+                continue
             for k, v in m_nodes.items():
                 maybe_nodes[k].extend(v)
             for k, v in m_edges.items():

@@ -14,7 +14,12 @@ load_dotenv(os.path.join(REPO_ROOT, ".env"), override=False)
 
 
 from minirag import MiniRAG
-from minirag.llm import gpt_4o_mini_complete, hf_embed, ollama_embed, ollama_model_complete
+from minirag.llm import (
+    hf_embed,
+    ollama_embed,
+    ollama_model_complete,
+    openai_complete,
+)
 from minirag.utils import EmbeddingFunc
 from transformers import AutoModel, AutoTokenizer
 
@@ -26,6 +31,9 @@ def get_args():
     parser.add_argument("--llm-provider", type=str, default=os.getenv("LLM_PROVIDER", "ollama"))
     parser.add_argument("--llm-model", type=str, default=os.getenv("LLM_MODEL"))
     parser.add_argument("--llm-host", type=str, default=os.getenv("LLM_HOST", "http://localhost:11434"))
+    parser.add_argument("--llm-base-url", type=str, default=os.getenv("LLM_BASE_URL"))
+    parser.add_argument("--llm-api-key", type=str, default=os.getenv("LLM_API_KEY", ""))
+    parser.add_argument("--emb-host", type=str, default=os.getenv("EMBED_HOST"))
     parser.add_argument("--timeout", type=float, default=float(os.getenv("REQUEST_TIMEOUT", "600.0")))
     parser.add_argument("--emb-provider", type=str, default=os.getenv("EMBED_PROVIDER"))
     parser.add_argument("--emb-model", type=str, default=os.getenv("EMBED_MODEL"))
@@ -78,7 +86,8 @@ if not EMB_MODEL:
         raise ValueError("Missing embedding model. Set EMBED_MODEL in .env or pass --emb-model.")
     EMB_MODEL = EMBEDDING_MODEL
 
-EMB_DIM = int(os.getenv("EMBED_MODEL_DIM", "1024"))
+EMB_DIM = args.emb_dim
+EMBED_HOST = args.emb_host or args.llm_host
 WORKING_DIR = args.workingdir
 DATA_PATH = args.datapath
 QUERY_PATH = args.querypath
@@ -96,9 +105,18 @@ if not os.path.exists(WORKING_DIR):
 if llm_provider == "ollama":
     llm_model_func = ollama_model_complete
     llm_model_kwargs = {"host": llm_host, "timeout": llm_timeout}
+elif llm_provider in {"openai-compatible", "openai_compatible"}:
+    if not args.llm_base_url:
+        raise ValueError("Set LLM_BASE_URL or pass --llm-base-url for the OpenAI-compatible provider.")
+    llm_model_func = openai_complete
+    llm_model_kwargs = {
+        "base_url": args.llm_base_url,
+        "api_key": args.llm_api_key,
+        "timeout": llm_timeout,
+        "temperature": 0,
+    }
 else:
-    llm_model_func = gpt_4o_mini_complete
-    llm_model_kwargs = {}
+    raise ValueError(f"Unsupported LLM provider: {llm_provider}")
 
 if emb_provider == "ollama":
     embedding_func = EmbeddingFunc(
@@ -107,7 +125,7 @@ if emb_provider == "ollama":
         func=lambda texts: ollama_embed(
             texts,
             embed_model=EMB_MODEL,
-            host=llm_host,
+            host=EMBED_HOST,
             timeout=llm_timeout,
         ),
     )

@@ -16,8 +16,8 @@ if [ -f "${REPO_ROOT}/.env" ]; then
 fi
 
 # Default parameters derived from environment or defaults
-LLM_PROVIDER="${LLM_PROVIDER:-ollama}"
-LLM_MODEL="${LLM_MODEL:-qwen3.5:35b}"
+LLM_PROVIDER="${LLM_PROVIDER:-openai-compatible}"
+LLM_MODEL="${LLM_MODEL:-/model}"
 GRAPH_STORAGE="NetworkXStorage" # Default to file-based NetworkXStorage for lightweight execution
 # DATAPATH="${REPO_ROOT}/../dataset/VHis/data"
 # NAME="Vhis-fl-9b"

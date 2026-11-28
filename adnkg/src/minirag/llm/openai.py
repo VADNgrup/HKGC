@@ -78,6 +78,11 @@ import numpy as np
 from typing import Union
 
 
+class GPTKeywordExtractionFormat(BaseModel):
+    high_level_keywords: List[str]
+    low_level_keywords: List[str]
+
+
 @retry(
     stop=stop_after_attempt(3),
     wait=wait_exponential(multiplier=1, min=4, max=10),
@@ -85,11 +90,6 @@ from typing import Union
         (RateLimitError, APIConnectionError, APITimeoutError)
     ),
 )
-
-class GPTKeywordExtractionFormat(BaseModel):
-    high_level_keywords: List[str]
-    low_level_keywords: List[str]
-
 async def openai_complete_if_cache(
     model,
     prompt,
@@ -101,11 +101,15 @@ async def openai_complete_if_cache(
 ) -> str:
     if api_key:
         os.environ["OPENAI_API_KEY"] = api_key
-    if base_url==None:
-        base_url = os.environ["OPENAI_API_BASE"]
-    openai_async_client = (
-        AsyncOpenAI() if base_url is None else AsyncOpenAI(base_url=base_url)
-    )
+    if base_url is None:
+        base_url = os.getenv("OPENAI_API_BASE")
+    if base_url is None:
+        openai_async_client = AsyncOpenAI()
+    else:
+        # OpenAI-compatible local/self-hosted endpoints often do not require a
+        # key, while the OpenAI SDK still requires a non-empty key value.
+        client_api_key = api_key or os.getenv("OPENAI_API_KEY") or "EMPTY"
+        openai_async_client = AsyncOpenAI(base_url=base_url, api_key=client_api_key)
     kwargs.pop("hashing_kv", None)
     kwargs.pop("keyword_extraction", None)
     messages = []

@@ -1,5 +1,6 @@
 from minirag.llm.openai import (
     gpt_4o_mini_complete,
+    openai_complete,
 )
 from minirag.llm.hf import (
     hf_embed,
@@ -14,6 +15,7 @@ from minirag.llm.ollama import (
 
 __all__ = [
     "gpt_4o_mini_complete",
+    "openai_complete",
     "hf_embed",
     "hf_model_complete",
     "ollama_model_if_cache",

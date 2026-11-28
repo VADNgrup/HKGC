@@ -189,6 +189,8 @@ class MiniRAG:
     # entity extraction
     entity_extract_max_gleaning: int = 1
     entity_summary_to_max_tokens: int = 500
+    enable_extraction_checkpoint: bool = True
+    extraction_checkpoint_path: str | None = None
 
     # node embedding
     node_embedding_algorithm: str = "node2vec"
@@ -244,6 +246,11 @@ class MiniRAG:
     fl_mode: str = field(default="simple")
     use_minirag_prompt: bool = False
     fl_min_shared_neighbors: int = 1
+    fl_enable_type_check: bool = True
+    fl_enable_neighborhood: bool = True
+    fl_enable_temporal_guard: bool = True
+    fl_enable_event_desc_guard: bool = True
+    fl_cra_v2: bool = False
 
     def __post_init__(self):
         log_file = os.path.join(self.working_dir, "minirag.log")
@@ -263,7 +270,11 @@ class MiniRAG:
 
         # show config
         global_config = asdict(self)
-        _print_config = ",\n  ".join([f"{k} = {v}" for k, v in global_config.items()])
+        log_config = asdict(self)
+        llm_kwargs_for_log = log_config.get("llm_model_kwargs")
+        if isinstance(llm_kwargs_for_log, dict) and "api_key" in llm_kwargs_for_log:
+            llm_kwargs_for_log["api_key"] = "***" if llm_kwargs_for_log["api_key"] else ""
+        _print_config = ",\n  ".join([f"{k} = {v}" for k, v in log_config.items()])
         logger.debug(f"MiniRAG init with param:\n  {_print_config}\n")
 
         # @TODO: should move all storage setup here to leverage initial start params attached to self.
@@ -427,14 +438,13 @@ class MiniRAG:
         )
 
         # Perform additional entity extraction as per original ainsert logic
+        processed_docs = await self.doc_status.get_docs_by_status(DocStatus.PROCESSED)
         inserting_chunks = {
             compute_mdhash_id(dp["content"], prefix="chunk-"): {
                 **dp,
                 "full_doc_id": doc_id,
             }
-            for doc_id, status_doc in (
-                await self.doc_status.get_docs_by_status(DocStatus.PROCESSED)
-            ).items()
+            for doc_id, status_doc in processed_docs.items()
             for dp in self.chunking_func(
                 status_doc.content,
                 self.chunk_overlap_token_size,
@@ -442,10 +452,39 @@ class MiniRAG:
                 self.tiktoken_model_name,
             )
         }
+        if inserting_chunks:
+            missing_chunk_ids = await self.text_chunks.filter_keys(
+                list(inserting_chunks.keys())
+            )
+            if missing_chunk_ids:
+                missing_chunks = {k: inserting_chunks[k] for k in missing_chunk_ids}
+                missing_doc_ids = await self.full_docs.filter_keys(
+                    list(processed_docs.keys())
+                )
+                missing_docs = {
+                    doc_id: {"content": processed_docs[doc_id].content}
+                    for doc_id in missing_doc_ids
+                    if doc_id in processed_docs
+                }
+                upsert_tasks = [
+                    self.chunks_vdb.upsert(missing_chunks),
+                    self.text_chunks.upsert(missing_chunks),
+                ]
+                if missing_docs:
+                    upsert_tasks.append(self.full_docs.upsert(missing_docs))
+                await asyncio.gather(*upsert_tasks)
+                await asyncio.gather(
+                    self.chunks_vdb.index_done_callback(),
+                    self.full_docs.index_done_callback(),
+                    self.text_chunks.index_done_callback(),
+                )
         # logging the number of chunks that will undergo entity extraction
         print(f"Number of chunks to perform entity extraction on: {len(inserting_chunks)}")
         print(f"Sample chunk for entity extraction: {next(iter(inserting_chunks.values()))['content'][:200]}...")  # print a sample chunk content
-        print(self.chunk_entity_relation_graph)  # print the graph storage instance to check if it's properly initialized
+        print(
+            "Graph storage initialized:",
+            type(self.chunk_entity_relation_graph).__name__,
+        )
         if inserting_chunks:
             logger.info("Performing entity extraction on newly processed chunks")
             await extract_entities(
@@ -483,7 +522,7 @@ class MiniRAG:
                 raise ValueError("IDs must be unique")
             contents = {id_: doc for id_, doc in zip(ids, input)}
         else:
-            input = list(set(clean_text(doc) for doc in input))
+            input = list(dict.fromkeys(clean_text(doc) for doc in input))
             contents = {compute_mdhash_id(doc, prefix="doc-"): doc for doc in input}
 
         unique_contents = {
@@ -582,6 +621,11 @@ class MiniRAG:
                         }
                     }
                 )
+        await asyncio.gather(
+            self.chunks_vdb.index_done_callback(),
+            self.full_docs.index_done_callback(),
+            self.text_chunks.index_done_callback(),
+        )
         logger.info("Document processing pipeline completed")
 
     async def _insert_done(self):

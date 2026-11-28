@@ -20,6 +20,7 @@ from minirag.llm import (
     hf_embed,
     ollama_embed,
     ollama_model_complete,
+    openai_complete,
 )
 from minirag.utils import EmbeddingFunc
 from transformers import AutoModel, AutoTokenizer
@@ -39,6 +40,9 @@ def get_args():
     parser.add_argument("--llm-provider", type=str, default=os.getenv("LLM_PROVIDER", "ollama"))
     parser.add_argument("--llm-model", type=str, default=os.getenv("LLM_MODEL"))
     parser.add_argument("--llm-host", type=str, default=os.getenv("LLM_HOST", "http://localhost:11434"))
+    parser.add_argument("--llm-base-url", type=str, default=os.getenv("LLM_BASE_URL"))
+    parser.add_argument("--llm-api-key", type=str, default=os.getenv("LLM_API_KEY", ""))
+    parser.add_argument("--emb-host", type=str, default=os.getenv("EMBED_HOST"))
     parser.add_argument("--timeout", type=float, default=float(os.getenv("REQUEST_TIMEOUT", "600.0")))
     parser.add_argument("--emb-provider", type=str, default=os.getenv("EMBED_PROVIDER"))
     parser.add_argument("--emb-model", type=str, default=os.getenv("EMBED_MODEL"))
@@ -72,6 +76,7 @@ args = get_args()
 
 llm_provider = (args.llm_provider or "ollama").lower()
 llm_host = args.llm_host
+embed_host = args.emb_host or llm_host
 llm_timeout = args.timeout
 
 LLM_MODEL = args.llm_model
@@ -111,6 +116,16 @@ if not os.path.exists(WORKING_DIR):
 if llm_provider == "ollama":
     llm_model_func = ollama_model_complete
     llm_model_kwargs = {"host": llm_host, "timeout": llm_timeout}
+elif llm_provider in {"openai-compatible", "openai_compatible"}:
+    if not args.llm_base_url:
+        raise ValueError("Set LLM_BASE_URL or pass --llm-base-url for the OpenAI-compatible provider.")
+    llm_model_func = openai_complete
+    llm_model_kwargs = {
+        "base_url": args.llm_base_url,
+        "api_key": args.llm_api_key,
+        "timeout": llm_timeout,
+        "temperature": 0,
+    }
 elif llm_provider == "hf":
     llm_model_func = hf_model_complete
     llm_model_kwargs = {}
@@ -124,7 +139,7 @@ if emb_provider == "ollama":
         func=lambda texts: ollama_embed(
             texts,
             embed_model=EMB_MODEL,
-            host=llm_host,
+            host=embed_host,
             timeout=llm_timeout,
         ),
     )

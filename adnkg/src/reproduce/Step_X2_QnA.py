@@ -14,6 +14,7 @@ from minirag import MiniRAG, QueryParam
 from minirag.llm import (
     ollama_embed,
     ollama_model_complete,
+    openai_complete,
 )
 from minirag.utils import EmbeddingFunc
 
@@ -23,6 +24,9 @@ def get_args():
     parser.add_argument("--llm-provider", type=str, default=os.getenv("LLM_PROVIDER", "ollama"))
     parser.add_argument("--llm-model", type=str, default=os.getenv("LLM_MODEL"))
     parser.add_argument("--llm-host", type=str, default=os.getenv("LLM_HOST", "http://localhost:11434"))
+    parser.add_argument("--llm-base-url", type=str, default=os.getenv("LLM_BASE_URL"))
+    parser.add_argument("--llm-api-key", type=str, default=os.getenv("LLM_API_KEY", ""))
+    parser.add_argument("--emb-host", type=str, default=os.getenv("EMBED_HOST"))
     parser.add_argument("--timeout", type=float, default=float(os.getenv("REQUEST_TIMEOUT", "600.0")))
     parser.add_argument("--emb-provider", type=str, default=os.getenv("EMBED_PROVIDER", "ollama"))
     parser.add_argument("--emb-model", type=str, default=os.getenv("EMBED_MODEL"))
@@ -49,8 +53,10 @@ def get_args():
 args = get_args()
 
 llm_host = args.llm_host
+embed_host = args.emb_host or llm_host
 llm_timeout = args.timeout
 LLM_MODEL = args.llm_model
+LLM_PROVIDER = (args.llm_provider or "ollama").lower()
 EMB_MODEL = args.emb_model
 EMB_DIM = args.emb_dim
 LLM_MAX_TOKEN_SIZE = int(os.getenv("LLM_MAX_TOKEN_SIZE", "200"))
@@ -61,6 +67,7 @@ OUTPUT_PATH = args.outputpath
 QUERY_MODE = args.mode
 
 print("USING LLM MODEL  :", LLM_MODEL)
+print("USING LLM PROVIDER:", LLM_PROVIDER)
 print("USING EMBED MODEL:", EMB_MODEL)
 print("USING WORKING DIR:", WORKING_DIR)
 print("QUERY PATH       :", QUERY_PATH)
@@ -73,8 +80,21 @@ if not os.path.exists(WORKING_DIR):
 # ------------------------------------------------------------------
 # Setup LLM + Embedding
 # ------------------------------------------------------------------
-llm_model_func = ollama_model_complete
-llm_model_kwargs = {"host": llm_host, "timeout": llm_timeout}
+if LLM_PROVIDER == "ollama":
+    llm_model_func = ollama_model_complete
+    llm_model_kwargs = {"host": llm_host, "timeout": llm_timeout}
+elif LLM_PROVIDER in {"openai-compatible", "openai_compatible"}:
+    if not args.llm_base_url:
+        raise ValueError("Set LLM_BASE_URL or pass --llm-base-url for the OpenAI-compatible provider.")
+    llm_model_func = openai_complete
+    llm_model_kwargs = {
+        "base_url": args.llm_base_url,
+        "api_key": args.llm_api_key,
+        "timeout": llm_timeout,
+        "temperature": 0,
+    }
+else:
+    raise ValueError(f"Unsupported LLM provider: {LLM_PROVIDER}")
 
 embedding_func = EmbeddingFunc(
     embedding_dim=EMB_DIM,
@@ -82,7 +102,7 @@ embedding_func = EmbeddingFunc(
     func=lambda texts: ollama_embed(
         texts,
         embed_model=EMB_MODEL,
-        host=llm_host,
+        host=embed_host,
         timeout=llm_timeout,
     ),
 )
