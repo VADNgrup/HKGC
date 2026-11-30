@@ -8,15 +8,15 @@ The experiment compares MiniRAG's native indexing pipeline with NDAKG/CRA on art
 
 From the repository root, in a Bash shell:
 
-```bash
-cd adnkg
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-cp -n src/.env.example src/.env
-ollama pull qwen3-embedding:latest
-bash ./src/scripts/step_x.sh
-```
+### 2026
+- continue...
+  
+- NDA: *Node Deduplication–Aware Knowledge Graph Construction for Simple Retrieval‑Augmented Generation in Historical Domains*.
+  
+  [Anh D. Nguyen](https://scholar.google.com/citations?hl=en&user=HZq1BoYAAAAJ), Tam T. Ngo, [O. D. A. Prima](https://scholar.google.com/citations?user=oKZ_SZcAAAAJ)
+
+  [code+data](https://github.com/VADNgrup/HKGC/tree/2026-ndakg)
+
 
 Chat completion uses the OpenAI-compatible Qwen 4B endpoint configured by `LLM_BASE_URL`, with model ID `/model`. The example leaves `LLM_API_KEY` empty. Ollama is used only for embeddings via `EMBED_HOST` and `EMBED_MODEL`; the embedding dimension is 4096. Set `LLM_BASE_URL` to the current service URL if the tunnel changes. The runner uses the existing `entities_gold.json` and does not regenerate or overwrite it.
 
