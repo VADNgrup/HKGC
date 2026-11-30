@@ -1,0 +1,2763 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d11" for="edge" attr.name="time_range" attr.type="string" />
+  <key id="d10" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d9" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d8" for="edge" attr.name="description" attr.type="string" />
+  <key id="d7" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d6" for="node" attr.name="time_range" attr.type="string" />
+  <key id="d5" for="node" attr.name="geo_location" attr.type="string" />
+  <key id="d4" for="node" attr.name="alternate_names" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_name" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="QUẢNG TRƯỜNG PUGINIER">
+      <data key="d0">QUẢNG TRƯỜNG PUGINIER</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A square in Hanoi where Hồ Chí Minh chose to hold the Declaration of Independence ceremony.</data>
+      <data key="d3">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Hanoi, Vietnam</data>
+    </node>
+    <node id="ĐẢNG CỘNG SẢN PHÁP">
+      <data key="d0">ĐẢNG CỘNG SẢN PHÁP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A political party in France co-founded by Nguyễn Ái Quốc after leaving the Socialist Party.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">France</data>
+    </node>
+    <node id="NAM KỲ">
+      <data key="d0">NAM KỲ</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A historical region in southern Vietnam, involved in various uprisings against local authorities.&lt;SEP&gt;A region in southern Vietnam, significant during the colonial and post-colonial periods.&lt;SEP&gt;A southern region of Vietnam where Nguyễn Ái Quốc reported on the political situation to the Communist International.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="MÔSKVA">
+      <data key="d0">MÔSKVA</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Nguyễn Ái Quốc studied at the Lenin International School in Moscow from 1934 to 1935.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4" />
+    </node>
+    <node id="CỐC BÓ">
+      <data key="d0">CỐC BÓ</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A location in Vietnam where Nguyễn Ái Quốc stayed and conducted revolutionary activities starting February 8, 1941.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Pác Bó, Vietnam</data>
+    </node>
+    <node id="TRẦN VĂN GIÀU">
+      <data key="d0">TRẦN VĂN GIÀU</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A prominent Vietnamese revolutionary and politician involved in the August Revolution.&lt;SEP&gt;A prominent Vietnamese revolutionary and politician who called for unity around Ho Chi Minh's government.&lt;SEP&gt;Chairman of the Southern Resistance Committee during the early years of the Democratic Republic of Vietnam.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1911-2010&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="CÁCH MẠNG THÁNG TÁM">
+      <data key="d0">CÁCH MẠNG THÁNG TÁM</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A revolution in August 1945 that led to the establishment of the Democratic Republic of Vietnam.&lt;SEP&gt;An uprising led by the Việt Minh in August 1945 that resulted in the establishment of the Democratic Republic of Vietnam.&lt;SEP&gt;The August Revolution in 1945 that led to the establishment of the Democratic Republic of Vietnam.&lt;SEP&gt;The August Revolution that led to the establishment of the Democratic Republic of Vietnam in 1945.&lt;SEP&gt;The August Revolution that led to the establishment of the Democratic Republic of Vietnam.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d4">["AUGUST REVOLUTION", "NONE"]</data>
+      <data key="d6">1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="VIỆT QUỐC">
+      <data key="d0">VIỆT QUỐC</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A political organization that aimed for Vietnamese independence and was involved in the government during the early years of the Democratic Republic of Vietnam.&lt;SEP&gt;A political organization that was part of the government coalition in the early years of the Democratic Republic of Vietnam.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945-present&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TƯYÊN NGÔN NHÂN QUYỀN VÀ DÂN QUYỀN">
+      <data key="d0">TƯYÊN NGÔN NHÂN QUYỀN VÀ DÂN QUYỀN</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Hồ Chí Minh referenced the Declaration of Human Rights and Civil Rights in his speech.</data>
+      <data key="d3">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4" />
+    </node>
+    <node id="STALIN">
+      <data key="d0">STALIN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">The leader of the Soviet Union during the time of Nguyễn Ái Quốc's activities in the 1930s.&lt;SEP&gt;The leader of the Soviet Union from the mid-1920s until his death in 1953, known for his role in the establishment of the Soviet state and its policies.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1878-1953</data>
+      <data key="d5">Soviet Union</data>
+    </node>
+    <node id="PHÁP">
+      <data key="d0">PHÁP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A European country that was involved in colonial activities in Vietnam and fought against the Viet Minh.&lt;SEP&gt;A European country that was involved in colonial rule over Vietnam and fought against the Viet Minh during the First Indochina War.&lt;SEP&gt;France, part of the Allies during World War II, involved in military actions against the Axis powers.&lt;SEP&gt;The French Republic, involved in the First Indochina War against Vietnam.&lt;SEP&gt;The French colonial government that ruled Vietnam and suppressed the Xô Viết Nghệ Tĩnh movement.&lt;SEP&gt;The French colonial power that invaded and occupied Vietnam, leading to resistance movements.&lt;SEP&gt;The French colonial power that ruled Vietnam and engaged in military conflict with the Việt Minh.&lt;SEP&gt;The colonial power in Vietnam during the early 20th century, involved in negotiations with Vietnamese leaders for independence.</data>
+      <data key="d3">chunk-736f9060b45f2d790ed1f0bef2339269&lt;SEP&gt;chunk-1721ebb76f0de6c9fbfea5a374950526&lt;SEP&gt;chunk-b85a468b1c70c4258d22a21533c6f788&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479&lt;SEP&gt;chunk-d730df6ec48f37a2e31e78626e53f5a5&lt;SEP&gt;chunk-b47f5231cd6b5a5f70afeb6544ba8f54&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-d3f430fa4a2380ef2edc67d4dc52b6e8</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1939-1945&lt;SEP&gt;unknown</data>
+      <data key="d5">Europe&lt;SEP&gt;France&lt;SEP&gt;Vietnam</data>
+    </node>
+    <node id="CUỘC KHỞI NGHĨA">
+      <data key="d0">CUỘC KHỞI NGHĨA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">The uprising led by the Việt Minh to seize power from Japanese and French authorities in August 1945.&lt;SEP&gt;Various uprisings that occurred during the Cần Vương movement against French rule.</data>
+      <data key="d3">chunk-b47f5231cd6b5a5f70afeb6544ba8f54&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1885-1896&lt;SEP&gt;1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="MARCEL BIGEARD">
+      <data key="d0">MARCEL BIGEARD</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A French general known for his involvement in the First Indochina War and later visits to Vietnam.</data>
+      <data key="d3">chunk-0f196ada49a985bc9df75386c6ffd87d</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1916-2018</data>
+      <data key="d5">France</data>
+    </node>
+    <node id="TỔNG TUYỂN CỬ">
+      <data key="d0">TỔNG TUYỂN CỬ</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">The general election held in 1946, which led to Hồ Chí Minh becoming the President of Vietnam.&lt;SEP&gt;The general election held in Vietnam in 1946 to elect the National Assembly.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1946</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TRƯỜNG DỤC THANH">
+      <data key="d0">TRƯỜNG DỤC THANH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A school in Phan Thiết where Nguyễn Tất Thành taught physical education and Vietnamese language.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Phan Thiết, Vietnam</data>
+    </node>
+    <node id="ĐẠI ĐOÀN 316">
+      <data key="d0">ĐẠI ĐOÀN 316</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A division of the Việt Minh that participated in the Battle of Điện Biên Phủ.&lt;SEP&gt;A military unit that participated in the Điện Biên Phủ campaign, conducting assaults from the east.</data>
+      <data key="d3">chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-330c7eaf50f4c3138769d5f7b4b2d6a5</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1953-1954&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam&lt;SEP&gt;Điện Biên Phủ, Vietnam</data>
+    </node>
+    <node id="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG">
+      <data key="d0">ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The Communist Party of Indochina, a political party that led the uprising for power in Vietnam during the 1940s.&lt;SEP&gt;The Indochinese Communist Party that organized resistance against Japanese occupation and led uprisings.&lt;SEP&gt;The Indochinese Communist Party, a political party in Vietnam that played a significant role in the country's history.</data>
+      <data key="d3">chunk-0e897ab3af5474d9fd99cf7341199ffe&lt;SEP&gt;chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1930-1951&lt;SEP&gt;1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TRƯỜNG QUỐC HỌC HUẾ">
+      <data key="d0">TRƯỜNG QUỐC HỌC HUẾ</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A prestigious school in Huế where Hồ Chí Minh studied during his youth.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Huế, Vietnam</data>
+    </node>
+    <node id="QUỐC HỘI KHÓA I">
+      <data key="d0">QUỐC HỘI KHÓA I</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The first National Assembly of Vietnam, established after the 1946 election.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1946-1960</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="OSS">
+      <data key="d0">OSS</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The United States intelligence agency during World War II that collaborated with Việt Minh against Japanese forces.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["OFFICE OF STRATEGIC SERVICES"]</data>
+      <data key="d6">1942-1945</data>
+      <data key="d5">United States</data>
+    </node>
+    <node id="PHẠM VĂN ĐỒNG">
+      <data key="d0">PHẠM VĂN ĐỒNG</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Vietnamese politician and close associate of Hồ Chí Minh, who served as Prime Minister of North Vietnam.&lt;SEP&gt;A prominent Vietnamese politician and close associate of Hồ Chí Minh, who served as Prime Minister of North Vietnam.</data>
+      <data key="d3">chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1906-2000</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="CHỦ TỊCH NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA">
+      <data key="d0">CHỦ TỊCH NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The President of the Democratic Republic of Vietnam, a position held by Hồ Chí Minh from 1945 to 1969.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945-1969</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HÀ NỘI">
+      <data key="d0">HÀ NỘI</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">The capital city of Vietnam, known for its centuries-old architecture and rich culture.&lt;SEP&gt;The capital city of Vietnam, known for its historical significance and cultural heritage.&lt;SEP&gt;The capital city of Vietnam, known for its rich history and culture.&lt;SEP&gt;The capital city of Vietnam, where a major rally took place on August 19, 1945.&lt;SEP&gt;The capital city of Vietnam, where significant actions against Japanese rice stocks took place.&lt;SEP&gt;The capital city of Vietnam, where significant events related to the literacy campaign took place.&lt;SEP&gt;The capital city of Vietnam, which served as the political center during the Vietnam War and the birthplace of Hồ Chí Minh.</data>
+      <data key="d3">chunk-940f8b034bf6ff01789d05fbf4f3d6e5&lt;SEP&gt;chunk-a16697e55b3449b6cdc1537bf109aa54&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606&lt;SEP&gt;chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4&lt;SEP&gt;chunk-d3f430fa4a2380ef2edc67d4dc52b6e8&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="CHÍNH PHỦ LIÊN HIỆP KHÁNG CHIẾN">
+      <data key="d0">CHÍNH PHỦ LIÊN HIỆP KHÁNG CHIẾN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The coalition government formed after the first National Assembly election in Vietnam.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1946-1954</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TRƯỜNG BÁ NGHỆ">
+      <data key="d0">TRƯỜNG BÁ NGHỆ</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A vocational school in Sài Gòn where Nguyễn Tất Thành studied and trained for maritime work.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Sài Gòn, Vietnam</data>
+    </node>
+    <node id="NGHỆ AN">
+      <data key="d0">NGHỆ AN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in North Central Vietnam, significant in the Xô Viết Nghệ Tĩnh movement.&lt;SEP&gt;A province in north-central Vietnam, known as the birthplace of Hồ Chí Minh.&lt;SEP&gt;A province in northern Vietnam involved in the rice stock destruction during the famine.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4&lt;SEP&gt;chunk-b85a468b1c70c4258d22a21533c6f788</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="BỘ CHÍNH TRỊ">
+      <data key="d0">BỘ CHÍNH TRỊ</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The Politburo of the Communist Party of Vietnam, responsible for making key decisions regarding party policies and military strategies.&lt;SEP&gt;The Political Bureau of the Communist Party of Vietnam, involved in strategic decision-making during the war.</data>
+      <data key="d3">chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="QUẢNG TÂY">
+      <data key="d0">QUẢNG TÂY</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A region in southern China, known for its historical interactions with Vietnam and as a site of communist activities during the 1950s.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">China</data>
+    </node>
+    <node id="CHIẾN TRANH ĐÔNG DƯƠNG">
+      <data key="d0">CHIẾN TRANH ĐÔNG DƯƠNG</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A conflict between French colonial forces and the Viet Minh in Vietnam, lasting from 1946 to 1954.&lt;SEP&gt;A conflict between French colonial forces and the Viet Minh, leading to the independence of Vietnam.&lt;SEP&gt;The First Indochina War fought between the French colonial forces and the Viet Minh, leading to the end of French colonial rule in Vietnam.</data>
+      <data key="d3">chunk-8b6338274e7eca0a0b7152a9f708c93b&lt;SEP&gt;chunk-0f196ada49a985bc9df75386c6ffd87d&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1946-1954</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="XÃ HỘI CHỦ NGHĨA">
+      <data key="d0">XÃ HỘI CHỦ NGHĨA</data>
+      <data key="d1">CONCEPT</data>
+      <data key="d2">A political and economic ideology advocating for social ownership and democratic control of the means of production.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4">["NONE"]</data>
+    </node>
+    <node id="SÀI GÒN">
+      <data key="d0">SÀI GÒN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A major city in Vietnam where protests and uprisings occurred in August 1945.&lt;SEP&gt;A major city in Vietnam, known as Ho Chi Minh City after the Vietnam War.&lt;SEP&gt;A major city in southern Vietnam, known as Ho Chi Minh City today.&lt;SEP&gt;The largest city in Vietnam, involved in the rice distribution efforts and revolutionary activities.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TƯỚNG GIÁP">
+      <data key="d0">TƯỚNG GIÁP</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A prominent general of the Viet Minh and later the North Vietnamese Army, known for his role in the Battle of Dien Bien Phu.&lt;SEP&gt;A prominent general of the Việt Minh and key military leader during the First Indochina War.</data>
+      <data key="d3">chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-330c7eaf50f4c3138769d5f7b4b2d6a5</data>
+      <data key="d4">["VÕ NGUYÊN GIÁP"]</data>
+      <data key="d6">1911-2013</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="MẶT TRẬN DÂN TỘC GIẢI PHÓNG MIỀN NAM VIỆT NAM">
+      <data key="d0">MẶT TRẬN DÂN TỘC GIẢI PHÓNG MIỀN NAM VIỆT NAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The National Front for the Liberation of South Vietnam, a political organization that fought against the South Vietnamese government and U.S. involvement in Vietnam.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1960-1976</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="ĐẢNG CỘNG SẢN VIỆT NAM">
+      <data key="d0">ĐẢNG CỘNG SẢN VIỆT NAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The Communist Party of Vietnam, founded by Hồ Chí Minh, which played a significant role in the country's political landscape.&lt;SEP&gt;The Communist Party of Vietnam, founded by Nguyễn Ái Quốc in 1930 to lead the Vietnamese revolution against colonial rule.&lt;SEP&gt;The Communist Party of Vietnam, which led the revolutionary movement and established local Soviet governments.&lt;SEP&gt;The ruling communist party in Vietnam, founded in 1930, which led the struggle for independence and the Vietnam War.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-b85a468b1c70c4258d22a21533c6f788&lt;SEP&gt;chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d4">["NONE", "ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG", "ĐẢNG LAO ĐỘNG VIỆT NAM"]</data>
+      <data key="d6">1930&lt;SEP&gt;1930-present&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="PHONG TRÀO NHÂN VĂN/GIAI PHẨM">
+      <data key="d0">PHONG TRÀO NHÂN VĂN/GIAI PHẨM</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Hồ Chí Minh's government suppressed the Nhân Văn/Giai Phẩm movement, which sought greater freedom of expression.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4" />
+    </node>
+    <node id="BẮC NINH">
+      <data key="d0">BẮC NINH</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in northern Vietnam involved in the destruction of rice stocks during the famine.&lt;SEP&gt;A province in northern Vietnam where significant uprisings occurred during the resistance against Japanese rule.</data>
+      <data key="d3">chunk-0e897ab3af5474d9fd99cf7341199ffe&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="CUỘC BIỂU TÌNH CHỐNG SƯU DỊCH">
+      <data key="d0">CUỘC BIỂU TÌNH CHỐNG SƯU DỊCH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A protest against tax collection that Nguyễn Sinh Cung participated in while studying in Huế in 1908.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1908</data>
+      <data key="d5">Huế, Vietnam</data>
+    </node>
+    <node id="CAO TRÀO KHÁNG NHẬT CỨU NƯỚC">
+      <data key="d0">CAO TRÀO KHÁNG NHẬT CỨU NƯỚC</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A mass movement in Vietnam rising against the Japanese Empire after their coup against the French colonialists in Indochina.</data>
+      <data key="d3">chunk-0e897ab3af5474d9fd99cf7341199ffe</data>
+      <data key="d4">["KHỞI NGHĨA TỪNG PHẦN"]</data>
+      <data key="d6">1944-1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỘI QUỐC TẾ PHẢN XÂM LƯỢC VIỆT NAM">
+      <data key="d0">HỘI QUỐC TẾ PHẢN XÂM LƯỢC VIỆT NAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An international organization aimed at opposing colonialism and supporting Vietnamese independence.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+    </node>
+    <node id="ĐẠI TƯỚNG">
+      <data key="d0">ĐẠI TƯỚNG</data>
+      <data key="d1">CONCEPT</data>
+      <data key="d2">A high military rank held by Võ Nguyên Giáp, indicating his leadership role in the campaign.</data>
+      <data key="d3">chunk-b38082a605cfb4416deeb7c5d51d8dbc</data>
+      <data key="d4">["NONE"]</data>
+    </node>
+    <node id="TRẦN PHÚ">
+      <data key="d0">TRẦN PHÚ</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A prominent Vietnamese communist leader who also criticized Nguyễn Ái Quốc during the 1930s.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1906-1931</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="ĐẠI HỘI ĐỒNG LIÊN ĐOÀN CHỐNG ĐẾ QUỐC">
+      <data key="d0">ĐẠI HỘI ĐỒNG LIÊN ĐOÀN CHỐNG ĐẾ QUỐC</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">An international congress against imperialism attended by Nguyễn Ái Quốc in December 1927.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1927</data>
+      <data key="d5">Brussel, Belgium</data>
+    </node>
+    <node id="HỘI PHỤ LÃO CỨU QUỐC">
+      <data key="d0">HỘI PHỤ LÃO CỨU QUỐC</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An organization aimed at engaging elderly citizens in the struggle for Vietnamese independence.&lt;SEP&gt;An organization founded by Nguyễn Ái Quốc to engage elderly citizens in the revolutionary efforts.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1941&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HÀ HUY TẬP">
+      <data key="d0">HÀ HUY TẬP</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Vietnamese revolutionary who criticized Nguyễn Ái Quốc's policies during the 1930s.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1906-1931</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="CHIẾN DỊCH VIỆT BẮC">
+      <data key="d0">CHIẾN DỊCH VIỆT BẮC</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A military campaign by the Việt Minh against French forces in Northern Vietnam.&lt;SEP&gt;A military campaign conducted by the Việt Minh against French forces in the northern region of Vietnam during 1947.&lt;SEP&gt;A military campaign that countered the French strategy in Vietnam.</data>
+      <data key="d3">chunk-736f9060b45f2d790ed1f0bef2339269&lt;SEP&gt;chunk-4d1dd1e362d5b7b53f17431ab05a898b&lt;SEP&gt;chunk-20d1bdbd7cd6c4d3b2f8452a962c2cf0</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1947&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="THÁI BÌNH">
+      <data key="d0">THÁI BÌNH</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in northern Vietnam where rice was collected and distributed to the needy during the famine.&lt;SEP&gt;A province in northern Vietnam where significant protests occurred in August 1945.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="CHIẾN THẮNG ĐIỆN BIÊN PHỦ">
+      <data key="d0">CHIẾN THẮNG ĐIỆN BIÊN PHỦ</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Võ Nguyên Giáp led the Viet Minh forces to victory at Dien Bien Phu.</data>
+      <data key="d3">chunk-0f196ada49a985bc9df75386c6ffd87d</data>
+      <data key="d4" />
+    </node>
+    <node id="HỘI LIÊN THÀNH">
+      <data key="d0">HỘI LIÊN THÀNH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An educational organization in Vietnam where Nguyễn Tất Thành taught and engaged with patriotic intellectuals.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Phan Thiết, Vietnam</data>
+    </node>
+    <node id="QUẢNG NGÃI">
+      <data key="d0">QUẢNG NGÃI</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in central Vietnam where significant uprisings occurred during the struggle for independence.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="PARIS">
+      <data key="d0">PARIS</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">The capital city of France, where peace negotiations for the Vietnam War took place, known as the Paris Peace Accords.&lt;SEP&gt;The capital city of France, which was liberated in August 1944 during World War II.</data>
+      <data key="d3">chunk-0e897ab3af5474d9fd99cf7341199ffe&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">France</data>
+    </node>
+    <node id="NHẬT KÝ TRONG TÙ">
+      <data key="d0">NHẬT KÝ TRONG TÙ</data>
+      <data key="d1">ARTIFACT</data>
+      <data key="d2">A collection of poems written by Hồ Chí Minh during his imprisonment, reflecting his thoughts and experiences.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1942-1943</data>
+    </node>
+    <node id="ABDELAZIZ BOUTEFLIKA">
+      <data key="d0">ABDELAZIZ BOUTEFLIKA</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">An Algerian politician who referred to Võ Nguyên Giáp as a hero of Vietnamese independence.</data>
+      <data key="d3">chunk-88158cd0bbabdf8db5b6e0c2bdc2d9f7</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1937-2021</data>
+      <data key="d5">Algeria</data>
+    </node>
+    <node id="QUẢNG CHÂU">
+      <data key="d0">QUẢNG CHÂU</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in China where Nguyễn Ái Quốc gathered Vietnamese expatriates to promote Marxism-Leninism.&lt;SEP&gt;A city in China where Nguyễn Ái Quốc organized Vietnamese expatriates and founded revolutionary organizations.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">China&lt;SEP&gt;Guangzhou, China</data>
+    </node>
+    <node id="CÔN MINH">
+      <data key="d0">CÔN MINH</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in China where Hồ Chí Minh was active during the independence movement.&lt;SEP&gt;A city in China where Nguyễn Ái Quốc visited during his revolutionary activities in the late 1930s.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">China&lt;SEP&gt;Kunming, China</data>
+    </node>
+    <node id="BẾN NHÀ RỒNG">
+      <data key="d0">BẾN NHÀ RỒNG</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">The port in Sài Gòn from which Nguyễn Tất Thành departed for France.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Sài Gòn, Vietnam</data>
+    </node>
+    <node id="NGUYỄN SINH NHUẬN">
+      <data key="d0">NGUYỄN SINH NHUẬN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">Hồ Chí Minh's younger brother, born in 1900.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1900</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="NGUYỄN SINH SẮC">
+      <data key="d0">NGUYỄN SINH SẮC</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">Hồ Chí Minh's father, a Confucian scholar who played a significant role in his early education.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="BẮC KỲ">
+      <data key="d0">BẮC KỲ</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A historical region in northern Vietnam, affected by severe famine during the years 1944-1945.&lt;SEP&gt;A region in northern Vietnam where Japanese forces were allowed to land during World War II.&lt;SEP&gt;A region in northern Vietnam where Nguyễn Ái Quốc reported on the political situation to the Communist International.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-ddf964e1b851b899dbd827533184ebb4&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1944-1945&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HARRY TRUMAN">
+      <data key="d0">HARRY TRUMAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">33rd President of the United States, known for his leadership during the early Cold War period.&lt;SEP&gt;The 33rd President of the United States who was involved in post-World War II policies affecting Vietnam.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1884-1972</data>
+      <data key="d5">United States</data>
+    </node>
+    <node id="TUYÊN QUANG">
+      <data key="d0">TUYÊN QUANG</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in Vietnam that became a target for French military operations.&lt;SEP&gt;A province in northern Vietnam involved in the Việt Bắc campaign against French forces.&lt;SEP&gt;A province in northern Vietnam where Việt Minh forces were active during the uprising.</data>
+      <data key="d3">chunk-736f9060b45f2d790ed1f0bef2339269&lt;SEP&gt;chunk-4d1dd1e362d5b7b53f17431ab05a898b&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="NGUYỄN SINH CUNG">
+      <data key="d0">NGUYỄN SINH CUNG</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">The birth name of Hồ Chí Minh, who later became a prominent revolutionary leader.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1890</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HẢI DƯƠNG">
+      <data key="d0">HẢI DƯƠNG</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in northern Vietnam where rice stocks were destroyed during the famine.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TRƯỜNG CHINH">
+      <data key="d0">TRƯỜNG CHINH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A key leader of the Việt Minh and a prominent figure in the Vietnamese Communist Party.</data>
+      <data key="d3">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+    </node>
+    <node id="NGUYỄN TẤT THÀNH">
+      <data key="d0">NGUYỄN TẤT THÀNH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A prominent Vietnamese revolutionary leader who later became known as Hồ Chí Minh, involved in anti-colonial activities and the founding of the Communist Party in Vietnam.&lt;SEP&gt;The name adopted by Hồ Chí Minh during his youth, symbolizing his revolutionary spirit.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["BÁC HỒ", "NGUYỄN SINH CUNG", "NGUYỄN ÁI QUỐC", "NONE"]</data>
+      <data key="d6">1890-1969&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="NGUYỄN SINH KHIÊM">
+      <data key="d0">NGUYỄN SINH KHIÊM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">Hồ Chí Minh's elder brother, who was also involved in education.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1888</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="THÁI NGUYÊN">
+      <data key="d0">THÁI NGUYÊN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in northern Vietnam where Viet Minh fought against Japanese forces.&lt;SEP&gt;A province in northern Vietnam where military actions against Japanese forces took place in August 1945.</data>
+      <data key="d3">chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="ĐẠI TƯỚNG VÕ NGUYÊN GIÁP">
+      <data key="d0">ĐẠI TƯỚNG VÕ NGUYÊN GIÁP</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A prominent general in the Vietnam People's Army, known for his leadership during the Battle of Dien Bien Phu.</data>
+      <data key="d3">chunk-bff77f02dc6db2b37fb0cf16a8c987e9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1911-2013</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="BẢN ÁN CHẾ ĐỘ THỰC DÂN PHÁP">
+      <data key="d0">BẢN ÁN CHẾ ĐỘ THỰC DÂN PHÁP</data>
+      <data key="d1">ARTIFACT</data>
+      <data key="d2">A work published by Nguyễn Ái Quốc in 1925 criticizing French colonial policies.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1925</data>
+    </node>
+    <node id="VIỆT NAM QUỐC DÂN ĐẢNG">
+      <data key="d0">VIỆT NAM QUỐC DÂN ĐẢNG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A nationalist political party in Vietnam that opposed French colonial rule and later the communist government.</data>
+      <data key="d3">chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1927-1954</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="MAO TRẠCH ĐÔNG">
+      <data key="d0">MAO TRẠCH ĐÔNG</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">The founding father of the People's Republic of China and a key figure in the Chinese Communist Party, known for his role in the Chinese Revolution.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1893-1976</data>
+      <data key="d5">China</data>
+    </node>
+    <node id="TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA">
+      <data key="d0">TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Nguyễn Sinh Cung studied at this primary school, which was part of his early education.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4" />
+    </node>
+    <node id="QUÂN ĐỘI NHÂN DÂN VIỆT NAM">
+      <data key="d0">QUÂN ĐỘI NHÂN DÂN VIỆT NAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The armed forces of Vietnam, known for their role in the Vietnam War.&lt;SEP&gt;The armed forces of Vietnam, which played a crucial role in the fight against French colonialism.&lt;SEP&gt;The armed forces of the Democratic Republic of Vietnam, involved in the First Indochina War against French colonial forces.&lt;SEP&gt;The armed forces of the Socialist Republic of Vietnam, involved in the First Indochina War.&lt;SEP&gt;The armed forces of the Socialist Republic of Vietnam, involved in the fight against French colonial rule.&lt;SEP&gt;The armed forces of the Socialist Republic of Vietnam, known for their role in the Vietnam War against French colonial forces.&lt;SEP&gt;The armed forces of the Socialist Republic of Vietnam, known for their role in the Vietnam War and the First Indochina War.&lt;SEP&gt;The armed forces of the Socialist Republic of Vietnam, known for their role in the Vietnam War.&lt;SEP&gt;The military force of the Democratic Republic of Vietnam, involved in the First Indochina War.&lt;SEP&gt;The military force of the Socialist Republic of Vietnam, known for its role in the First Indochina War.&lt;SEP&gt;The military force of the Socialist Republic of Vietnam, known for its role in the Vietnam War and the First Indochina War.</data>
+      <data key="d3">chunk-bff77f02dc6db2b37fb0cf16a8c987e9&lt;SEP&gt;chunk-1721ebb76f0de6c9fbfea5a374950526&lt;SEP&gt;chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-83ae32eeb8d1d9abf3dd10f97598877f&lt;SEP&gt;chunk-1acd9421231acc3d87adae886b574320&lt;SEP&gt;chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-d730df6ec48f37a2e31e78626e53f5a5&lt;SEP&gt;chunk-d3f430fa4a2380ef2edc67d4dc52b6e8&lt;SEP&gt;chunk-0f196ada49a985bc9df75386c6ffd87d&lt;SEP&gt;chunk-330c7eaf50f4c3138769d5f7b4b2d6a5&lt;SEP&gt;chunk-3543a8b6fd6dffd9d055abfff11bc755</data>
+      <data key="d4">["NONE", "QĐNDVN"]</data>
+      <data key="d6">1944-1975&lt;SEP&gt;1944-present&lt;SEP&gt;1953-1954&lt;SEP&gt;1954&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỒNG KÔNG">
+      <data key="d0">HỒNG KÔNG</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A region where Nguyễn Ái Quốc was imprisoned by the British colonial authorities in 1931.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Hong Kong</data>
+    </node>
+    <node id="NAM NINH">
+      <data key="d0">NAM NINH</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in southern China, significant for its role in facilitating communication between Vietnamese and Chinese communist leaders.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">China</data>
+    </node>
+    <node id="ẤN ĐỘ">
+      <data key="d0">ẤN ĐỘ</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A country in South Asia, known for its diverse culture and history.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">South Asia</data>
+    </node>
+    <node id="BẮC TRUNG KỲ">
+      <data key="d0">BẮC TRUNG KỲ</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A historical region in central northern Vietnam, also affected by famine during the years 1944-1945.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1944-1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="ĐẠI HỘI LẦN THỨ 7 ĐỆ TAM QUỐC TẾ">
+      <data key="d0">ĐẠI HỘI LẦN THỨ 7 ĐỆ TAM QUỐC TẾ</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">The seventh congress of the Communist International attended by Nguyễn Ái Quốc in 1935.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1935</data>
+    </node>
+    <node id="QUẢNG TRƯỜNG BA ĐÌNH">
+      <data key="d0">QUẢNG TRƯỜNG BA ĐÌNH</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A historic square in Hanoi where significant events in Vietnamese history took place.&lt;SEP&gt;A historic square in Hanoi, Vietnam, known for significant political events, including the declaration of independence.</data>
+      <data key="d3">chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Hanoi, Vietnam</data>
+    </node>
+    <node id="NHO QUAN">
+      <data key="d0">NHO QUAN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A district in Ninh Bình province where rice stocks were destroyed and distributed to the poor.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="QUÝ DƯƠNG">
+      <data key="d0">QUÝ DƯƠNG</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in China where Nguyễn Ái Quốc traveled during his revolutionary activities in the late 1930s.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Guiyang, China</data>
+    </node>
+    <node id="PHÚ THỌ">
+      <data key="d0">PHÚ THỌ</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in northern Vietnam where significant rice stock destruction occurred during the famine.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỘI NGHỊ LẦN THỨ 8 CỦA TRUNG ƯƠNG ĐẢNG">
+      <data key="d0">HỘI NGHỊ LẦN THỨ 8 CỦA TRUNG ƯƠNG ĐẢNG</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A significant meeting of the Communist Party of Vietnam held to discuss strategies for the independence movement.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1941</data>
+      <data key="d5">Pác Bó, Vietnam</data>
+    </node>
+    <node id="QUỐC DÂN">
+      <data key="d0">QUỐC DÂN</data>
+      <data key="d1">CONCEPT</data>
+      <data key="d2">The concept of national identity and unity among the Vietnamese people during the independence movement.</data>
+      <data key="d3">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="ĐƯỜNG KÁCH MẠNG">
+      <data key="d0">ĐƯỜNG KÁCH MẠNG</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Nguyễn Ái Quốc authored this work to compile political lectures for training purposes.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4" />
+    </node>
+    <node id="DI CHÚC">
+      <data key="d0">DI CHÚC</data>
+      <data key="d1">CONCEPT</data>
+      <data key="d2">Hồ Chí Minh's will, outlining his wishes for Vietnam's future and the principles of unity and independence for the nation.</data>
+      <data key="d3">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1965</data>
+    </node>
+    <node id="GIA VIỄN">
+      <data key="d0">GIA VIỄN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A district in Ninh Bình province involved in the rice stock destruction efforts.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="VIỆT NAM ĐỘC LẬP ĐỒNG MINH">
+      <data key="d0">VIỆT NAM ĐỘC LẬP ĐỒNG MINH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A national liberation movement in Vietnam that fought for independence from French colonial rule.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["VIỆT MINH"]</data>
+      <data key="d6">1941-1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="VIỆT NAM THANH NIÊN CÁCH MẠNG ĐỒNG CHÍ HỘI">
+      <data key="d0">VIỆT NAM THANH NIÊN CÁCH MẠNG ĐỒNG CHÍ HỘI</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An organization founded by Nguyễn Ái Quốc in 1925 to promote Marxist-Leninist ideology among Vietnamese expatriates.&lt;SEP&gt;An organization founded by Nguyễn Ái Quốc to promote revolutionary activities among Vietnamese youth.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1925</data>
+      <data key="d5">Quảng Châu, China&lt;SEP&gt;unknown</data>
+    </node>
+    <node id="TỔNG KHỞI NGHĨA">
+      <data key="d0">TỔNG KHỞI NGHĨA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">The general uprising that aimed to seize power from colonial authorities in Vietnam.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="QUỐC HỘI">
+      <data key="d0">QUỐC HỘI</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The National Assembly of Vietnam, the highest representative body of the people and the highest organ of state power in Vietnam.&lt;SEP&gt;The National Assembly of Vietnam, the highest representative body of the state.&lt;SEP&gt;The National Assembly of Vietnam, which was established to represent the people and govern the country.&lt;SEP&gt;The first National Assembly of Vietnam, established after the August Revolution.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1946&lt;SEP&gt;1946-present</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="PHONG TRÀO CÁCH MẠNG">
+      <data key="d0">PHONG TRÀO CÁCH MẠNG</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Hồ Chí Minh was a central figure in the revolutionary movement in Vietnam.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4" />
+    </node>
+    <node id="TUYÊN NGÔN ĐỘC LẬP">
+      <data key="d0">TUYÊN NGÔN ĐỘC LẬP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">The Declaration of Independence read by Hồ Chí Minh in 1945, marking the founding of the Democratic Republic of Vietnam.&lt;SEP&gt;The declaration of independence of Vietnam from French colonial rule, proclaimed by Hồ Chí Minh on September 2, 1945.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945</data>
+      <data key="d5">Quảng trường Ba Đình, Hanoi&lt;SEP&gt;Vietnam</data>
+    </node>
+    <node id="CUỘC HÀNH QUÂN LÉA">
+      <data key="d0">CUỘC HÀNH QUÂN LÉA</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A military operation conducted by French forces aimed at destroying the Viet Minh leadership during the First Indochina War.</data>
+      <data key="d3">chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1947</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="CHIẾN DỊCH VIỆT BẮC THU - ĐÔNG 1947">
+      <data key="d0">CHIẾN DỊCH VIỆT BẮC THU - ĐÔNG 1947</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">The campaign was conducted by the armed forces of the Democratic Republic of Vietnam against French forces.</data>
+      <data key="d3">chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d4" />
+    </node>
+    <node id="XÔ VIẾT NGHỆ TĨNH">
+      <data key="d0">XÔ VIẾT NGHỆ TĨNH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A revolutionary movement of workers and farmers in Nghệ An and Hà Tĩnh against French colonial rule during 1930-1931.&lt;SEP&gt;A revolutionary uprising directed by the Communist Party of Vietnam in 1930.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-b85a468b1c70c4258d22a21533c6f788</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1930&lt;SEP&gt;1930-1931</data>
+      <data key="d5">Nghệ An, Hà Tĩnh&lt;SEP&gt;Nghệ Tĩnh, Vietnam</data>
+    </node>
+    <node id="TẾT MẬU THÂN">
+      <data key="d0">TẾT MẬU THÂN</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A major offensive launched by North Vietnamese forces against South Vietnam and the United States during the Vietnam War, marking a significant turning point in the conflict.</data>
+      <data key="d3">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1968</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỘI LIÊN HIỆP CÁC DÂN TỘC BỊ ÁP BỨC Ở Á ĐÔNG">
+      <data key="d0">HỘI LIÊN HIỆP CÁC DÂN TỘC BỊ ÁP BỨC Ở Á ĐÔNG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An organization founded in 1925 to unite oppressed nations in Asia, with Nguyễn Ái Quốc as its secretary.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1925</data>
+      <data key="d5">Quảng Châu, China</data>
+    </node>
+    <node id="AN TOÀN KHU CAO BẰNG">
+      <data key="d0">AN TOÀN KHU CAO BẰNG</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A safe zone in Vietnam where Nguyễn Ái Quốc was reported to have met with Hoàng Văn Thụ in 1941.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Cao Bằng, Vietnam</data>
+    </node>
+    <node id="ĐẠI HỘI LẦN THỨ 5 ĐỆ TAM QUỐC TẾ">
+      <data key="d0">ĐẠI HỘI LẦN THỨ 5 ĐỆ TAM QUỐC TẾ</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">An international communist congress attended by Nguyễn Ái Quốc where he was appointed to the Eastern Bureau.&lt;SEP&gt;An international congress of the Communist International attended by Nguyễn Ái Quốc, where he was appointed to the Eastern Bureau.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1924</data>
+    </node>
+    <node id="PHONG TRÀO BÌNH DÂN HỌC VỤ">
+      <data key="d0">PHONG TRÀO BÌNH DÂN HỌC VỤ</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A literacy campaign launched by the provisional government of Vietnam in 1945 to eradicate illiteracy among the population.</data>
+      <data key="d3">chunk-a16697e55b3449b6cdc1537bf109aa54</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HUẾ">
+      <data key="d0">HUẾ</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in Vietnam where significant revolutionary activities took place in August 1945.&lt;SEP&gt;A city in central Vietnam, known for its historical significance and as the former imperial capital.&lt;SEP&gt;A city in central Vietnam, where Hồ Chí Minh studied and participated in protests against colonial rule.&lt;SEP&gt;The capital city of Vietnam during the Nguyễn dynasty, significant for its role in the resistance against French colonial forces.&lt;SEP&gt;The former imperial capital of Vietnam, known for its historical significance and architecture.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-b2e04b116b7128a4a7386eb8e6d83e15&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606&lt;SEP&gt;chunk-b47f5231cd6b5a5f70afeb6544ba8f54&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="ĐÔ ĐỐC LATOUCHE/TRÉVILLE">
+      <data key="d0">ĐÔ ĐỐC LATOUCHE/TRÉVILLE</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Nguyễn Tất Thành worked as a cook on the Đô đốc Latouche/Tréville during his journey to France.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4" />
+    </node>
+    <node id="URUGUAY">
+      <data key="d0">URUGUAY</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A country in South America, known for its progressive social policies and history of democracy.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">South America</data>
+    </node>
+    <node id="HỘI NGHỊ TÂN TRÀO">
+      <data key="d0">HỘI NGHỊ TÂN TRÀO</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A conference held to discuss the strategies for the Vietnamese independence movement, significant for its resolutions.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">August 1945</data>
+      <data key="d5">Tân Trào, Vietnam</data>
+    </node>
+    <node id="HỘI NGHỊ HÒA BÌNH VERSAILLES">
+      <data key="d0">HỘI NGHỊ HÒA BÌNH VERSAILLES</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">An international conference where Nguyễn Tất Thành presented the demands of the Vietnamese people for independence.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1919</data>
+      <data key="d5">Versailles, France</data>
+    </node>
+    <node id="BATTLE OF DIEN BIEN PHU">
+      <data key="d0">BATTLE OF DIEN BIEN PHU</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Giáp led the Viet Minh forces to victory at Dien Bien Phu against the French.</data>
+      <data key="d3">chunk-bd2cb7857ae2264dd9fd3db9d83c68ca</data>
+      <data key="d4" />
+    </node>
+    <node id="VIỆT NAM DÂN CHỦ CỘNG HÒA">
+      <data key="d0">VIỆT NAM DÂN CHỦ CỘNG HÒA</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The Democratic Republic of Vietnam established by Hồ Chí Minh, marking Vietnam's independence from colonial rule.&lt;SEP&gt;The Democratic Republic of Vietnam established in 1945 after the August Revolution, marking Vietnam's independence.&lt;SEP&gt;The Democratic Republic of Vietnam, a state established in 1945, led by the Viet Minh during the First Indochina War.&lt;SEP&gt;The Democratic Republic of Vietnam, established in 1945, led by Hồ Chí Minh.&lt;SEP&gt;The Democratic Republic of Vietnam, established in 1945, was the first socialist state in Vietnam.&lt;SEP&gt;The provisional government of Vietnam established in 1945, which aimed to promote education and literacy among the population.</data>
+      <data key="d3">chunk-a16697e55b3449b6cdc1537bf109aa54&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945&lt;SEP&gt;1945-1946&lt;SEP&gt;1945-1976</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TRUNG QUỐC">
+      <data key="d0">TRUNG QUỐC</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A country in East Asia, known for its historical influence and cultural heritage.&lt;SEP&gt;A neighboring country that provided military aid to Vietnam during the First Indochina War.&lt;SEP&gt;A neighboring country to Vietnam, where Hồ Chí Minh sought medical treatment and maintained political connections during the Vietnam War.</data>
+      <data key="d3">chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5&lt;SEP&gt;chunk-d3f430fa4a2380ef2edc67d4dc52b6e8</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">China&lt;SEP&gt;East Asia</data>
+    </node>
+    <node id="QUỐC DÂN ĐẢNG">
+      <data key="d0">QUỐC DÂN ĐẢNG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A political party in Vietnam that aimed for independence and was involved in the revolutionary movements.&lt;SEP&gt;A political party in Vietnam that played a significant role in the struggle for independence from French colonial rule.&lt;SEP&gt;The Vietnam Nationalist Party, a political party that opposed French colonial rule in Vietnam.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf&lt;SEP&gt;chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1927-1945&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="LÊ DUẨN">
+      <data key="d0">LÊ DUẨN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Vietnamese communist politician who succeeded Hồ Chí Minh as the General Secretary of the Communist Party of Vietnam, playing a significant role in the Vietnam War.&lt;SEP&gt;A prominent Vietnamese communist politician who succeeded Hồ Chí Minh as the General Secretary of the Communist Party of Vietnam and played a key role in the Vietnam War.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1907-1986</data>
+      <data key="d5">Hà Nội, Vietnam&lt;SEP&gt;Vietnam</data>
+    </node>
+    <node id="LỄ TRUY ĐIỆU">
+      <data key="d0">LỄ TRUY ĐIỆU</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A memorial ceremony held to honor the deceased, particularly significant for national leaders.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1969</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="BÁO LE PARIA">
+      <data key="d0">BÁO LE PARIA</data>
+      <data key="d1">ARTIFACT</data>
+      <data key="d2">A newspaper founded by Nguyễn Ái Quốc to voice the struggles of colonized people.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1922</data>
+    </node>
+    <node id="QUÂN PHÁP">
+      <data key="d0">QUÂN PHÁP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">French military forces engaged in the conflict in Vietnam during the First Indochina War.&lt;SEP&gt;French military forces that suppressed the Xô Viết Nghệ Tĩnh movement.&lt;SEP&gt;The French military forces engaged in the First Indochina War against the Viet Minh.&lt;SEP&gt;The French military forces involved in the First Indochina War against the Viet Minh.&lt;SEP&gt;The French military forces involved in the colonial occupation of Vietnam.&lt;SEP&gt;The French military forces involved in the conflict in Vietnam.&lt;SEP&gt;The French military forces that invaded and occupied Vietnam during the colonial period.&lt;SEP&gt;The French military forces that occupied Vietnam during the colonial period.&lt;SEP&gt;The military forces of France that engaged in combat against the Việt Minh during the First Indochina War.</data>
+      <data key="d3">chunk-736f9060b45f2d790ed1f0bef2339269&lt;SEP&gt;chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-b2e04b116b7128a4a7386eb8e6d83e15&lt;SEP&gt;chunk-b85a468b1c70c4258d22a21533c6f788&lt;SEP&gt;chunk-20d1bdbd7cd6c4d3b2f8452a962c2cf0&lt;SEP&gt;chunk-4d1dd1e362d5b7b53f17431ab05a898b&lt;SEP&gt;chunk-d3f430fa4a2380ef2edc67d4dc52b6e8&lt;SEP&gt;chunk-0f196ada49a985bc9df75386c6ffd87d&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1884-1885&lt;SEP&gt;unknown</data>
+      <data key="d5">France&lt;SEP&gt;Vietnam</data>
+    </node>
+    <node id="HỒ CHÍ MINH">
+      <data key="d0">HỒ CHÍ MINH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Vietnamese revolutionary leader and politician who served as the Prime Minister and President of North Vietnam, known for his role in the Vietnam War and the founding of the Democratic Republic of Vietnam.&lt;SEP&gt;A Vietnamese revolutionary leader and the founder of the Democratic Republic of Vietnam, serving as its President from 1945 to 1969.&lt;SEP&gt;A Vietnamese revolutionary leader and the founding father of the Democratic Republic of Vietnam, known for his role in the communist movement and national liberation.&lt;SEP&gt;Founding father of the Democratic Republic of Vietnam and key figure in the Vietnam War.&lt;SEP&gt;Leader of the Viet Minh and key figure in the Vietnamese independence movement.&lt;SEP&gt;The founding father of modern Vietnam and a key figure in the literacy campaign, whose name was used for the first teacher training course.&lt;SEP&gt;The founding father of modern Vietnam and a key figure in the struggle for Vietnamese independence.&lt;SEP&gt;The founding father of modern Vietnam and a key leader in the struggle for independence from French colonial rule.&lt;SEP&gt;The founding father of the Democratic Republic of Vietnam and a key figure in the Vietnamese independence movement.&lt;SEP&gt;The founding father of the Democratic Republic of Vietnam and a key figure in the Vietnamese struggle for independence.&lt;SEP&gt;The founding father of the Democratic Republic of Vietnam and a key leader during the Vietnam War.&lt;SEP&gt;The founding father of the Democratic Republic of Vietnam and a key leader of the Viet Minh.&lt;SEP&gt;The founding father of the Democratic Republic of Vietnam, leader of the Viet Minh and the Communist Party of Vietnam, known for his role in the Vietnam War and the struggle for Vietnamese independence.&lt;SEP&gt;The leader of the Vietnamese independence movement and the first President of Vietnam.&lt;SEP&gt;The leader of the Việt Minh and a key figure in the Vietnamese independence movement.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3&lt;SEP&gt;chunk-a16697e55b3449b6cdc1537bf109aa54&lt;SEP&gt;chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf&lt;SEP&gt;chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5&lt;SEP&gt;chunk-0f196ada49a985bc9df75386c6ffd87d&lt;SEP&gt;chunk-8b6338274e7eca0a0b7152a9f708c93b&lt;SEP&gt;chunk-3543a8b6fd6dffd9d055abfff11bc755&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["BÁC HỒ", "NGUYEN SINH CUNG", "NGUYỄN SINH CUNG", "NGUYỄN TẤT THÀNH", "NGUYỄN ÁI QUỐC", "NONE"]</data>
+      <data key="d6">1890-1969&lt;SEP&gt;unknown</data>
+      <data key="d5">Hà Nội, Vietnam&lt;SEP&gt;Vietnam</data>
+    </node>
+    <node id="VIỆT MINH">
+      <data key="d0">VIỆT MINH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A communist-led resistance movement in Vietnam that fought against French colonial rule and later against the United States during the Vietnam War.&lt;SEP&gt;A communist-led resistance movement in Vietnam that fought against French colonial rule and later against the United States.&lt;SEP&gt;A communist-led resistance movement in Vietnam that fought against French colonial rule.&lt;SEP&gt;A communist-led resistance movement that fought for Vietnamese independence from French colonial rule.&lt;SEP&gt;A national independence coalition formed to fight for Vietnam's independence from French colonial rule.&lt;SEP&gt;A national independence coalition formed to seek independence for Vietnam from French colonial rule.&lt;SEP&gt;A national independence coalition formed to seek independence from French colonial rule in Vietnam.&lt;SEP&gt;A national independence coalition in Vietnam that fought against Japanese occupation and French colonial rule.&lt;SEP&gt;A national liberation movement in Vietnam that fought against Japanese occupation and later against French colonial rule.&lt;SEP&gt;A nationalist and communist-led resistance movement in Vietnam that fought against French colonial rule.&lt;SEP&gt;A revolutionary movement in Vietnam that fought for independence from French colonial rule and later against Japanese occupation.&lt;SEP&gt;A revolutionary organization in Vietnam that fought for independence from French colonial rule and against Japanese occupation during World War II.&lt;SEP&gt;A revolutionary organization that fought for Vietnamese independence from French colonial rule during the First Indochina War.</data>
+      <data key="d3">chunk-88158cd0bbabdf8db5b6e0c2bdc2d9f7&lt;SEP&gt;chunk-034d93f11db7980e04edade9f244ef2a&lt;SEP&gt;chunk-736f9060b45f2d790ed1f0bef2339269&lt;SEP&gt;chunk-bff77f02dc6db2b37fb0cf16a8c987e9&lt;SEP&gt;chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606&lt;SEP&gt;chunk-0e897ab3af5474d9fd99cf7341199ffe&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479&lt;SEP&gt;chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-8b6338274e7eca0a0b7152a9f708c93b&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1941-1945&lt;SEP&gt;1941-1954&lt;SEP&gt;1941-1975&lt;SEP&gt;1945&lt;SEP&gt;1945-1954&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="VÕ NGUYÊN GIÁP">
+      <data key="d0">VÕ NGUYÊN GIÁP</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A general in the Vietnam People's Army and a key military commander during the First Indochina War and the Vietnam War.&lt;SEP&gt;A general in the Vietnam People's Army and a key military commander during the Vietnam War.&lt;SEP&gt;A prominent Vietnamese general and military commander during the Vietnam War, known for his strategic leadership in battles against French and American forces.&lt;SEP&gt;A prominent Vietnamese general and military commander who played a key role in the Vietnam War and the struggle for independence.&lt;SEP&gt;A prominent Vietnamese general and military leader who played a key role in the victory at Điện Biên Phủ.&lt;SEP&gt;A prominent Vietnamese general and military strategist during the Vietnam War.&lt;SEP&gt;A prominent Vietnamese general known for his leadership in the First Indochina War and the Vietnam War.&lt;SEP&gt;A prominent general in the Viet Minh and the commander of the Viet Minh forces during the First Indochina War.&lt;SEP&gt;A prominent general in the Vietnam People's Army, known for his leadership during the Battle of Dien Bien Phu.&lt;SEP&gt;A prominent general in the Việt Minh and a key military leader during the First Indochina War.&lt;SEP&gt;A prominent military commander in Vietnam who played a key role in the resistance against Japanese and later French forces.&lt;SEP&gt;A prominent military leader of the Việt Minh who commanded forces during the uprising.</data>
+      <data key="d3">chunk-88158cd0bbabdf8db5b6e0c2bdc2d9f7&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606&lt;SEP&gt;chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479&lt;SEP&gt;chunk-d730df6ec48f37a2e31e78626e53f5a5&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf&lt;SEP&gt;chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5&lt;SEP&gt;chunk-0f196ada49a985bc9df75386c6ffd87d&lt;SEP&gt;chunk-8b6338274e7eca0a0b7152a9f708c93b&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d4">["NONE", "ĐẠI TƯỚNG"]</data>
+      <data key="d6">1911-2013&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam&lt;SEP&gt;unknown</data>
+    </node>
+    <node id="ĐẢNG LAO ĐỘNG VIỆT NAM">
+      <data key="d0">ĐẢNG LAO ĐỘNG VIỆT NAM</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The Labor Party of Vietnam, the name adopted by the Communist Party of Vietnam in 1951, focusing on socialist policies and reforms.&lt;SEP&gt;The Workers' Party of Vietnam, which was the ruling party in North Vietnam before the reunification of the country.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1951-1976</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="DIÊN AN">
+      <data key="d0">DIÊN AN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A location in China where Nguyễn Ái Quốc moved during his revolutionary activities in the late 1930s.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Yanan, China</data>
+    </node>
+    <node id="ĐẠI VIỆT QUỐC DÂN ĐẢNG">
+      <data key="d0">ĐẠI VIỆT QUỐC DÂN ĐẢNG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A political party in Vietnam that was active during the struggle for independence from French colonial rule.&lt;SEP&gt;A political party in Vietnam that was part of the national movement against colonial rule.&lt;SEP&gt;A political party that aimed for Vietnamese independence and was involved in the political landscape during the early 20th century.&lt;SEP&gt;The Great Vietnam Nationalist Party, a political party active in the early 20th century.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf&lt;SEP&gt;chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1927-1945&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HOÀNG THỊ LOAN">
+      <data key="d0">HOÀNG THỊ LOAN</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">Hồ Chí Minh's mother, who passed away when he was young.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỘI LIÊN HIỆP THUỘC ĐỊA">
+      <data key="d0">HỘI LIÊN HIỆP THUỘC ĐỊA</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An organization founded by Nguyễn Ái Quốc and other patriots to promote anti-colonial efforts.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1921</data>
+    </node>
+    <node id="TÙNG HÓA">
+      <data key="d0">TÙNG HÓA</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A hot spring area in Vietnam where Hồ Chí Minh went for health treatment during the 1960s.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="BẮC KẠN">
+      <data key="d0">BẮC KẠN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A province in northeastern Vietnam, significant during the First Indochina War as a site of military operations.&lt;SEP&gt;A province in northern Vietnam involved in the military actions against Japanese forces in August 1945.&lt;SEP&gt;A province in northern Vietnam where significant military actions took place during the Việt Bắc campaign.&lt;SEP&gt;A town in Vietnam where significant military actions took place during the French occupation.</data>
+      <data key="d3">chunk-4d1dd1e362d5b7b53f17431ab05a898b&lt;SEP&gt;chunk-736f9060b45f2d790ed1f0bef2339269&lt;SEP&gt;chunk-8b6338274e7eca0a0b7152a9f708c93b&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TRẦN ĐĂNG NINH">
+      <data key="d0">TRẦN ĐĂNG NINH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A member of the Việt Minh who participated in the national uprising in August 1945.&lt;SEP&gt;A prominent Vietnamese communist politician and member of the Communist Party of Vietnam, known for his role in the party's leadership during the 1950s.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam&lt;SEP&gt;unknown</data>
+    </node>
+    <node id="BẮC KINH">
+      <data key="d0">BẮC KINH</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">The capital city of China, known for its historical significance and as a political center.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">China</data>
+    </node>
+    <node id="PHONG TRÀO GIẢI PHÓNG DÂN TỘC">
+      <data key="d0">PHONG TRÀO GIẢI PHÓNG DÂN TỘC</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A movement focused on the liberation of nations from colonial rule and imperialism.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4">["NONE"]</data>
+    </node>
+    <node id="ĐẢNG CỘNG SẢN">
+      <data key="d0">ĐẢNG CỘNG SẢN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The Communist Party of Vietnam, which played a significant role in the country's political landscape.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1951-present</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỘI NGHỊ BAN THƯỜNG VỤ TRUNG ƯƠNG">
+      <data key="d0">HỘI NGHỊ BAN THƯỜNG VỤ TRUNG ƯƠNG</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A central committee meeting that decided to destroy rice stocks to alleviate famine in Vietnam.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="THƯỢNG HẢI">
+      <data key="d0">THƯỢNG HẢI</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in China where Nguyễn Ái Quốc went after being released from prison in Hong Kong.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Shanghai, China</data>
+    </node>
+    <node id="QUÂN ĐỘI LIÊN HIỆP PHÁP">
+      <data key="d0">QUÂN ĐỘI LIÊN HIỆP PHÁP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The French Union Army that fought in Vietnam during the First Indochina War.&lt;SEP&gt;The French Union Army that fought in the First Indochina War against the Viet Minh.</data>
+      <data key="d3">chunk-88158cd0bbabdf8db5b6e0c2bdc2d9f7&lt;SEP&gt;chunk-bff77f02dc6db2b37fb0cf16a8c987e9</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1954&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỘI NÔNG DÂN CỨU QUỐC">
+      <data key="d0">HỘI NÔNG DÂN CỨU QUỐC</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An organization formed to involve farmers in the Vietnamese independence movement.&lt;SEP&gt;An organization founded by Nguyễn Ái Quốc to involve farmers in the struggle for independence.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1941&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="VIỆT CÁCH">
+      <data key="d0">VIỆT CÁCH</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A nationalist organization that participated in the struggle for Vietnamese independence alongside Việt Minh.&lt;SEP&gt;A political organization that participated in the government of the Democratic Republic of Vietnam.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945-present&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="THÁI LAN">
+      <data key="d0">THÁI LAN</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A country where Nguyễn Ái Quốc operated and trained Vietnamese expatriates in 1928.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Thailand</data>
+    </node>
+    <node id="THÀNH PHỐ HỒ CHÍ MINH">
+      <data key="d0">THÀNH PHỐ HỒ CHÍ MINH</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">The largest city in Vietnam, formerly known as Saigon, renamed in honor of Hồ Chí Minh after the reunification of Vietnam.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["GIA ĐỊNH", "SÀI GÒN"]</data>
+      <data key="d6">1976</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="LIÊN XÔ">
+      <data key="d0">LIÊN XÔ</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">Former socialist state in Eurasia, known for its role in World War II and the Cold War.&lt;SEP&gt;Soviet Union, part of the Allies during World War II, played a crucial role in defeating the Axis powers.&lt;SEP&gt;The former Soviet Union, a socialist state that existed from 1922 to 1991, known for its influence in global politics during the Cold War.</data>
+      <data key="d3">chunk-d3f430fa4a2380ef2edc67d4dc52b6e8&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1922-1991&lt;SEP&gt;unknown</data>
+      <data key="d5">Eurasia&lt;SEP&gt;Soviet Union</data>
+    </node>
+    <node id="NGÔ ĐÌNH DIỆM">
+      <data key="d0">NGÔ ĐÌNH DIỆM</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">The first President of South Vietnam, known for his opposition to communism and his role in the Vietnam War.</data>
+      <data key="d3">chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1901-1963</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="HỘI PHỤ NỮ CỨU QUỐC">
+      <data key="d0">HỘI PHỤ NỮ CỨU QUỐC</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">An organization established to mobilize women in support of the Vietnamese independence movement.&lt;SEP&gt;An organization founded by Nguyễn Ái Quốc to mobilize women in the national liberation movement.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1941&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="QUẾ LÂM">
+      <data key="d0">QUẾ LÂM</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">A city in China where Nguyễn Ái Quốc worked with the Bát lộ quân during the late 1930s.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Guilin, China</data>
+    </node>
+    <node id="MOSKVA">
+      <data key="d0">MOSKVA</data>
+      <data key="d1">PLACE</data>
+      <data key="d2">The capital city of Russia, historically significant as a center of political power and influence.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4">["MOSCOW"]</data>
+      <data key="d5">Russia</data>
+    </node>
+    <node id="TAĐÊÔ LÊ HỮU TỪ">
+      <data key="d0">TAĐÊÔ LÊ HỮU TỪ</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Vietnamese bishop who received congratulations from Hồ Chí Minh in August 1945.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="LIÊU TRỌNG KHẢI">
+      <data key="d0">LIÊU TRỌNG KHẢI</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Vietnamese revolutionary leader who served as the president of the Hội Liên hiệp các dân tộc bị áp bức ở Á Đông.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="PHONG TRÀO VIỆT MINH">
+      <data key="d0">PHONG TRÀO VIỆT MINH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A revolutionary movement in Vietnam that fought for independence from colonial rule.</data>
+      <data key="d3">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TRẦN HUY LIỆU">
+      <data key="d0">TRẦN HUY LIỆU</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Vietnamese politician and member of the provisional government during the August Revolution.&lt;SEP&gt;A Việt Minh leader involved in the revolutionary efforts in August 1945.&lt;SEP&gt;Minister of Information and Propaganda in the provisional government of Vietnam in 1945.</data>
+      <data key="d3">chunk-88af6729e704917f8e13caff7e20e5c9&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380&lt;SEP&gt;chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1906-1984&lt;SEP&gt;unknown</data>
+      <data key="d5">Vietnam&lt;SEP&gt;unknown</data>
+    </node>
+    <node id="PHONG TRÀO ĐỘC LẬP VIỆT MINH">
+      <data key="d0">PHONG TRÀO ĐỘC LẬP VIỆT MINH</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">The Viet Minh independence movement, which fought for Vietnam's independence from French colonial rule.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1941-1945</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="NGUYỄN ÁI QUỐC">
+      <data key="d0">NGUYỄN ÁI QUỐC</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A prominent Vietnamese revolutionary leader who played a key role in the establishment of the Communist Party of Vietnam and the fight for Vietnamese independence.&lt;SEP&gt;A prominent Vietnamese revolutionary leader who played a key role in the founding of the Democratic Republic of Vietnam.&lt;SEP&gt;The name adopted by Nguyễn Tất Thành during his revolutionary activities in France and later as a leader of Vietnam.&lt;SEP&gt;The revolutionary name of Hồ Chí Minh, the founding father of modern Vietnam.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf&lt;SEP&gt;chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d4">["HỒ CHÍ MINH", "NONE"]</data>
+      <data key="d6">1890-1969</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="TƯỞNG GIỚI THẠCH">
+      <data key="d0">TƯỞNG GIỚI THẠCH</data>
+      <data key="d1">PERSON</data>
+      <data key="d2">A Chinese military leader whose military academy was attended by Vietnamese students sent by Nguyễn Ái Quốc.&lt;SEP&gt;The leader of the Republic of China who interacted with Hồ Chí Minh during the independence movement.</data>
+      <data key="d3">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1887-1975</data>
+      <data key="d5">China</data>
+    </node>
+    <node id="CHIẾN DỊCH ĐIỆN BIÊN PHỦ">
+      <data key="d0">CHIẾN DỊCH ĐIỆN BIÊN PHỦ</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A major military campaign during the First Indochina War, leading to the defeat of French forces.&lt;SEP&gt;A significant military campaign during the First Indochina War, aimed at defeating French forces in Vietnam.&lt;SEP&gt;A significant military campaign during the First Indochina War, where the Viet Minh forces defeated the French colonial army.</data>
+      <data key="d3">chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-3543a8b6fd6dffd9d055abfff11bc755&lt;SEP&gt;chunk-83ae32eeb8d1d9abf3dd10f97598877f</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1954</data>
+      <data key="d5">Vietnam&lt;SEP&gt;Điện Biên Phủ, Vietnam</data>
+    </node>
+    <node id="TỔNG BÍ THƯ BAN CHẤP HÀNH TRUNG ƯƠNG">
+      <data key="d0">TỔNG BÍ THƯ BAN CHẤP HÀNH TRUNG ƯƠNG</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The General Secretary of the Central Committee, a key leadership position in the Communist Party of Vietnam.</data>
+      <data key="d3">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1956-1960</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="ĐẢNG XÃ HỘI PHÁP">
+      <data key="d0">ĐẢNG XÃ HỘI PHÁP</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A political party in France that Nguyễn Tất Thành joined before becoming a communist.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d5">France</data>
+    </node>
+    <node id="CỘNG SẢN QUỐC TẾ">
+      <data key="d0">CỘNG SẢN QUỐC TẾ</data>
+      <data key="d1">CONCEPT</data>
+      <data key="d2">An international movement aimed at promoting communism and supporting communist parties worldwide.</data>
+      <data key="d3">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d4">["NONE"]</data>
+    </node>
+    <node id="ĐẠI HỘI LẦN THỨ 18 CỦA ĐẢNG XÃ HỘI PHÁP">
+      <data key="d0">ĐẠI HỘI LẦN THỨ 18 CỦA ĐẢNG XÃ HỘI PHÁP</data>
+      <data key="d1">EVENT</data>
+      <data key="d2">A congress of the French Socialist Party attended by Nguyễn Ái Quốc before he left the party.</data>
+      <data key="d3">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1920</data>
+    </node>
+    <node id="BÁO NHÂN DÂN">
+      <data key="d0">BÁO NHÂN DÂN</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The official newspaper of the Communist Party of Vietnam, used for disseminating party policies and news.</data>
+      <data key="d3">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1951-present</data>
+      <data key="d5">Vietnam</data>
+    </node>
+    <node id="VIETNAM DÂN CHỦ CỘNG HÒA">
+      <data key="d0">VIETNAM DÂN CHỦ CỘNG HÒA</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d2">Hồ Chí Minh was the leader of the Democratic Republic of Vietnam, guiding its establishment and policies.</data>
+      <data key="d3">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d4" />
+    </node>
+    <node id="TRUNG ĐOÀN BỘ BINH 148">
+      <data key="d0">TRUNG ĐOÀN BỘ BINH 148</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">A military regiment involved in the Battle of Điện Biên Phủ during the First Indochina War.</data>
+      <data key="d3">chunk-330c7eaf50f4c3138769d5f7b4b2d6a5</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1953-1954</data>
+      <data key="d5">Điện Biên Phủ, Vietnam</data>
+    </node>
+    <node id="TRUNG HOA DÂN QUỐC">
+      <data key="d0">TRUNG HOA DÂN QUỐC</data>
+      <data key="d1">ORGANIZATION</data>
+      <data key="d2">The government of China during the period of the Republic, which interacted with Vietnamese leaders during the independence movement.</data>
+      <data key="d3">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d4">["NONE"]</data>
+      <data key="d6">1912-1949</data>
+      <data key="d5">China</data>
+    </node>
+    <edge source="QUẢNG TRƯỜNG PUGINIER" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh chose Quảng trường Puginier for the Declaration of Independence ceremony.</data>
+      <data key="d9">location choice</data>
+      <data key="d10">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN PHÁP" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc co-founded the Đảng Cộng sản Pháp after leaving the Socialist Party.</data>
+      <data key="d9">co-founded</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NAM KỲ" target="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG">
+      <data key="d7">8.0</data>
+      <data key="d8">The Communist Party of Indochina was involved in uprisings in Nam Kỳ against local authorities.</data>
+      <data key="d9">involved, uprising</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="MÔSKVA" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc studied at the Lenin International School in Moscow from 1934 to 1935.</data>
+      <data key="d9">studied, education</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1934-1935</data>
+    </edge>
+    <edge source="CỐC BÓ" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc conducted revolutionary activities at Cốc Bó starting February 8, 1941.</data>
+      <data key="d9">conducted activities, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1941</data>
+    </edge>
+    <edge source="TRẦN VĂN GIÀU" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Trần Văn Giàu called for unity around Ho Chi Minh's government during the ceremony.</data>
+      <data key="d9">call for unity</data>
+      <data key="d10">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CÁCH MẠNG THÁNG TÁM" target="VIỆT MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">The Việt Minh led the August Revolution to gain control of Vietnam from Japanese and French forces.</data>
+      <data key="d9">led, revolution</data>
+      <data key="d10">chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CÁCH MẠNG THÁNG TÁM" target="HỒ CHÍ MINH">
+      <data key="d7">19.0</data>
+      <data key="d8">Ho Chi Minh led the August Revolution that established the Democratic Republic of Vietnam.&lt;SEP&gt;Hồ Chí Minh led the Việt Minh during the August Revolution, which established the Democratic Republic of Vietnam.</data>
+      <data key="d9">leadership, revolution&lt;SEP&gt;led, revolution</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CÁCH MẠNG THÁNG TÁM" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">Võ Nguyên Giáp played a significant role in the military aspects of the August Revolution.</data>
+      <data key="d9">military role, revolution</data>
+      <data key="d10">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CÁCH MẠNG THÁNG TÁM" target="QUẢNG TRƯỜNG BA ĐÌNH">
+      <data key="d7">8.0</data>
+      <data key="d8">The August Revolution was celebrated at Quảng Trường Ba Đình.</data>
+      <data key="d9">celebration, location</data>
+      <data key="d10">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CÁCH MẠNG THÁNG TÁM" target="QUÂN PHÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">The French military opposed the August Revolution and fired on protestors.</data>
+      <data key="d9">opposition, violence</data>
+      <data key="d10">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CÁCH MẠNG THÁNG TÁM" target="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG">
+      <data key="d7">10.0</data>
+      <data key="d8">The Communist Party played a crucial role in the August Revolution for independence.</data>
+      <data key="d9">role, revolution</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="VIỆT QUỐC" target="HỒ CHÍ MINH">
+      <data key="d7">7.0</data>
+      <data key="d8">Hồ Chí Minh included Việt Quốc in the government structure of the Democratic Republic of Vietnam.</data>
+      <data key="d9">political inclusion</data>
+      <data key="d10">chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="TƯYÊN NGÔN NHÂN QUYỀN VÀ DÂN QUYỀN" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh referenced the Declaration of Human Rights and Civil Rights in his speech.</data>
+      <data key="d9">referenced, speech</data>
+      <data key="d10">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="STALIN" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh sought support from Stalin for Vietnam's independence and communist policies.</data>
+      <data key="d9">support, alliance</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1950</data>
+    </edge>
+    <edge source="STALIN" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Stalin was the leader of the Soviet Union during Nguyễn Ái Quốc's revolutionary activities in the 1930s.</data>
+      <data key="d9">leader, relationship</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1930s</data>
+    </edge>
+    <edge source="PHÁP" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">Giáp's strategies directly countered the French military tactics during the war.</data>
+      <data key="d9">strategies, military tactics</data>
+      <data key="d10">chunk-d730df6ec48f37a2e31e78626e53f5a5</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="PHÁP" target="CHIẾN DỊCH ĐIỆN BIÊN PHỦ">
+      <data key="d7">10.0</data>
+      <data key="d8">French forces were defeated during the Dien Bien Phu campaign against the Vietnam People's Army.</data>
+      <data key="d9">defeated, military conflict</data>
+      <data key="d10">chunk-d730df6ec48f37a2e31e78626e53f5a5</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="PHÁP" target="XÔ VIẾT NGHỆ TĨNH">
+      <data key="d7">9.0</data>
+      <data key="d8">The French colonial government suppressed the Xô Viết Nghệ Tĩnh movement and its local governments.</data>
+      <data key="d9">suppressed, opposed</data>
+      <data key="d10">chunk-b85a468b1c70c4258d22a21533c6f788</data>
+      <data key="d11">1930-1931</data>
+    </edge>
+    <edge source="PHÁP" target="CHIẾN DỊCH VIỆT BẮC">
+      <data key="d7">9.0</data>
+      <data key="d8">The French forces were the opposing side in the Việt Bắc campaign against the Việt Minh.</data>
+      <data key="d9">opposing forces</data>
+      <data key="d10">chunk-736f9060b45f2d790ed1f0bef2339269</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="CUỘC KHỞI NGHĨA" target="HỒ CHÍ MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">Hồ Chí Minh led the national uprising and the establishment of the new government.</data>
+      <data key="d9">leadership, uprising</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CUỘC KHỞI NGHĨA" target="THÁI BÌNH">
+      <data key="d7">8.0</data>
+      <data key="d8">The uprising in Thái Bình was part of the broader national uprising led by the Việt Minh.</data>
+      <data key="d9">uprising, location</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CUỘC KHỞI NGHĨA" target="HÀ NỘI">
+      <data key="d7">9.0</data>
+      <data key="d8">The rally in Hà Nội was a significant event during the national uprising.</data>
+      <data key="d9">rally, uprising</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CUỘC KHỞI NGHĨA" target="HUẾ">
+      <data key="d7">9.0</data>
+      <data key="d8">The successful uprising in Huế was a key event in the national revolution.</data>
+      <data key="d9">uprising, success</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CUỘC KHỞI NGHĨA" target="SÀI GÒN">
+      <data key="d7">8.0</data>
+      <data key="d8">The uprising in Sài Gòn was part of the national movement against colonial rule.</data>
+      <data key="d9">uprising, location</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CUỘC KHỞI NGHĨA" target="BẮC KẠN">
+      <data key="d7">8.0</data>
+      <data key="d8">Bắc Kạn was involved in the military actions against Japanese forces during the uprising.</data>
+      <data key="d9">location, military action</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CUỘC KHỞI NGHĨA" target="TUYÊN QUANG">
+      <data key="d7">8.0</data>
+      <data key="d8">Tuyên Quang was a site of military activity during the Việt Minh uprising.</data>
+      <data key="d9">location, military action</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="MARCEL BIGEARD" target="HỒ CHÍ MINH">
+      <data key="d7">6.0</data>
+      <data key="d8">Marcel Bigeard visited Vietnam and interacted with Vietnamese leaders including Hồ Chí Minh.</data>
+      <data key="d9">visit, interaction</data>
+      <data key="d10">chunk-0f196ada49a985bc9df75386c6ffd87d</data>
+      <data key="d11">1993</data>
+    </edge>
+    <edge source="TỔNG TUYỂN CỬ" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh was elected as President following the general election in 1946, solidifying his leadership.</data>
+      <data key="d9">election, leadership</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1946</data>
+    </edge>
+    <edge source="TRƯỜNG DỤC THANH" target="NGUYỄN TẤT THÀNH">
+      <data key="d7">15.0</data>
+      <data key="d8">Nguyễn Tất Thành taught at Trường Dục Thanh, contributing to education and youth development.&lt;SEP&gt;Nguyễn Tất Thành taught physical education and Vietnamese language at Trường Dục Thanh.</data>
+      <data key="d9">taught&lt;SEP&gt;teaching, education</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẠI ĐOÀN 316" target="TƯỚNG GIÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">Giáp ordered the Đại đoàn 316 to engage in combat operations at Điện Biên Phủ.</data>
+      <data key="d9">commanded, military leadership</data>
+      <data key="d10">chunk-330c7eaf50f4c3138769d5f7b4b2d6a5</data>
+      <data key="d11">1953-1954</data>
+    </edge>
+    <edge source="ĐẠI ĐOÀN 316" target="CHIẾN DỊCH ĐIỆN BIÊN PHỦ">
+      <data key="d7">8.0</data>
+      <data key="d8">The unit conducted assaults from the east during the campaign.</data>
+      <data key="d9">assault, military operation</data>
+      <data key="d10">chunk-b38082a605cfb4416deeb7c5d51d8dbc</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh was a founding member of the Indochinese Communist Party and later dissolved it.</data>
+      <data key="d9">founding, dissolution</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="BẮC KỲ">
+      <data key="d7">9.0</data>
+      <data key="d8">The party addressed the famine crisis in Bắc Kỳ by destroying rice stocks.</data>
+      <data key="d9">addressed, famine</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1944-1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="THÁI BÌNH">
+      <data key="d7">8.0</data>
+      <data key="d8">The party organized rice collection efforts in Thái Bình for the needy.</data>
+      <data key="d9">organized, collection</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="HÀ NỘI">
+      <data key="d7">9.0</data>
+      <data key="d8">The party led actions against Japanese rice stocks in Hanoi.</data>
+      <data key="d9">led, actions</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="SÀI GÒN">
+      <data key="d7">9.0</data>
+      <data key="d8">The party's activities in Saigon included rice distribution and revolutionary actions.</data>
+      <data key="d9">activities, distribution</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="QUỐC HỘI">
+      <data key="d7">8.0</data>
+      <data key="d8">The National Assembly was influenced by the policies of the Indochinese Communist Party.</data>
+      <data key="d9">influence, political</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1946-present</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="CAO TRÀO KHÁNG NHẬT CỨU NƯỚC">
+      <data key="d7">9.0</data>
+      <data key="d8">The Indochinese Communist Party organized the resistance movement against Japanese occupation.</data>
+      <data key="d9">organized, resistance</data>
+      <data key="d10">chunk-0e897ab3af5474d9fd99cf7341199ffe</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="BẮC NINH">
+      <data key="d7">8.0</data>
+      <data key="d8">The Indochinese Communist Party led uprisings in Bac Ninh during the resistance against Japanese rule.</data>
+      <data key="d9">uprising, leadership</data>
+      <data key="d10">chunk-0e897ab3af5474d9fd99cf7341199ffe</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="QUẢNG NGÃI">
+      <data key="d7">9.0</data>
+      <data key="d8">The Communist Party of Indochina organized and led the uprising in Quảng Ngãi.</data>
+      <data key="d9">led, organized</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="BẮC TRUNG KỲ">
+      <data key="d7">9.0</data>
+      <data key="d8">The party's actions to alleviate famine also affected Bắc Trung Kỳ.</data>
+      <data key="d9">addressed, famine</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1944-1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="HỘI NGHỊ BAN THƯỜNG VỤ TRUNG ƯƠNG">
+      <data key="d7">8.0</data>
+      <data key="d8">The Central Committee meeting led to the decision by the Communist Party to destroy rice stocks.</data>
+      <data key="d9">decision, meeting</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="PHÚ THỌ">
+      <data key="d7">8.0</data>
+      <data key="d8">In Phú Thọ, the party led efforts to destroy rice stocks during the famine.</data>
+      <data key="d9">led, famine</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="NHO QUAN">
+      <data key="d7">8.0</data>
+      <data key="d8">In Nho Quan, the party organized rice distribution efforts after stock destruction.</data>
+      <data key="d9">organized, distribution</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="GIA VIỄN">
+      <data key="d7">8.0</data>
+      <data key="d8">The party was involved in the rice stock destruction in Gia Viễn.</data>
+      <data key="d9">involved, destruction</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="HẢI DƯƠNG">
+      <data key="d7">8.0</data>
+      <data key="d8">In Hải Dương, the party led the destruction of rice stocks during the famine.</data>
+      <data key="d9">led, destruction</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="TỔNG KHỞI NGHĨA">
+      <data key="d7">10.0</data>
+      <data key="d8">The party led the general uprising to seize power from colonial authorities.</data>
+      <data key="d9">led, uprising</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG" target="PHONG TRÀO VIỆT MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">The Viet Minh movement was supported and led by the Communist Party during the revolution.</data>
+      <data key="d9">supported, led</data>
+      <data key="d10">chunk-ddf964e1b851b899dbd827533184ebb4</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="TRƯỜNG QUỐC HỌC HUẾ" target="NGUYỄN SINH CUNG">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Sinh Cung studied at Trường Quốc học Huế, which was significant in his education.</data>
+      <data key="d9">education, school</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="QUỐC HỘI KHÓA I" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">The first National Assembly elected Hồ Chí Minh as its president.</data>
+      <data key="d9">election, presidency</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1946</data>
+    </edge>
+    <edge source="OSS" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh worked with the OSS for support against Japanese forces during World War II.</data>
+      <data key="d9">worked, support</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1942-1945</data>
+    </edge>
+    <edge source="PHẠM VĂN ĐỒNG" target="HỒ CHÍ MINH">
+      <data key="d7">18.0</data>
+      <data key="d8">Hồ Chí Minh collaborated closely with Phạm Văn Đồng in the government of North Vietnam.&lt;SEP&gt;Phạm Văn Đồng was a close associate of Hồ Chí Minh and participated in negotiations with the French.</data>
+      <data key="d9">collaborated, government&lt;SEP&gt;political alliance</data>
+      <data key="d10">chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1945-1969&lt;SEP&gt;1946</data>
+    </edge>
+    <edge source="CHỦ TỊCH NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA" target="HỒ CHÍ MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">Hồ Chí Minh was the first President of the Democratic Republic of Vietnam, shaping its early policies.</data>
+      <data key="d9">presidency, leadership</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1945-1969</data>
+    </edge>
+    <edge source="HÀ NỘI" target="VIỆT MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Việt Minh gained control of Hanoi during the August Revolution.</data>
+      <data key="d9">gained control</data>
+      <data key="d10">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="HÀ NỘI" target="HỒ CHÍ MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">Hồ Chí Minh lived and worked in Hà Nội, which was the center of political activity during his leadership.</data>
+      <data key="d9">resided, political center</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="HÀ NỘI" target="THÁI BÌNH">
+      <data key="d7">8.0</data>
+      <data key="d8">The protests in Thái Bình were part of the broader revolutionary activities that included the rally in Hà Nội.</data>
+      <data key="d9">protests, connection</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="HÀ NỘI" target="QUẢNG TRƯỜNG BA ĐÌNH">
+      <data key="d7">9.0</data>
+      <data key="d8">Quảng trường Ba Đình is located in Hanoi and is significant for historical events.</data>
+      <data key="d9">location, significance</data>
+      <data key="d10">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="HÀ NỘI" target="PHONG TRÀO BÌNH DÂN HỌC VỤ">
+      <data key="d7">9.0</data>
+      <data key="d8">The literacy campaign was launched in Hanoi, where significant educational activities occurred.</data>
+      <data key="d9">location, launch</data>
+      <data key="d10">chunk-a16697e55b3449b6cdc1537bf109aa54</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="HÀ NỘI" target="VIETNAM DÂN CHỦ CỘNG HÒA">
+      <data key="d7">10.0</data>
+      <data key="d8">Hà Nội was the capital of the Democratic Republic of Vietnam.</data>
+      <data key="d9">capital, location</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1945-present</data>
+    </edge>
+    <edge source="HÀ NỘI" target="TẾT MẬU THÂN">
+      <data key="d7">9.0</data>
+      <data key="d8">The Tết Mậu Thân offensive was coordinated from Hà Nội as part of the military strategy against South Vietnam.</data>
+      <data key="d9">coordinated, military operation</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">1968</data>
+    </edge>
+    <edge source="CHÍNH PHỦ LIÊN HIỆP KHÁNG CHIẾN" target="HỒ CHÍ MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">Hồ Chí Minh led the coalition government formed after the first National Assembly election.</data>
+      <data key="d9">leadership, coalition</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1946</data>
+    </edge>
+    <edge source="TRƯỜNG BÁ NGHỆ" target="NGUYỄN TẤT THÀNH">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Tất Thành studied at Trường Bá Nghệ to prepare for maritime work.</data>
+      <data key="d9">studied</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NGHỆ AN" target="XÔ VIẾT NGHỆ TĨNH">
+      <data key="d7">8.0</data>
+      <data key="d8">Nghệ An was one of the provinces where the Xô Viết Nghệ Tĩnh movement took place.</data>
+      <data key="d9">location, involved</data>
+      <data key="d10">chunk-b85a468b1c70c4258d22a21533c6f788</data>
+      <data key="d11">1930-1931</data>
+    </edge>
+    <edge source="NGHỆ AN" target="NGUYỄN SINH CUNG">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Sinh Cung was born in Nghệ An province and lived there during his early childhood.</data>
+      <data key="d9">birthplace, childhood</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1890-1895</data>
+    </edge>
+    <edge source="BỘ CHÍNH TRỊ" target="HỒ CHÍ MINH">
+      <data key="d7">20.0</data>
+      <data key="d8">Ho Chi Minh was a member of the Political Bureau, influencing decisions during the war.&lt;SEP&gt;Hồ Chí Minh was a key member of the Politburo, influencing major decisions during his leadership.</data>
+      <data key="d9">member, decision-making&lt;SEP&gt;political influence</data>
+      <data key="d10">chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">1944-1969&lt;SEP&gt;1951-1969</data>
+    </edge>
+    <edge source="QUẢNG TÂY" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh coordinated with communist leaders in Quảng Tây during his visits to China.</data>
+      <data key="d9">coordination, diplomacy</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1950</data>
+    </edge>
+    <edge source="CHIẾN TRANH ĐÔNG DƯƠNG" target="VIỆT MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">The Viet Minh were the primary force opposing French colonial rule during the Indochina War.</data>
+      <data key="d9">opposed, military</data>
+      <data key="d10">chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d11">1946-1954</data>
+    </edge>
+    <edge source="CHIẾN TRANH ĐÔNG DƯƠNG" target="HỒ CHÍ MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">Hồ Chí Minh was a key leader in the resistance against French colonial rule during the Indochina War.</data>
+      <data key="d9">leadership, resistance</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1946-1954</data>
+    </edge>
+    <edge source="CHIẾN TRANH ĐÔNG DƯƠNG" target="QUÂN ĐỘI NHÂN DÂN VIỆT NAM">
+      <data key="d7">10.0</data>
+      <data key="d8">The People's Army of Vietnam fought in the Indochina War against French colonial forces.</data>
+      <data key="d9">participation, conflict</data>
+      <data key="d10">chunk-0f196ada49a985bc9df75386c6ffd87d</data>
+      <data key="d11">1946-1954</data>
+    </edge>
+    <edge source="XÃ HỘI CHỦ NGHĨA" target="ĐẢNG CỘNG SẢN VIỆT NAM">
+      <data key="d7">8.0</data>
+      <data key="d8">The Communist Party of Vietnam promotes socialist ideology as part of its governance.</data>
+      <data key="d9">promotes, ideology</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="SÀI GÒN" target="QUẢNG TRƯỜNG BA ĐÌNH">
+      <data key="d7">8.0</data>
+      <data key="d8">People from Sài Gòn gathered at Quảng Trường Ba Đình for the revolution.</data>
+      <data key="d9">gathering, location</data>
+      <data key="d10">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="SÀI GÒN" target="VIETNAM DÂN CHỦ CỘNG HÒA">
+      <data key="d7">9.0</data>
+      <data key="d8">Sài Gòn was a significant location during the conflicts involving the Democratic Republic of Vietnam.</data>
+      <data key="d9">location, conflict</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1945-1975</data>
+    </edge>
+    <edge source="TƯỚNG GIÁP" target="TRUNG ĐOÀN BỘ BINH 148">
+      <data key="d7">9.0</data>
+      <data key="d8">Giáp commanded the Trung đoàn Bộ binh 148 during the battle at Điện Biên Phủ.</data>
+      <data key="d9">commanded, military leadership</data>
+      <data key="d10">chunk-330c7eaf50f4c3138769d5f7b4b2d6a5</data>
+      <data key="d11">1953-1954</data>
+    </edge>
+    <edge source="TƯỚNG GIÁP" target="BATTLE OF DIEN BIEN PHU">
+      <data key="d7">10.0</data>
+      <data key="d8">General Giáp commanded the Viet Minh forces during the battle, leading to a significant victory.</data>
+      <data key="d9">commanded, military victory</data>
+      <data key="d10">chunk-f100f9b8f8a44e9feab5585b3ba86690</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="MẶT TRẬN DÂN TỘC GIẢI PHÓNG MIỀN NAM VIỆT NAM" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh supported the establishment of the Front to unify efforts against the South Vietnamese government.</data>
+      <data key="d9">support, unification</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1960</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN VIỆT NAM" target="HỒ CHÍ MINH">
+      <data key="d7">40.0</data>
+      <data key="d8">Hồ Chí Minh founded the Communist Party of Vietnam and played a crucial role in its leadership.&lt;SEP&gt;Hồ Chí Minh was a founding figure and leader of the Communist Party of Vietnam.&lt;SEP&gt;Hồ Chí Minh was a founding member and leader of the Communist Party of Vietnam, guiding its policies and direction.&lt;SEP&gt;Hồ Chí Minh was the founding leader and served as the Chairman of the Communist Party of Vietnam.</data>
+      <data key="d9">founded, leadership&lt;SEP&gt;founder, leader&lt;SEP&gt;founder, leadership&lt;SEP&gt;founding figure, leader</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-3dc0b86d4c4782b7ec27555c268a58b3&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1930-1969&lt;SEP&gt;1930-present&lt;SEP&gt;1951-1969&lt;SEP&gt;unknown</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN VIỆT NAM" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">10.0</data>
+      <data key="d8">Nguyễn Ái Quốc established the Communist Party of Vietnam to lead the revolution against colonial rule.</data>
+      <data key="d9">founded, political party</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1930-present</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN VIỆT NAM" target="XÔ VIẾT NGHỆ TĨNH">
+      <data key="d7">18.0</data>
+      <data key="d8">The Communist Party of Vietnam directed the Xô Viết Nghệ Tĩnh uprising in 1930.&lt;SEP&gt;The Communist Party of Vietnam led the establishment of the Xô Viết Nghệ Tĩnh movement and local Soviet governments.</data>
+      <data key="d9">directed, uprising&lt;SEP&gt;led, organized</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-b85a468b1c70c4258d22a21533c6f788</data>
+      <data key="d11">1930&lt;SEP&gt;1930-1931</data>
+    </edge>
+    <edge source="ĐẢNG CỘNG SẢN VIỆT NAM" target="LÊ DUẨN">
+      <data key="d7">9.0</data>
+      <data key="d8">Lê Duẩn succeeded Hồ Chí Minh as the General Secretary of the Communist Party of Vietnam.</data>
+      <data key="d9">successor, leadership</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">1969-1986</data>
+    </edge>
+    <edge source="PHONG TRÀO NHÂN VĂN/GIAI PHẨM" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh's government suppressed the Nhân Văn/Giai Phẩm movement, which sought greater freedom of expression.</data>
+      <data key="d9">suppression, cultural movement</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1956-1958</data>
+    </edge>
+    <edge source="CUỘC BIỂU TÌNH CHỐNG SƯU DỊCH" target="NGUYỄN SINH CUNG">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Sinh Cung participated in the protest against tax collection, showcasing his early political activism.</data>
+      <data key="d9">protest, activism</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1908</data>
+    </edge>
+    <edge source="CAO TRÀO KHÁNG NHẬT CỨU NƯỚC" target="VIỆT MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">The Viet Minh led uprisings against Japanese forces during the resistance movement.</data>
+      <data key="d9">led, uprising</data>
+      <data key="d10">chunk-0e897ab3af5474d9fd99cf7341199ffe</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="HỘI QUỐC TẾ PHẢN XÂM LƯỢC VIỆT NAM" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc represented Việt Minh in the international organization opposing colonialism.</data>
+      <data key="d9">represented, opposed colonialism</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1942</data>
+    </edge>
+    <edge source="ĐẠI TƯỚNG" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">10.0</data>
+      <data key="d8">Võ Nguyên Giáp held the rank of Đại tướng, leading the military efforts during the campaign.</data>
+      <data key="d9">rank, leadership</data>
+      <data key="d10">chunk-b38082a605cfb4416deeb7c5d51d8dbc</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="TRẦN PHÚ" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">7.0</data>
+      <data key="d8">Trần Phú criticized Nguyễn Ái Quốc's policies during the 1930s.</data>
+      <data key="d9">criticized, relationship</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1930s</data>
+    </edge>
+    <edge source="ĐẠI HỘI ĐỒNG LIÊN ĐOÀN CHỐNG ĐẾ QUỐC" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc attended this congress to discuss anti-imperialist strategies.</data>
+      <data key="d9">attended, event</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1927</data>
+    </edge>
+    <edge source="HỘI PHỤ LÃO CỨU QUỐC" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">18.0</data>
+      <data key="d8">Nguyễn Ái Quốc founded the Hội Phụ lão Cứu quốc to engage elderly citizens in the struggle for independence.&lt;SEP&gt;Nguyễn Ái Quốc founded this organization to engage elderly citizens in the revolutionary efforts.</data>
+      <data key="d9">established, engaged&lt;SEP&gt;founded, organization</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1941&lt;SEP&gt;unknown</data>
+    </edge>
+    <edge source="HÀ HUY TẬP" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">7.0</data>
+      <data key="d8">Hà Huy Tập criticized Nguyễn Ái Quốc's policies during the 1930s.</data>
+      <data key="d9">criticized, relationship</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1930s</data>
+    </edge>
+    <edge source="CHIẾN DỊCH VIỆT BẮC" target="VIỆT MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">The Việt Minh conducted the Việt Bắc campaign against French forces to secure independence.</data>
+      <data key="d9">conducted, military campaign</data>
+      <data key="d10">chunk-736f9060b45f2d790ed1f0bef2339269</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="CHIẾN DỊCH VIỆT BẮC" target="BẮC KẠN">
+      <data key="d7">18.0</data>
+      <data key="d8">Bắc Kạn was a significant location during the Việt Bắc campaign against French forces.&lt;SEP&gt;The Việt Bắc campaign involved significant military actions in Bắc Kạn province.</data>
+      <data key="d9">location, military actions&lt;SEP&gt;location, military campaign</data>
+      <data key="d10">chunk-736f9060b45f2d790ed1f0bef2339269&lt;SEP&gt;chunk-4d1dd1e362d5b7b53f17431ab05a898b</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="CHIẾN DỊCH VIỆT BẮC" target="TUYÊN QUANG">
+      <data key="d7">9.0</data>
+      <data key="d8">The Việt Bắc campaign included operations in Tuyên Quang province against French forces.</data>
+      <data key="d9">location, military operations</data>
+      <data key="d10">chunk-736f9060b45f2d790ed1f0bef2339269</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="CHIẾN DỊCH VIỆT BẮC" target="QUÂN PHÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">The Việt Bắc campaign undermined the French military's quick victory plans.</data>
+      <data key="d9">undermined, military campaign</data>
+      <data key="d10">chunk-20d1bdbd7cd6c4d3b2f8452a962c2cf0</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="CHIẾN THẮNG ĐIỆN BIÊN PHỦ" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">10.0</data>
+      <data key="d8">Võ Nguyên Giáp led the Viet Minh forces to victory at Dien Bien Phu.</data>
+      <data key="d9">led, military victory</data>
+      <data key="d10">chunk-0f196ada49a985bc9df75386c6ffd87d</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="CHIẾN THẮNG ĐIỆN BIÊN PHỦ" target="QUÂN PHÁP">
+      <data key="d7">10.0</data>
+      <data key="d8">The French forces were defeated at Dien Bien Phu by the Viet Minh.</data>
+      <data key="d9">defeated, conflict</data>
+      <data key="d10">chunk-0f196ada49a985bc9df75386c6ffd87d</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="HỘI LIÊN THÀNH" target="NGUYỄN TẤT THÀNH">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Tất Thành taught at Hội Liên Thành and engaged with patriotic intellectuals there.</data>
+      <data key="d9">taught, engaged</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="PARIS" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh was involved in the negotiations that took place in Paris regarding the Vietnam War.</data>
+      <data key="d9">negotiations, international relations</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NHẬT KÝ TRONG TÙ" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">During his imprisonment, Nguyễn Ái Quốc wrote the collection of poems known as Nhật ký trong tù.</data>
+      <data key="d9">wrote, imprisonment</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1942-1943</data>
+    </edge>
+    <edge source="ABDELAZIZ BOUTEFLIKA" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">8.0</data>
+      <data key="d8">Bouteflika referred to Võ Nguyên Giáp as a hero of Vietnamese independence.</data>
+      <data key="d9">hero, independence</data>
+      <data key="d10">chunk-88158cd0bbabdf8db5b6e0c2bdc2d9f7</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="QUẢNG CHÂU" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">17.0</data>
+      <data key="d8">Nguyễn Ái Quốc gathered Vietnamese expatriates in Quảng Châu to promote Marxism-Leninism.&lt;SEP&gt;Nguyễn Ái Quốc organized Vietnamese expatriates and founded revolutionary organizations in Guangzhou.</data>
+      <data key="d9">gathered&lt;SEP&gt;organized, founded</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af&lt;SEP&gt;chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="CÔN MINH" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">16.0</data>
+      <data key="d8">Nguyễn Ái Quốc visited Kunming during his revolutionary activities in the late 1930s.&lt;SEP&gt;Nguyễn Ái Quốc was active in Côn Minh during the independence movement.</data>
+      <data key="d9">active, independence movement&lt;SEP&gt;visited, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1930s&lt;SEP&gt;1944-1945</data>
+    </edge>
+    <edge source="BẾN NHÀ RỒNG" target="NGUYỄN TẤT THÀNH">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Tất Thành departed from Bến Nhà Rồng to go to France.</data>
+      <data key="d9">departed</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NGUYỄN SINH NHUẬN" target="NGUYỄN SINH CUNG">
+      <data key="d7">7.0</data>
+      <data key="d8">Nguyễn Sinh Cung is the younger brother of Nguyễn Sinh Nhuận, born in 1900.</data>
+      <data key="d9">brotherhood</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1900</data>
+    </edge>
+    <edge source="NGUYỄN SINH SẮC" target="NGUYỄN SINH CUNG">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Sinh Cung is the son of Nguyễn Sinh Sắc, who influenced his education and political views.</data>
+      <data key="d9">father-son, influence</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="HARRY TRUMAN" target="HỒ CHÍ MINH">
+      <data key="d7">7.0</data>
+      <data key="d8">Hồ Chí Minh communicated with President Harry Truman regarding Vietnam's independence.</data>
+      <data key="d9">communicated, independence</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="TUYÊN QUANG" target="QUÂN PHÁP">
+      <data key="d7">8.0</data>
+      <data key="d8">French forces targeted Tuyên Quang for military operations.</data>
+      <data key="d9">targeted, military operations</data>
+      <data key="d10">chunk-4d1dd1e362d5b7b53f17431ab05a898b</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="NGUYỄN SINH CUNG" target="HỒ CHÍ MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">Nguyễn Sinh Cung is the birth name of Hồ Chí Minh, who later adopted the name Nguyễn Tất Thành.</data>
+      <data key="d9">birth name, identity</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1890</data>
+    </edge>
+    <edge source="NGUYỄN SINH CUNG" target="HUẾ">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Sinh Cung moved to Huế for education and participated in protests against colonial rule.</data>
+      <data key="d9">education, protest</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1901-1908</data>
+    </edge>
+    <edge source="NGUYỄN SINH CUNG" target="HOÀNG THỊ LOAN">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Sinh Cung is the son of Hoàng Thị Loan, who passed away when he was young.</data>
+      <data key="d9">mother-son, loss</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NGUYỄN SINH CUNG" target="NGUYỄN SINH KHIÊM">
+      <data key="d7">7.0</data>
+      <data key="d8">Nguyễn Sinh Cung is the elder brother of Nguyễn Sinh Khiêm, who was also involved in education.</data>
+      <data key="d9">brotherhood, education</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1888</data>
+    </edge>
+    <edge source="NGUYỄN SINH CUNG" target="TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Sinh Cung studied at this primary school, which was part of his early education.</data>
+      <data key="d9">education, school</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1906-1908</data>
+    </edge>
+    <edge source="TRƯỜNG CHINH" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh and Trường Chinh were key leaders in the Việt Minh during the August Revolution.</data>
+      <data key="d9">leadership, collaboration</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="NGUYỄN TẤT THÀNH" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Tất Thành adopted the name Nguyễn Ái Quốc during his revolutionary activities in France.</data>
+      <data key="d9">adopted</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NGUYỄN TẤT THÀNH" target="ĐÔ ĐỐC LATOUCHE/TRÉVILLE">
+      <data key="d7">7.0</data>
+      <data key="d8">Nguyễn Tất Thành worked as a cook on the Đô đốc Latouche/Tréville during his journey to France.</data>
+      <data key="d9">worked</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NGUYỄN TẤT THÀNH" target="HỘI NGHỊ HÒA BÌNH VERSAILLES">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Tất Thành presented the demands of the Vietnamese people at the Hội nghị Hòa bình Versailles.</data>
+      <data key="d9">presented</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">1919</data>
+    </edge>
+    <edge source="NGUYỄN TẤT THÀNH" target="ĐẢNG XÃ HỘI PHÁP">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Tất Thành joined the Đảng Xã hội Pháp to engage in socialist politics.</data>
+      <data key="d9">joined</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="THÁI NGUYÊN" target="VIỆT MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Viet Minh fought against Japanese forces in Thái Nguyên during the occupation.</data>
+      <data key="d9">military engagement</data>
+      <data key="d10">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="THÁI NGUYÊN" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">Võ Nguyên Giáp commanded forces in Thái Nguyên during the uprising against Japanese forces.</data>
+      <data key="d9">military command, location</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐẠI TƯỚNG VÕ NGUYÊN GIÁP" target="QUÂN ĐỘI NHÂN DÂN VIỆT NAM">
+      <data key="d7">9.0</data>
+      <data key="d8">General Võ Nguyên Giáp led the Vietnam People's Army during the Battle of Dien Bien Phu.</data>
+      <data key="d9">led</data>
+      <data key="d10">chunk-bff77f02dc6db2b37fb0cf16a8c987e9</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="BẢN ÁN CHẾ ĐỘ THỰC DÂN PHÁP" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc published the work Bản án chế độ thực dân Pháp to criticize French colonial policies.</data>
+      <data key="d9">published</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">1925</data>
+    </edge>
+    <edge source="VIỆT NAM QUỐC DÂN ĐẢNG" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">The Việt Nam Quốc dân Đảng opposed Hồ Chí Minh's government and sought to undermine it.</data>
+      <data key="d9">opposition</data>
+      <data key="d10">chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d11">1946</data>
+    </edge>
+    <edge source="MAO TRẠCH ĐÔNG" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh met Mao Zedong during his visits to China, discussing communist strategies and support.</data>
+      <data key="d9">meeting, alliance</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1950</data>
+    </edge>
+    <edge source="QUÂN ĐỘI NHÂN DÂN VIỆT NAM" target="HỒ CHÍ MINH">
+      <data key="d7">19.0</data>
+      <data key="d8">Ho Chi Minh was a key leader and figurehead for the People's Army of Vietnam during the war.&lt;SEP&gt;Hồ Chí Minh was the leader of the Viet Minh and supported the efforts of the People's Army of Vietnam.</data>
+      <data key="d9">leadership, political influence&lt;SEP&gt;leadership, support</data>
+      <data key="d10">chunk-f100f9b8f8a44e9feab5585b3ba86690&lt;SEP&gt;chunk-0f196ada49a985bc9df75386c6ffd87d</data>
+      <data key="d11">1944-1969&lt;SEP&gt;1946-1969</data>
+    </edge>
+    <edge source="QUÂN ĐỘI NHÂN DÂN VIỆT NAM" target="LIÊN XÔ">
+      <data key="d7">8.0</data>
+      <data key="d8">The Soviet Union provided military aid to the People's Army of Vietnam during the conflict.</data>
+      <data key="d9">military aid</data>
+      <data key="d10">chunk-d3f430fa4a2380ef2edc67d4dc52b6e8</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="QUÂN ĐỘI NHÂN DÂN VIỆT NAM" target="TRUNG QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">China provided military support to the People's Army of Vietnam during the conflict.</data>
+      <data key="d9">military support</data>
+      <data key="d10">chunk-d3f430fa4a2380ef2edc67d4dc52b6e8</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="QUÂN ĐỘI NHÂN DÂN VIỆT NAM" target="BATTLE OF DIEN BIEN PHU">
+      <data key="d7">9.0</data>
+      <data key="d8">The Viet Minh forces, represented by the People's Army of Vietnam, fought against the French at Dien Bien Phu.</data>
+      <data key="d9">fought, military engagement</data>
+      <data key="d10">chunk-f100f9b8f8a44e9feab5585b3ba86690</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="QUÂN ĐỘI NHÂN DÂN VIỆT NAM" target="CHIẾN DỊCH ĐIỆN BIÊN PHỦ">
+      <data key="d7">48.0</data>
+      <data key="d8">The People's Army of Vietnam was involved in the campaign, providing troops and resources.&lt;SEP&gt;The Vietnam People's Army executed the campaign against French forces at Dien Bien Phu.&lt;SEP&gt;The Vietnamese army executed a comprehensive attack during the Điện Biên Phủ campaign.&lt;SEP&gt;The Vietnamese army was the main force in the Điện Biên Phủ campaign.&lt;SEP&gt;The army executed the campaign to defeat French forces at Điện Biên Phủ.</data>
+      <data key="d9">attack, military campaign&lt;SEP&gt;executed, military campaign&lt;SEP&gt;involved, military support&lt;SEP&gt;main force, military campaign&lt;SEP&gt;military action, campaign</data>
+      <data key="d10">chunk-c3f5cfe2e5181751313cfbc57a846aa4&lt;SEP&gt;chunk-83ae32eeb8d1d9abf3dd10f97598877f&lt;SEP&gt;chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-d730df6ec48f37a2e31e78626e53f5a5&lt;SEP&gt;chunk-3543a8b6fd6dffd9d055abfff11bc755</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="HỒNG KÔNG" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc was imprisoned by the British colonial authorities in Hong Kong in 1931.</data>
+      <data key="d9">imprisoned, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1931</data>
+    </edge>
+    <edge source="NAM NINH" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh's delegation traveled to Nanning for discussions with Chinese leaders.</data>
+      <data key="d9">visit, diplomacy</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1950</data>
+    </edge>
+    <edge source="ẤN ĐỘ" target="HỒ CHÍ MINH">
+      <data key="d7">7.0</data>
+      <data key="d8">Hồ Chí Minh was celebrated in India as a symbol of freedom.</data>
+      <data key="d9">symbol, freedom</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">1969</data>
+    </edge>
+    <edge source="ĐẠI HỘI LẦN THỨ 7 ĐỆ TAM QUỐC TẾ" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc participated in this congress to discuss international communist strategies.</data>
+      <data key="d9">participated, event</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1935</data>
+    </edge>
+    <edge source="QUẢNG TRƯỜNG BA ĐÌNH" target="TUYÊN NGÔN ĐỘC LẬP">
+      <data key="d7">9.0</data>
+      <data key="d8">The Declaration of Independence was proclaimed at Quảng trường Ba Đình.</data>
+      <data key="d9">location, proclamation</data>
+      <data key="d10">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="QUÝ DƯƠNG" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc traveled to Guiyang during his revolutionary activities in the late 1930s.</data>
+      <data key="d9">traveled, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1930s</data>
+    </edge>
+    <edge source="HỘI NGHỊ LẦN THỨ 8 CỦA TRUNG ƯƠNG ĐẢNG" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">10.0</data>
+      <data key="d8">Nguyễn Ái Quốc chaired the 8th Central Party Conference to strategize for the independence movement.</data>
+      <data key="d9">chaired, strategized</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">May 1941</data>
+    </edge>
+    <edge source="QUỐC DÂN" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Ho Chi Minh emphasized the importance of national identity and unity for the Vietnamese people.</data>
+      <data key="d9">national identity, unity</data>
+      <data key="d10">chunk-1c02b7a0a486399f5f28f93b7de3f380</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="ĐƯỜNG KÁCH MẠNG" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc authored this work to compile political lectures for training purposes.</data>
+      <data key="d9">authored, artifact</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1927</data>
+    </edge>
+    <edge source="DI CHÚC" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh wrote and revised his will, expressing his hopes for Vietnam's future.</data>
+      <data key="d9">wrote, expressed hopes</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">1965</data>
+    </edge>
+    <edge source="VIỆT NAM ĐỘC LẬP ĐỒNG MINH" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">10.0</data>
+      <data key="d8">Nguyễn Ái Quốc was a founding member and leader of the Việt Minh organization.</data>
+      <data key="d9">founder, leader</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1941-1945</data>
+    </edge>
+    <edge source="VIỆT NAM THANH NIÊN CÁCH MẠNG ĐỒNG CHÍ HỘI" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc founded this organization to promote Marxist-Leninist ideology among Vietnamese expatriates.</data>
+      <data key="d9">founded, organization</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1925</data>
+    </edge>
+    <edge source="QUỐC HỘI" target="HỒ CHÍ MINH">
+      <data key="d7">18.0</data>
+      <data key="d8">Hồ Chí Minh addressed the National Assembly to discuss policies and national issues.&lt;SEP&gt;Hồ Chí Minh played a significant role in the establishment of the National Assembly of Vietnam.</data>
+      <data key="d9">address, policy discussion&lt;SEP&gt;establishment, political role</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1946&lt;SEP&gt;1946-1969</data>
+    </edge>
+    <edge source="PHONG TRÀO CÁCH MẠNG" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh was a central figure in the revolutionary movement in Vietnam.</data>
+      <data key="d9">central figure, revolutionary</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="TUYÊN NGÔN ĐỘC LẬP" target="HỒ CHÍ MINH">
+      <data key="d7">20.0</data>
+      <data key="d8">Hồ Chí Minh read the Declaration of Independence in 1945, marking the founding of Vietnam as a sovereign state.&lt;SEP&gt;Hồ Chí Minh read the Declaration of Independence on September 2, 1945.</data>
+      <data key="d9">declaration, independence&lt;SEP&gt;read, declaration</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="CUỘC HÀNH QUÂN LÉA" target="BẮC KẠN">
+      <data key="d7">9.0</data>
+      <data key="d8">The Léa operation involved military actions in Bắc Kạn province.</data>
+      <data key="d9">location, military operation</data>
+      <data key="d10">chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="CUỘC HÀNH QUÂN LÉA" target="CHIẾN DỊCH VIỆT BẮC THU - ĐÔNG 1947">
+      <data key="d7">8.0</data>
+      <data key="d8">The Léa operation was an attack aimed at the Viet Minh during the Vietnam Bắc campaign.</data>
+      <data key="d9">targeted, military operation</data>
+      <data key="d10">chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="CHIẾN DỊCH VIỆT BẮC THU - ĐÔNG 1947" target="VIỆT NAM DÂN CHỦ CỘNG HÒA">
+      <data key="d7">9.0</data>
+      <data key="d8">The campaign was conducted by the armed forces of the Democratic Republic of Vietnam against French forces.</data>
+      <data key="d9">conducted by, military</data>
+      <data key="d10">chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="CHIẾN DỊCH VIỆT BẮC THU - ĐÔNG 1947" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">Võ Nguyên Giáp commanded the Viet Minh forces during the campaign.</data>
+      <data key="d9">commanded, military</data>
+      <data key="d10">chunk-8b6338274e7eca0a0b7152a9f708c93b</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="TẾT MẬU THÂN" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh directed the planning and execution of the Tết Mậu Thân offensive.</data>
+      <data key="d9">directed, military strategy</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">1968</data>
+    </edge>
+    <edge source="HỘI LIÊN HIỆP CÁC DÂN TỘC BỊ ÁP BỨC Ở Á ĐÔNG" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc served as secretary of this organization to unite oppressed nations in Asia.</data>
+      <data key="d9">served, organization</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1925</data>
+    </edge>
+    <edge source="AN TOÀN KHU CAO BẰNG" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc met Hoàng Văn Thụ in this safe zone to discuss revolutionary strategies.</data>
+      <data key="d9">met, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1941</data>
+    </edge>
+    <edge source="ĐẠI HỘI LẦN THỨ 5 ĐỆ TAM QUỐC TẾ" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc attended the congress of the Đệ Tam Quốc tế and was appointed to the Eastern Bureau.</data>
+      <data key="d9">attended, appointed</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">1924</data>
+    </edge>
+    <edge source="PHONG TRÀO BÌNH DÂN HỌC VỤ" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Ho Chi Minh proposed the campaign to eradicate illiteracy and was associated with its educational initiatives.</data>
+      <data key="d9">proposed, education</data>
+      <data key="d10">chunk-a16697e55b3449b6cdc1537bf109aa54</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="PHONG TRÀO BÌNH DÂN HỌC VỤ" target="VIỆT NAM DÂN CHỦ CỘNG HÒA">
+      <data key="d7">9.0</data>
+      <data key="d8">The provisional government initiated the literacy campaign to combat illiteracy in Vietnam.</data>
+      <data key="d9">initiated, campaign</data>
+      <data key="d10">chunk-a16697e55b3449b6cdc1537bf109aa54</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="URUGUAY" target="HỒ CHÍ MINH">
+      <data key="d7">7.0</data>
+      <data key="d8">Uruguay's editorial described Hồ Chí Minh as a model of simplicity.</data>
+      <data key="d9">model, simplicity</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">1969</data>
+    </edge>
+    <edge source="HỘI NGHỊ TÂN TRÀO" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc participated in the Tân Trào Conference to discuss strategies for independence.</data>
+      <data key="d9">participated, discussed</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">August 1945</data>
+    </edge>
+    <edge source="BATTLE OF DIEN BIEN PHU" target="VIỆT MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">The Viet Minh were the primary opposing force against the French in the battle.</data>
+      <data key="d9">opposing force</data>
+      <data key="d10">chunk-f100f9b8f8a44e9feab5585b3ba86690</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="BATTLE OF DIEN BIEN PHU" target="QUÂN PHÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">The French forces were besieged by the Viet Minh during the battle, leading to their defeat.</data>
+      <data key="d9">fought, military defeat</data>
+      <data key="d10">chunk-f100f9b8f8a44e9feab5585b3ba86690</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="VIỆT NAM DÂN CHỦ CỘNG HÒA" target="HỒ CHÍ MINH">
+      <data key="d7">40.0</data>
+      <data key="d8">Hồ Chí Minh declared the establishment of the Democratic Republic of Vietnam on September 2, 1945.&lt;SEP&gt;Hồ Chí Minh served as the President of the Democratic Republic of Vietnam from its establishment until his death.&lt;SEP&gt;Hồ Chí Minh was the leader of the Democratic Republic of Vietnam during the campaign.&lt;SEP&gt;Hồ Chí Minh was the leader of the Democratic Republic of Vietnam, which he helped establish.</data>
+      <data key="d9">established, declaration&lt;SEP&gt;leader, political&lt;SEP&gt;leadership, government&lt;SEP&gt;presidency, leadership</data>
+      <data key="d10">chunk-8b6338274e7eca0a0b7152a9f708c93b&lt;SEP&gt;chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d11">1945&lt;SEP&gt;1945-1969&lt;SEP&gt;1945-1976</data>
+    </edge>
+    <edge source="VIỆT NAM DÂN CHỦ CỘNG HÒA" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">10.0</data>
+      <data key="d8">Nguyễn Ái Quốc declared the establishment of the Democratic Republic of Vietnam on September 2, 1945.</data>
+      <data key="d9">declared, established</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">September 2, 1945</data>
+    </edge>
+    <edge source="TRUNG QUỐC" target="VIỆT MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">China provided military aid and support to the Viet Minh during the war.</data>
+      <data key="d9">aid, support</data>
+      <data key="d10">chunk-b38082a605cfb4416deeb7c5d51d8dbc</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="TRUNG QUỐC" target="HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh traveled to China for medical treatment and to strengthen political ties during the war.</data>
+      <data key="d9">medical treatment, political ties</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">1966-1967</data>
+    </edge>
+    <edge source="QUỐC DÂN ĐẢNG" target="VIỆT MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">The Việt Minh and Quốc Dân Đảng were both political forces during the struggle for independence in Vietnam.</data>
+      <data key="d9">political rivalry</data>
+      <data key="d10">chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="QUỐC DÂN ĐẢNG" target="HỒ CHÍ MINH">
+      <data key="d7">16.0</data>
+      <data key="d8">Hồ Chí Minh interacted with the Quốc dân đảng in the context of the Vietnamese independence struggle.&lt;SEP&gt;Hồ Chí Minh's government dissolved the Vietnam Nationalist Party as part of consolidating power.</data>
+      <data key="d9">dissolution, political action&lt;SEP&gt;interacted, independence</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1945&lt;SEP&gt;unknown</data>
+    </edge>
+    <edge source="LÊ DUẨN" target="HỒ CHÍ MINH">
+      <data key="d7">17.0</data>
+      <data key="d8">Hồ Chí Minh appointed Lê Duẩn to help manage the Communist Party and supported him in the 1960 elections.&lt;SEP&gt;Hồ Chí Minh supported Lê Duẩn's rise in the Communist Party, mentoring him in party leadership.</data>
+      <data key="d9">appointed, political support&lt;SEP&gt;mentorship, leadership</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601&lt;SEP&gt;chunk-940f8b034bf6ff01789d05fbf4f3d6e5</data>
+      <data key="d11">1950&lt;SEP&gt;1957-1963</data>
+    </edge>
+    <edge source="LỄ TRUY ĐIỆU" target="HỒ CHÍ MINH">
+      <data key="d7">9.0</data>
+      <data key="d8">The memorial ceremony was held to honor Hồ Chí Minh after his death.</data>
+      <data key="d9">memorial, honor</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">1969</data>
+    </edge>
+    <edge source="BÁO LE PARIA" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc founded the newspaper Le Paria to voice the struggles of colonized people.</data>
+      <data key="d9">founded</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">1922</data>
+    </edge>
+    <edge source="QUÂN PHÁP" target="BẮC KẠN">
+      <data key="d7">8.0</data>
+      <data key="d8">French troops occupied and engaged in military actions in Bắc Kạn.</data>
+      <data key="d9">occupied, military actions</data>
+      <data key="d10">chunk-4d1dd1e362d5b7b53f17431ab05a898b</data>
+      <data key="d11">1947</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="VIỆT MINH">
+      <data key="d7">39.0</data>
+      <data key="d8">Ho Chi Minh was a prominent leader of the Viet Minh and played a crucial role in the independence movement.&lt;SEP&gt;Hồ Chí Minh was a key leader in the establishment and leadership of the Việt Minh organization.&lt;SEP&gt;Hồ Chí Minh was a leader of the Việt Minh and played a crucial role in the revolution.&lt;SEP&gt;Hồ Chí Minh was a leading figure in the Việt Minh movement for Vietnamese independence.</data>
+      <data key="d9">leader, role&lt;SEP&gt;leadership&lt;SEP&gt;led, founder&lt;SEP&gt;led, independence movement</data>
+      <data key="d10">chunk-88af6729e704917f8e13caff7e20e5c9&lt;SEP&gt;chunk-bff77f02dc6db2b37fb0cf16a8c987e9&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d11">1941-1945&lt;SEP&gt;1941-1969&lt;SEP&gt;1945</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="TRẦN HUY LIỆU">
+      <data key="d7">8.0</data>
+      <data key="d8">Trần Huy Liệu introduced Hồ Chí Minh before he read the Declaration of Independence.</data>
+      <data key="d9">introduced</data>
+      <data key="d10">chunk-88af6729e704917f8e13caff7e20e5c9</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="CHIẾN DỊCH ĐIỆN BIÊN PHỦ">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh was a key leader in the planning and execution of the campaign against French forces.</data>
+      <data key="d9">leadership, military strategy</data>
+      <data key="d10">chunk-3543a8b6fd6dffd9d055abfff11bc755</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="THÀNH PHỐ HỒ CHÍ MINH">
+      <data key="d7">8.0</data>
+      <data key="d8">The city was renamed in honor of Hồ Chí Minh after the reunification of Vietnam.</data>
+      <data key="d9">renaming, honor</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1976</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="ĐẢNG LAO ĐỘNG VIỆT NAM">
+      <data key="d7">18.0</data>
+      <data key="d8">Hồ Chí Minh led the transformation of the Communist Party into the Labor Party, promoting socialist reforms.&lt;SEP&gt;Hồ Chí Minh served as a key leader in the Workers' Party of Vietnam during its formation and development.</data>
+      <data key="d9">leadership, political party&lt;SEP&gt;transformation, leadership</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb&lt;SEP&gt;chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1951-1969&lt;SEP&gt;1951-1976</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="TỔNG BÍ THƯ BAN CHẤP HÀNH TRUNG ƯƠNG">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh held the position of General Secretary of the Central Committee during a significant period of the party's history.</data>
+      <data key="d9">leadership, political role</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1956-1960</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="PHONG TRÀO ĐỘC LẬP VIỆT MINH">
+      <data key="d7">10.0</data>
+      <data key="d8">Hồ Chí Minh was a leading figure in the Viet Minh movement, advocating for Vietnam's independence.</data>
+      <data key="d9">leadership, independence movement</data>
+      <data key="d10">chunk-247059fb3635ef01e50d06f9fc638ebb</data>
+      <data key="d11">1941-1945</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">28.0</data>
+      <data key="d8">Hồ Chí Minh appointed Võ Nguyên Giáp as a key military leader in the struggle for independence.&lt;SEP&gt;Hồ Chí Minh worked closely with Võ Nguyên Giáp in military strategies during the Vietnam War.&lt;SEP&gt;Võ Nguyên Giáp was a key military leader under Hồ Chí Minh during the resistance against French colonial rule.</data>
+      <data key="d9">appointed, military leader&lt;SEP&gt;collaboration, military leadership&lt;SEP&gt;military leadership</data>
+      <data key="d10">chunk-940f8b034bf6ff01789d05fbf4f3d6e5&lt;SEP&gt;chunk-0764ffd25239a06d6997bbff9fc64296&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1947-1950&lt;SEP&gt;unknown</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="TƯỞNG GIỚI THẠCH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh sought support from Tưởng Giới Thạch for the Vietnamese independence movement.</data>
+      <data key="d9">sought support, independence</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1942</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="ĐẠI VIỆT QUỐC DÂN ĐẢNG">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh opposed the Đại Việt Quốc dân đảng during the early years of the independence movement.</data>
+      <data key="d9">opposed, independence</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="VIETNAM DÂN CHỦ CỘNG HÒA">
+      <data key="d7">10.0</data>
+      <data key="d8">Hồ Chí Minh was the leader of the Democratic Republic of Vietnam, guiding its establishment and policies.</data>
+      <data key="d9">leadership, founding</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1945-1969</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="TAĐÊÔ LÊ HỮU TỪ">
+      <data key="d7">7.0</data>
+      <data key="d8">Hồ Chí Minh congratulated Bishop Tađêô Lê Hữu Từ in August 1945.</data>
+      <data key="d9">congratulation</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="ĐẢNG CỘNG SẢN">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh was a key figure in the establishment of the Communist Party of Vietnam after the dissolution of the Indochinese Communist Party.</data>
+      <data key="d9">establishment, political</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1951</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="NGÔ ĐÌNH DIỆM">
+      <data key="d7">7.0</data>
+      <data key="d8">Hồ Chí Minh attempted to persuade Ngô Đình Diệm to join the government of the Democratic Republic of Vietnam.</data>
+      <data key="d9">political negotiation</data>
+      <data key="d10">chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d11">1946</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="VIỆT CÁCH">
+      <data key="d7">7.0</data>
+      <data key="d8">Hồ Chí Minh accepted the presence of Việt Cách in the government during the early years of the Democratic Republic of Vietnam.</data>
+      <data key="d9">political inclusion</data>
+      <data key="d10">chunk-0764ffd25239a06d6997bbff9fc64296</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="BẮC KINH">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh visited Beijing for diplomatic discussions and to strengthen ties with China.</data>
+      <data key="d9">visit, diplomacy</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1950</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="LIÊN XÔ">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh sought military and economic assistance from the Soviet Union during the Vietnam War.</data>
+      <data key="d9">assistance, support</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1950</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="TRẦN ĐĂNG NINH">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh worked closely with Trần Đăng Ninh in the leadership of the Communist Party during the 1950s.</data>
+      <data key="d9">collaboration, leadership</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1950</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="TÙNG HÓA">
+      <data key="d7">7.0</data>
+      <data key="d8">Hồ Chí Minh received treatment at Tùng Hóa during his health recovery in the 1960s.</data>
+      <data key="d9">health treatment, recovery</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1963</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="BÁO NHÂN DÂN">
+      <data key="d7">8.0</data>
+      <data key="d8">Hồ Chí Minh utilized Báo Nhân Dân to communicate party policies and engage with the public.</data>
+      <data key="d9">communication, media</data>
+      <data key="d10">chunk-d820c749bfa49ee79e3b475fed363601</data>
+      <data key="d11">1951</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="CỘNG SẢN QUỐC TẾ">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh was recognized as a leader of the international communist movement.</data>
+      <data key="d9">leader, movement</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">1969</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="PHONG TRÀO GIẢI PHÓNG DÂN TỘC">
+      <data key="d7">9.0</data>
+      <data key="d8">Hồ Chí Minh was a key figure in the national liberation movement in Vietnam.</data>
+      <data key="d9">key figure, liberation</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">1969</data>
+    </edge>
+    <edge source="HỒ CHÍ MINH" target="MOSKVA">
+      <data key="d7">8.0</data>
+      <data key="d8">Moskva acknowledged Hồ Chí Minh as a leader of the communist movement.</data>
+      <data key="d9">acknowledged, leader</data>
+      <data key="d10">chunk-3dc0b86d4c4782b7ec27555c268a58b3</data>
+      <data key="d11">1969</data>
+    </edge>
+    <edge source="VIỆT MINH" target="VÕ NGUYÊN GIÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">Võ Nguyên Giáp was a military leader within the Việt Minh organization during the resistance.</data>
+      <data key="d9">military leader</data>
+      <data key="d10">chunk-ae8a94d3926893506dd476cc2ed65479</data>
+      <data key="d11">1941-1945</data>
+    </edge>
+    <edge source="VIỆT MINH" target="TRẦN HUY LIỆU">
+      <data key="d7">8.0</data>
+      <data key="d8">Trần Huy Liệu was a leader within the Việt Minh during the August Revolution.</data>
+      <data key="d9">leadership, participation</data>
+      <data key="d10">chunk-141b14e78f6b1a62016e1941a6247606</data>
+      <data key="d11">1945</data>
+    </edge>
+    <edge source="VIỆT MINH" target="CHIẾN DỊCH ĐIỆN BIÊN PHỦ">
+      <data key="d7">10.0</data>
+      <data key="d8">The Viet Minh led the campaign against French forces at Điện Biên Phủ.</data>
+      <data key="d9">led, military campaign</data>
+      <data key="d10">chunk-b38082a605cfb4416deeb7c5d51d8dbc</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="VÕ NGUYÊN GIÁP" target="CHIẾN DỊCH ĐIỆN BIÊN PHỦ">
+      <data key="d7">20.0</data>
+      <data key="d8">Giáp was the commander of the Vietnamese forces during the Dien Bien Phu campaign.&lt;SEP&gt;Võ Nguyên Giáp was the commander of the Viet Minh forces during the campaign.</data>
+      <data key="d9">commanded, military leadership</data>
+      <data key="d10">chunk-b38082a605cfb4416deeb7c5d51d8dbc&lt;SEP&gt;chunk-d730df6ec48f37a2e31e78626e53f5a5</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="VÕ NGUYÊN GIÁP" target="QUÂN ĐỘI LIÊN HIỆP PHÁP">
+      <data key="d7">9.0</data>
+      <data key="d8">Võ Nguyên Giáp was a key military leader against the French forces during the battle.</data>
+      <data key="d9">military leadership</data>
+      <data key="d10">chunk-88158cd0bbabdf8db5b6e0c2bdc2d9f7</data>
+      <data key="d11">1954</data>
+    </edge>
+    <edge source="VÕ NGUYÊN GIÁP" target="VIETNAM DÂN CHỦ CỘNG HÒA">
+      <data key="d7">8.0</data>
+      <data key="d8">Võ Nguyên Giáp served as a military leader for the Democratic Republic of Vietnam during the war.</data>
+      <data key="d9">military leadership</data>
+      <data key="d10">chunk-d414de442725c9787316a066e9067bb6</data>
+      <data key="d11">1945-1976</data>
+    </edge>
+    <edge source="DIÊN AN" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc moved to Yanan during his revolutionary activities in the late 1930s.</data>
+      <data key="d9">moved, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1930s</data>
+    </edge>
+    <edge source="HỘI LIÊN HIỆP THUỘC ĐỊA" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Nguyễn Ái Quốc founded the Hội Liên hiệp Thuộc địa to promote anti-colonial efforts.</data>
+      <data key="d9">founded</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">1921</data>
+    </edge>
+    <edge source="THƯỢNG HẢI" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc went to Shanghai after being released from prison in Hong Kong.</data>
+      <data key="d9">went, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="HỘI NÔNG DÂN CỨU QUỐC" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">18.0</data>
+      <data key="d8">Nguyễn Ái Quốc founded this organization to involve farmers in the struggle for independence.&lt;SEP&gt;Nguyễn Ái Quốc initiated the Hội Nông dân Cứu quốc to involve farmers in the independence movement.</data>
+      <data key="d9">founded, organization&lt;SEP&gt;initiated, involved</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1941&lt;SEP&gt;unknown</data>
+    </edge>
+    <edge source="THÁI LAN" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc operated and trained Vietnamese expatriates in Thailand in 1928.</data>
+      <data key="d9">operated, trained</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1928</data>
+    </edge>
+    <edge source="HỘI PHỤ NỮ CỨU QUỐC" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">18.0</data>
+      <data key="d8">Nguyễn Ái Quốc established the Hội Phụ nữ Cứu quốc to mobilize women for the independence movement.&lt;SEP&gt;Nguyễn Ái Quốc founded this organization to mobilize women in the national liberation movement.</data>
+      <data key="d9">established, mobilized&lt;SEP&gt;founded, organization</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251&lt;SEP&gt;chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1941&lt;SEP&gt;unknown</data>
+    </edge>
+    <edge source="QUẾ LÂM" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc worked with the Bát lộ quân in Guilin during the late 1930s.</data>
+      <data key="d9">worked, location</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1930s</data>
+    </edge>
+    <edge source="LIÊU TRỌNG KHẢI" target="NGUYỄN ÁI QUỐC">
+      <data key="d7">9.0</data>
+      <data key="d8">Liêu Trọng Khải served as the president of the Hội Liên hiệp các dân tộc bị áp bức ở Á Đông with Nguyễn Ái Quốc as secretary.</data>
+      <data key="d9">served, organization</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">1925</data>
+    </edge>
+    <edge source="NGUYỄN ÁI QUỐC" target="ĐẠI HỘI LẦN THỨ 18 CỦA ĐẢNG XÃ HỘI PHÁP">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc attended the congress of the Đảng Xã hội Pháp before leaving the party.</data>
+      <data key="d9">attended</data>
+      <data key="d10">chunk-9d6def867c35e91a6781b976fef290af</data>
+      <data key="d11">1920</data>
+    </edge>
+    <edge source="NGUYỄN ÁI QUỐC" target="TƯỞNG GIỚI THẠCH">
+      <data key="d7">7.0</data>
+      <data key="d8">Nguyễn Ái Quốc sent Vietnamese students to study at Tưởng Giới Thạch's military academy.</data>
+      <data key="d9">sent students, education</data>
+      <data key="d10">chunk-081918f7745a137eba7a8c57ccb45251</data>
+      <data key="d11">unknown</data>
+    </edge>
+    <edge source="NGUYỄN ÁI QUỐC" target="TRUNG HOA DÂN QUỐC">
+      <data key="d7">8.0</data>
+      <data key="d8">Nguyễn Ái Quốc interacted with the Republic of China to seek support for Vietnamese independence.</data>
+      <data key="d9">interacted, sought support</data>
+      <data key="d10">chunk-c369963d56c507e3c9c02bdf80a04baf</data>
+      <data key="d11">1942</data>
+    </edge>
+  </graph>
+</graphml>

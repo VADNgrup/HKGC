@@ -1,0 +1,49 @@
+|--- identity_similarity <= 0.90
+|   |--- canonical_char_ratio <= 0.43
+|   |   |--- shared_neighbor_count <= 2.50
+|   |   |   |--- class: 0
+|   |   |--- shared_neighbor_count >  2.50
+|   |   |   |--- class: 1
+|   |--- canonical_char_ratio >  0.43
+|   |   |--- description_char_tfidf <= 0.28
+|   |   |   |--- description_token_jaccard <= 0.12
+|   |   |   |   |--- description_token_jaccard <= 0.11
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- description_token_jaccard >  0.11
+|   |   |   |   |   |--- canonical_token_jaccard <= 0.23
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- canonical_token_jaccard >  0.23
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- description_token_jaccard >  0.12
+|   |   |   |   |--- class: 0
+|   |   |--- description_char_tfidf >  0.28
+|   |   |   |--- canonical_char_ratio <= 0.68
+|   |   |   |   |--- neighborhood_similarity <= 0.10
+|   |   |   |   |   |--- degree_ratio <= 0.17
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- degree_ratio >  0.17
+|   |   |   |   |   |   |--- description_token_jaccard <= 0.22
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- description_token_jaccard >  0.22
+|   |   |   |   |   |   |   |--- canonical_token_jaccard <= 0.23
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- canonical_token_jaccard >  0.23
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- neighborhood_similarity >  0.10
+|   |   |   |   |   |--- degree_ratio <= 0.12
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- degree_ratio >  0.12
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- canonical_char_ratio >  0.68
+|   |   |   |   |--- class: 0
+|--- identity_similarity >  0.90
+|   |--- description_char_tfidf <= 0.16
+|   |   |--- class: 0
+|   |--- description_char_tfidf >  0.16
+|   |   |--- source_jaccard <= 0.07
+|   |   |   |--- canonical_char_ratio <= 0.70
+|   |   |   |   |--- class: 1
+|   |   |   |--- canonical_char_ratio >  0.70
+|   |   |   |   |--- class: 1
+|   |   |--- source_jaccard >  0.07
+|   |   |   |--- class: 1

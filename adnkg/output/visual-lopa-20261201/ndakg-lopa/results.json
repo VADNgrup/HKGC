@@ -1,0 +1,63 @@
+{
+  "method": "NDAKG-fuzzy-decision-tree",
+  "baseline_graph": "d:\\KPPTMXH\\movie-prj\\HKGC\\adnkg\\output\\visual-lopa-20261201\\minirag\\graph_chunk_entity_relation.graphml",
+  "gold_entities": "d:\\KPPTMXH\\movie-prj\\HKGC\\adnkg\\dataset_nd\\entities_gold.json",
+  "candidate_rule": {
+    "threshold": 0.3,
+    "min_shared_neighbors": 1
+  },
+  "tree": {
+    "max_depth": 8,
+    "min_samples_leaf": 5,
+    "class_weight": {
+      "0": 1.0,
+      "1": 32.0
+    },
+    "probability_threshold": 0.7,
+    "link_support": 0.35,
+    "merge_order": "identity"
+  },
+  "candidate_pairs": 3988,
+  "labeled_candidate_pairs": 1391,
+  "positive_labeled_pairs": 28,
+  "negative_labeled_pairs": 1363,
+  "unlabeled_candidate_pairs": 2597,
+  "entity_vectors_loaded": 0,
+  "placeholder_aliases_removed_from_working_graph": 540,
+  "ambiguous_aliases_removed_from_matching_evidence": 8,
+  "entity_embeddings_feature_enabled": false,
+  "predicted_positive_pairs": 151,
+  "accepted_cluster_unions": 106,
+  "alias_collisions_removed": 0,
+  "node_reduction_fraction": 0.16719242902208198,
+  "llm_calls": 0,
+  "timing_seconds": {
+    "candidate_and_feature_generation": 2.371271500000148,
+    "tree_fit": 0.02659249999851454,
+    "prediction_clustering_and_evaluation": 0.5748613999894587,
+    "total": 3.1242498000065098
+  },
+  "peak_rss_kib": null,
+  "tree_text": "|--- identity_similarity <= 0.90\n|   |--- canonical_char_ratio <= 0.43\n|   |   |--- shared_neighbor_count <= 2.50\n|   |   |   |--- class: 0\n|   |   |--- shared_neighbor_count >  2.50\n|   |   |   |--- class: 1\n|   |--- canonical_char_ratio >  0.43\n|   |   |--- description_char_tfidf <= 0.28\n|   |   |   |--- description_token_jaccard <= 0.12\n|   |   |   |   |--- description_token_jaccard <= 0.11\n|   |   |   |   |   |--- class: 0\n|   |   |   |   |--- description_token_jaccard >  0.11\n|   |   |   |   |   |--- canonical_token_jaccard <= 0.23\n|   |   |   |   |   |   |--- class: 0\n|   |   |   |   |   |--- canonical_token_jaccard >  0.23\n|   |   |   |   |   |   |--- class: 1\n|   |   |   |--- description_token_jaccard >  0.12\n|   |   |   |   |--- class: 0\n|   |   |--- description_char_tfidf >  0.28\n|   |   |   |--- canonical_char_ratio <= 0.68\n|   |   |   |   |--- neighborhood_similarity <= 0.10\n|   |   |   |   |   |--- degree_ratio <= 0.17\n|   |   |   |   |   |   |--- class: 0\n|   |   |   |   |   |--- degree_ratio >  0.17\n|   |   |   |   |   |   |--- description_token_jaccard <= 0.22\n|   |   |   |   |   |   |   |--- class: 0\n|   |   |   |   |   |   |--- description_token_jaccard >  0.22\n|   |   |   |   |   |   |   |--- canonical_token_jaccard <= 0.23\n|   |   |   |   |   |   |   |   |--- class: 1\n|   |   |   |   |   |   |   |--- canonical_token_jaccard >  0.23\n|   |   |   |   |   |   |   |   |--- class: 1\n|   |   |   |   |--- neighborhood_similarity >  0.10\n|   |   |   |   |   |--- degree_ratio <= 0.12\n|   |   |   |   |   |   |--- class: 1\n|   |   |   |   |   |--- degree_ratio >  0.12\n|   |   |   |   |   |   |--- class: 0\n|   |   |   |--- canonical_char_ratio >  0.68\n|   |   |   |   |--- class: 0\n|--- identity_similarity >  0.90\n|   |--- description_char_tfidf <= 0.16\n|   |   |--- class: 0\n|   |--- description_char_tfidf >  0.16\n|   |   |--- source_jaccard <= 0.07\n|   |   |   |--- canonical_char_ratio <= 0.70\n|   |   |   |   |--- class: 1\n|   |   |   |--- canonical_char_ratio >  0.70\n|   |   |   |   |--- class: 1\n|   |   |--- source_jaccard >  0.07\n|   |   |   |--- class: 1\n",
+  "baseline_metrics": {
+    "nodes": 634,
+    "edges": 565,
+    "gold_entities_represented": 332,
+    "gold_surface_forms_represented": 356,
+    "gold_mentions_represented": 1541,
+    "pairwise_precision": 1.0,
+    "pairwise_recall": 0.9698339251766562,
+    "pairwise_f1": 0.9846859806617259
+  },
+  "method_metrics": {
+    "nodes": 528,
+    "edges": 514,
+    "gold_entities_represented": 332,
+    "gold_surface_forms_represented": 364,
+    "gold_mentions_represented": 1709,
+    "pairwise_precision": 0.9524265390240659,
+    "pairwise_recall": 0.9940880957006856,
+    "pairwise_f1": 0.9728114729608605
+  },
+  "evaluation_limit": "The decision tree is trained and reported on this dataset's labeled candidate pairs; pair-level generalization requires a separate held-out corpus or grouped validation."
+}
