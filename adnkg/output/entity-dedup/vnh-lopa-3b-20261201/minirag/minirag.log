@@ -1,0 +1,5 @@
+2026-12-01 04:26:53,580 - minirag - INFO - Loaded document status storage with 0 records
+2026-12-01 04:26:53,584 - minirag - INFO - Stored 2 new unique documents
+2026-12-01 04:26:53,584 - minirag - INFO - Number of batches to process: 1
+2026-12-01 04:27:31,560 - minirag - INFO - Document processing pipeline completed
+2026-12-01 04:27:31,567 - minirag - INFO - Performing entity extraction on newly processed chunks

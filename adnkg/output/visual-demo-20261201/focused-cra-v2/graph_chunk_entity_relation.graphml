@@ -1,0 +1,1022 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d8" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d7" for="edge" attr.name="description" attr.type="string" />
+  <key id="d6" for="edge" attr.name="weight" attr.type="string" />
+  <key id="d5" for="node" attr.name="geo_location" attr.type="string" />
+  <key id="d4" for="node" attr.name="alternate_names" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="time_range" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="chủ xưởng">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4" />
+    </node>
+    <node id="lòng chảo Điện Biên">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tướng Cogny muốn buộc tướng Giáp phải “ăn bụi”. Navarre muốn đưa Việt Minh xuống lòng chảo Điện Biên Phủ; còn Charles Piroth, chỉ huy pháo binh Pháp, tin rằng trọng pháo có thể tiêu diệt pháo Việt Minh và họ không thể tiếp tế đủ đạn. Bộ Tổng Tham mưu&lt;SEP&gt;Ở quy mô chiến dịch, quân Pháp bị bao vây trong lòng chảo Điện Biên, ở đáy lòng chảo, còn QĐNDVN đóng trên vành. Các đồn Pháp cách rìa thung lũng trung bình 2–3 km. Trong từng trận đánh, quân Pháp ở vị trí cao hơn, buộc QĐNDVN tấn công từ dưới lên. Q</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row126&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row129</data>
+      <data key="d4">["Việt Minh xuống lòng chảo Điện Biên Phủ"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Võ Nguyên Giáp">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">có mục tiêu thực hiện chính sách đại đoàn kết dân tộc, Hồ Chí Minh chủ trương mời các nhân sĩ và trí thức tham gia Chính phủ cũng như Quốc hội. Chính phủ Việt Nam Dân chủ Cộng hòa bổ nhiệm Huỳnh Thúc Kháng, Nguyễn Văn Huyên, Trần Đăng Khoa, Hoàng Tíc&lt;SEP&gt;Lực lượng Việt Minh trên toàn quốc có quân số 105.990 người, trong đó lực lượng ở Bắc Bộ gồm 45.802 người, biên chế thành 20 trung đoàn. Riêng tại địa bàn Chiến dịch Việt Bắc, lực lượng này có 7 trung đoàn bộ binh, 18 tiểu đoàn chủ lực, 30 đại đội độ&lt;SEP&gt;Trong quá trình triển khai Kế hoạch Navarre, Edgar Faure nêu rõ kế hoạch này cần ít nhất 100 tỉ Franc để thực hiện. Trong khi đó, vấn đề bảo vệ Lào cũng được đặt ra khi Hội đồng Tham mưu trưởng Mỹ và Hội đồng Quốc phòng Mỹ thảo luận việc cắt giảm lực&lt;SEP&gt;Trung Quốc đã viện trợ vũ khí, pháo binh và đạn dược cho Việt Nam. Bên cạnh nguồn viện trợ này, trang bị vũ khí của QĐNDVN còn có nguồn gốc từ chiến lợi phẩm. Do nguồn đạn dược có hạn, Quân đội nhân dân Việt Nam phải sử dụng tiết kiệm cả đạn pháo và</data>
+      <data key="d2">02/09/1945&lt;SEP&gt;13/08/1945&lt;SEP&gt;14/01/1954&lt;SEP&gt;17/08/1945&lt;SEP&gt;20/01/1954&lt;SEP&gt;22/12/1944&lt;SEP&gt;25/01/1968</data>
+      <data key="d3">Chiến dịch Việt Bắc#row38&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row134&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row136&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row138&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row98&lt;SEP&gt;Cách mạng tháng Tám#row222&lt;SEP&gt;Cách mạng tháng Tám#row228&lt;SEP&gt;Cách mạng tháng Tám#row230&lt;SEP&gt;Cách mạng tháng Tám#row242&lt;SEP&gt;Cách mạng tháng Tám#row244&lt;SEP&gt;Cách mạng tháng Tám#row245&lt;SEP&gt;Hồ Chí Minh#row287&lt;SEP&gt;Hồ Chí Minh#row293&lt;SEP&gt;Hồ Chí Minh#row302&lt;SEP&gt;Hồ Chí Minh#row305&lt;SEP&gt;Hồ Chí Minh#row319</data>
+      <data key="d4">["Trần Quốc Hoàn"]</data>
+      <data key="d5" />
+    </node>
+    <node id="24 khẩu súng cối 120 mm và 81 mm">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123</data>
+      <data key="d4" />
+    </node>
+    <node id="Henri Navarre">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Đến năm 1954, Hoa Kỳ đã chi trả 73% chiến phí của Pháp tại Đông Dương và viện trợ cho Pháp hơn 200 triệu Franc vũ khí. Trước đó, trong năm 1953, tổng viện trợ kinh tế và quân sự của Mỹ cho Pháp đã lên tới hơn 2,7 tỷ USD, trong đó viện trợ quân sự chi&lt;SEP&gt;Chính phủ Pháp bổ nhiệm Henri Navarre làm Tổng Chỉ huy quân đội Pháp tại Đông Dương. Sau khi sang Đông Dương, Navarre tìm kiếm một chiến thắng quân sự quyết định có mục tiêu thay đổi cục diện chiến trường. Để thực hiện mục tiêu này, Pháp tập trung xâ&lt;SEP&gt;Trong quá trình triển khai Kế hoạch Navarre, Edgar Faure nêu rõ kế hoạch này cần ít nhất 100 tỉ Franc để thực hiện. Trong khi đó, vấn đề bảo vệ Lào cũng được đặt ra khi Hội đồng Tham mưu trưởng Mỹ và Hội đồng Quốc phòng Mỹ thảo luận việc cắt giảm lực&lt;SEP&gt;Chính phủ Pháp bổ nhiệm Henri Navarre làm Tổng Chỉ huy quân đội Pháp tại Đông Dương. Sau khi sang Đông Dương, Navarre tìm kiếm một chiến thắng quân sự quyết định có mục tiêu thay đổi cục diện chiến trường. Để thực hiện mục tiêu này, Pháp tập trung xâ&lt;SEP&gt;Ngày 15 tháng 12, lực lượng Pháp ở Điện Biên Phủ tiếp tục tăng lên 11 tiểu đoàn. 9 ngày sau, Navarre tới Điện Biên Phủ dự lễ Giáng sinh với quân đồn trú. Tại đây, một tập đoàn cứ điểm đã xuất hiện, chạy suốt chiều dài cánh đồng Mường Thanh, hai bên b&lt;SEP&gt;Năm 1953, Pháp dưới sự chỉ huy của Navarre xây dựng tập đoàn cứ điểm Điện Biên Phủ có mục tiêu thu hút chủ lực Quân đội Nhân dân Việt Nam đến giao chiến và tiêu diệt lực lượng này. Trong Chiến cuộc Đông – Xuân 1953–1954, Quân đội Nhân dân Việt Nam dự&lt;SEP&gt;Các chỉ huy Pháp tin tưởng vào lợi thế công nghệ quân sự của Pháp và sự trợ giúp từ Mỹ trong cuộc đối đầu với QĐNDVN giai đoạn 1953–1954. Trong thời gian này, Jean Pouget giữ chức sĩ quan tùy tùng của Tổng Chỉ huy Henri Navarre và viết về Điện Biên P</data>
+      <data key="d2">01/01/1953&lt;SEP&gt;24/12/1953&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row108&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row113&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row114&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row129&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row139&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row95&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row97&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row98</data>
+      <data key="d4">["Navarre", "Tổng Chỉ huy Henri Navarre"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Chiến thắng Điện Biên Phủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trước khi bước vào Chiến dịch Điện Biên Phủ, cán bộ và chiến sĩ QĐNDVN được phổ biến về những điểm mạnh, điểm yếu của quân Pháp cũng như các điều kiện để giành thắng lợi. Chiến dịch được triển khai có mục tiêu tiêu diệt Tập đoàn cứ điểm Điện Biên Phủ&lt;SEP&gt;Ngày 22 tháng 12 năm 1953, Chủ tịch Hồ Chí Minh trao lá cờ mang dòng chữ “Quyết chiến Quyết thắng” cho các đại đoàn và quân khu. Trong quá trình chuẩn bị cho Chiến dịch Điện Biên Phủ, Tổng Quân ủy gửi thư hiệu triệu toàn thể cán bộ, đảng viên; các ch&lt;SEP&gt;Chiến dịch Điện Biên Phủ kéo dài 55 ngày đêm, trong đó Quân đội Nhân dân Việt Nam chia các cuộc tiến công thành nhiều đợt và bổ sung hậu cần sau mỗi đợt. Trong đợt tiến công đầu tiên, từ ngày 13 đến ngày 17 tháng 3 năm 1954, quân ta đã tiêu diệt phân&lt;SEP&gt;Trên phương diện quốc tế, Chiến thắng Điện Biên Phủ đã tạo nên một dấu mốc có ý nghĩa lịch sử to lớn, khi Quân đội Việt Nam đánh bại quân đội Pháp, một cường quốc châu Âu có lực lượng quân sự hiện đại và được Hoa Kỳ hỗ trợ. Chiến thắng này buộc Pháp &lt;SEP&gt;Chiến thắng Điện Biên Phủ đánh dấu sự thất bại hoàn toàn của Pháp, đồng thời khép lại nỗ lực tái chiếm Đông Dương của thực dân Pháp.&lt;SEP&gt;Việt Minh giành chiến thắng tại Điện Biên Phủ dưới sự chỉ huy của Võ Nguyên Giáp, đánh dấu sự chấm dứt của Chiến tranh Đông Dương. Chiến thắng này buộc quân đội một nước phương Tây phải rút về nước và được xem là một đòn giáng mạnh vào nước Pháp nói</data>
+      <data key="d2">01/01/1954&lt;SEP&gt;07/05/1954&lt;SEP&gt;1954&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row145&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row146&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row147&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row210&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row92&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row93&lt;SEP&gt;Hồ Chí Minh#row311</data>
+      <data key="d4">["Chiến dịch Điện Biên Phủ"]</data>
+      <data key="d5" />
+    </node>
+    <node id="cánh đồng Mường Thanh">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Từ ngày 20 đến ngày 23 tháng 11 năm 1953, quân Pháp tiến hành đổ quân bằng đường không xuống Điện Biên Phủ, đưa khoảng 9.000 binh lính đến khu vực này và đồng thời xây dựng đường băng tại đây. Riêng ngày 20 tháng 11 năm 1953, quân Pháp thả dù xuống c&lt;SEP&gt;Ngày 15 tháng 12, lực lượng Pháp ở Điện Biên Phủ tiếp tục tăng lên 11 tiểu đoàn. 9 ngày sau, Navarre tới Điện Biên Phủ dự lễ Giáng sinh với quân đồn trú. Tại đây, một tập đoàn cứ điểm đã xuất hiện, chạy suốt chiều dài cánh đồng Mường Thanh, hai bên b&lt;SEP&gt;Ngày 30 tháng 3 năm 1954, lúc 18 giờ, đợt tiến công thứ hai vào tập đoàn cứ điểm Điện Biên Phủ bắt đầu. Trong đợt này, Quân đội Nhân dân Việt Nam đánh phân khu trung tâm, dãy điểm cao phía đông và vây lấn tập đoàn cứ điểm từ ngày 30 tháng 3 năm 1954 </data>
+      <data key="d2">20/11/1953&lt;SEP&gt;24/12/1953</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row105&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row108&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row164</data>
+      <data key="d4" />
+    </node>
+    <node id="tuyến liên thông với Thượng Lào">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Pháp xây dựng Tập đoàn cứ điểm Điện Biên Phủ có mục tiêu án ngữ khu vực miền Tây Bắc Việt Nam và kiểm soát tuyến liên thông với Thượng Lào. Đồng thời, quân Pháp sử dụng tập đoàn cứ điểm này làm bẫy nhử, có mục tiêu dụ quân chủ lực Việt Minh tiến vào </data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row104</data>
+      <data key="d4" />
+    </node>
+    <node id="các cuộc hành binh">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Vào cuối năm 1953, cụ thể từ ngày 6 tháng 12, de Castries huy động một nửa lực lượng của tập đoàn cứ điểm vào các cuộc hành binh giải tỏa, kéo dài đến ngày 13 tháng 3 năm 1954. Trong khoảng thời gian này, đại tá de Castries tiến hành các trận chiến đ</data>
+      <data key="d2">06/12/1953&lt;SEP&gt;13/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row140</data>
+      <data key="d4" />
+    </node>
+    <node id="bản kế hoạch tiến công Việt Bắc về Bộ Tổng chỉ huy">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Chính phủ Pháp bổ nhiệm Henri Navarre làm Tổng Chỉ huy quân đội Pháp tại Đông Dương. Sau khi sang Đông Dương, Navarre tìm kiếm một chiến thắng quân sự quyết định có mục tiêu thay đổi cục diện chiến trường. Để thực hiện mục tiêu này, Pháp tập trung xâ&lt;SEP&gt;Năm 1947, khẩu đội pháo 12,7 mm thuộc Đại đội 675, Trung đoàn 74 đã bắn rơi một máy bay vận tải Junkers Ju 52 của Pháp vào ngày 9 tháng 10. Vụ việc khiến 12 sĩ quan tham mưu Pháp thiệt mạng. Cũng trong ngày hôm đó, Việt Minh thu được bản kế hoạch tiế</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Việt Bắc#row44&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row97</data>
+      <data key="d4">["Tổng Chỉ huy"]</data>
+      <data key="d5" />
+    </node>
+    <node id="các xã thuộc Nam Đàn">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">09/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4" />
+    </node>
+    <node id="hệ thống công sự phòng thủ kiên cố">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong trận Điện Biên Phủ, dưới ảnh hưởng của các cố vấn Trung Quốc, các chỉ huy Việt Minh tổ chức xây dựng hệ thống hầm hào đào sâu, với mỗi khẩu pháo được bố trí trong một hầm ẩn giấu riêng và có khả năng bắn ngắm trực tiếp qua các lỗ phòng thủ. Hệ&lt;SEP&gt;Tướng Giáp cho rằng: phương án "đánh nhanh thắng nhanh" mang nhiều tính chủ quan, không đánh giá đúng thực lực hai bên, không thể đảm bảo chắc thắng. Ông tổ chức lại trận đánh, chọn phương án "đánh chắc, tiến chắc". Cùng ngày, ông quyết định hoãn cuộ&lt;SEP&gt;Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row137&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row153</data>
+      <data key="d4">["Hệ thống công sự", "hệ thống công sự"]</data>
+      <data key="d5" />
+    </node>
+    <node id="một khẩu pháo 105 mm">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung&lt;SEP&gt;Ngày 31 tháng 3 năm 1954, Tiểu đoàn 8e BPC tiến lên Dominique 2, trong khi pháo Pháp bắn phá lực lượng cảnh giới QĐNDVN. Quân Pháp chiếm lại gần hết đồi D1, nhưng đài quan sát trung đoàn đã phát hiện lực lượng đối phương trên cao điểm và pháo 105 mm&lt;SEP&gt;Trung Quốc hỗ trợ Việt Minh trong quá trình kháng chiến, trong khi Hoa Kỳ viện trợ vũ khí cho quân đội Tưởng Giới Thạch. Trong chiến dịch Điện Biên Phủ, các chỉ huy pháo binh Quân đội nhân dân Việt Nam lập những trận địa pháo giả để nghi binh quân Ph</data>
+      <data key="d2">31/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row135&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row171</data>
+      <data key="d4">["12 khẩu pháo 105 mm", "Pháo 105 mm"]</data>
+      <data key="d5" />
+    </node>
+    <node id="các xã thuộc Hương Khê">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">11/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4" />
+    </node>
+    <node id="Việt Nam Quốc dân Đảng">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 8 năm 1945, Chính phủ Đế quốc Việt Nam chuyển giao quyền lực cho Việt Minh, lực lượng này đồng thời thiết lập cơ sở chính quyền tại các tỉnh lỵ trên khắp Việt Nam, trong đó có Đồng Nai Thượng và Hà Tiên vào ngày 28 tháng 8. Trước đó, ngày&lt;SEP&gt;Trong tháng 8 năm 1945, Chính phủ Đế quốc Việt Nam chuyển giao quyền lực cho Việt Minh, lực lượng này đồng thời thiết lập cơ sở chính quyền tại các tỉnh lỵ trên khắp Việt Nam, trong đó có Đồng Nai Thượng và Hà Tiên vào ngày 28 tháng 8. Trước đó, ngày&lt;SEP&gt;Ngày 6 tháng 1 năm 1946, Việt Nam tổ chức cuộc Tổng tuyển cử tự do trong cả nước có mục tiêu bầu ra Quốc hội. Trước cuộc bầu cử, Hồ Chí Minh gửi thư mời Nguyễn Hải Thần và Vũ Hồng Khanh tham gia Tổng tuyển cử. Tuy nhiên, trong năm 1946, Việt Nam Quốc&lt;SEP&gt;Do bất đồng với Việt Minh về Hiệp định Sơ bộ và phản đối việc sáp nhập quân đội vào Vệ quốc đoàn, các lãnh đạo Việt Nam Quốc dân Đảng và Việt Nam Cách mệnh Đồng minh Hội lần lượt rời bỏ Chính phủ liên hiệp. Ngày 19 tháng 6 năm 1946, báo Cứu Quốc của&lt;SEP&gt;Huỳnh Phú Sổ đã kết hợp các tổ chức chính trị Cao Đài, Hoà Hảo, Việt Nam Quốc dân đảng và Đại Việt Quốc dân đảng để thành lập Mặt trận Quốc gia Việt Nam Thống nhất. Mặt trận này sau đó tổ chức một cuộc biểu tình lớn chống Pháp tại Sài Gòn.&lt;SEP&gt;Do bất đồng với Việt Minh về Hiệp định Sơ bộ và phản đối việc sáp nhập quân đội vào Vệ quốc đoàn, các lãnh đạo Việt Nam Quốc dân Đảng và Việt Nam Cách mệnh Đồng minh Hội lần lượt rời bỏ Chính phủ liên hiệp. Ngày 19 tháng 6 năm 1946, báo Cứu Quốc của&lt;SEP&gt;Huỳnh Phú Sổ đã kết hợp các tổ chức chính trị Cao Đài, Hoà Hảo, Việt Nam Quốc dân đảng và Đại Việt Quốc dân đảng để thành lập Mặt trận Quốc gia Việt Nam Thống nhất. Mặt trận này sau đó tổ chức một cuộc biểu tình lớn chống Pháp tại Sài Gòn.&lt;SEP&gt;Trong thời gian đầu thành lập nước Việt Nam Dân chủ Cộng hòa, Võ Nguyên Giáp ban hành sắc lệnh giải tán một số đảng phái, trong đó có Việt Nam Quốc xã và Đại Việt Quốc dân đảng. Cùng thời gian này, Chủ tịch Hồ Chí Minh cho phép Ty Liêm phóng bắt giữ</data>
+      <data key="d2">01/01/1946&lt;SEP&gt;31/12/1946</data>
+      <data key="d3">Cách mạng tháng Tám#row216&lt;SEP&gt;Cách mạng tháng Tám#row234&lt;SEP&gt;Hồ Chí Minh#row293&lt;SEP&gt;Hồ Chí Minh#row296&lt;SEP&gt;Hồ Chí Minh#row305</data>
+      <data key="d4">["Quốc dân Đảng", "Việt Nam Quốc dân đảng", "Đại Việt Quốc dân Đảng", "Đại Việt Quốc dân đảng"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Quân Pháp">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong đợt 1 của Chiến dịch Điện Biên Phủ, QĐNDVN tiêu diệt hoàn toàn 2 tiểu đoàn Pháp tinh nhuệ, bắt 1 tiểu đoàn và 3 đại đội quân Pháp, đồng thời bắn rơi 12 máy bay. Sau hội nghị sơ kết đợt 1, các lực lượng thống nhất tiếp tục thực hiện nhiệm vụ tro&lt;SEP&gt;Vào tháng 10 năm 1947, quân Pháp huy động 12.000 quân cùng hầu hết máy bay ở Đông Dương để tiến hành cuộc tấn công tại Việt Bắc. Cùng tháng vào ngày 7, một đạo quân gồm 800 lính do Trung tá Henri Sauvagnac chỉ huy đã đổ bộ xuống Bắc Kạn. Ngay trong n&lt;SEP&gt;Trước đó một năm, vào ngày 24 tháng 10 năm 1946, Trung đội Pháo binh Xuân Canh và Trung đội Lục tỉnh phục kích đoàn tàu gồm năm chiếc của Pháp tại Đoan Hùng. Đến ngày 24 tháng 10 năm 1947, bộ đội Việt Minh tiếp tục đánh chìm hai tàu chiến Pháp và bắn&lt;SEP&gt;Chiến dịch Việt Bắc đã đánh đổ kế hoạch "đánh nhanh thắng nhanh" của thực dân Pháp, đồng thời buộc quân Pháp chuyển sang thế bị động trong cuộc chiến tranh ở Việt Nam.&lt;SEP&gt;Chiến dịch Việt Bắc Thu - Đông 1947 là chiến dịch phản công của lực lượng vũ trang nước Việt Nam Dân chủ Cộng hòa trước Cuộc hành quân Léa do quân đội Pháp thực hiện tại phía Bắc Việt Nam trong Chiến tranh Đông Dương. Quân Pháp thu được một số thành &lt;SEP&gt;Quân Pháp mở cuộc tấn công vào chiến khu Việt Bắc, có mục tiêu tái chiếm Đông Dương. Tại thời điểm đó, Việt Bắc là nơi đóng quân của đầu não kháng chiến Việt Minh, cũng chính là mục tiêu mà quân Pháp dự định tiêu diệt trong cuộc tiến công này.&lt;SEP&gt;Vào tháng 10 năm 1947, quân Pháp huy động 12.000 quân cùng hầu hết máy bay ở Đông Dương để tiến hành cuộc tấn công tại Việt Bắc. Cùng tháng vào ngày 7, một đạo quân gồm 800 lính do Trung tá Henri Sauvagnac chỉ huy đã đổ bộ xuống Bắc Kạn. Ngay trong n&lt;SEP&gt;Trên địa bàn Chợ Mới năm 1947, hai tiểu đoàn chủ lực của Bộ tiến công 200 quân Pháp đóng tại đây vào ngày 15 tháng 10 . Tiếp đến, ngày 21 cùng tháng, một tiểu đoàn thuộc Trung đoàn Thủ đô đánh vào một đại đội Pháp tại Chợ Đồn. Riêng tại Tuyên Quang, &lt;SEP&gt;Bộ đội biệt động Hà Nội đã diệt trừ Trương Đình Tri. Các đội du kích liên tục quấy rối tại Chèm, Cầu Giấy, Văn Điển và Vĩnh Tuy. Ở ngoại thành Hà Nội, Đại đội Độc Lập và lực lượng du kích tập kích tại Đan Phượng, Hoài Đức và Cần Kiệm thuộc Thạch Thất&lt;SEP&gt;Trong tháng 12 năm 1947, quân Pháp bắt đầu rút khỏi Việt Bắc. Ngày 6 tháng 12, quân Pháp rút khỏi Định Hóa, hôm sau đó tiếp tục rút khỏi Võ Nhai. Đến ngày 15 tháng 12 năm 1947, bộ đội Trung đoàn 165 tổ chức phục kích quân Pháp tại đèo Giàng, phá hủy</data>
+      <data key="d2">01/01/1947&lt;SEP&gt;01/01/1953&lt;SEP&gt;01/01/1954&lt;SEP&gt;01/05/1954&lt;SEP&gt;01/12/1953&lt;SEP&gt;02/05/1954&lt;SEP&gt;02/09/1945&lt;SEP&gt;05/05/1954&lt;SEP&gt;05/07/1885&lt;SEP&gt;06/04/1954&lt;SEP&gt;06/07/1946&lt;SEP&gt;06/12/1947&lt;SEP&gt;07/10/1947&lt;SEP&gt;07/12/1947&lt;SEP&gt;07/1885&lt;SEP&gt;09/1940&lt;SEP&gt;10/09/1946&lt;SEP&gt;10/1947&lt;SEP&gt;12/09/1930&lt;SEP&gt;12/1947&lt;SEP&gt;13/11/1947&lt;SEP&gt;14/09/1946&lt;SEP&gt;14/12/1947&lt;SEP&gt;1884&lt;SEP&gt;19/11/1947&lt;SEP&gt;1917&lt;SEP&gt;1923&lt;SEP&gt;1953&lt;SEP&gt;1954&lt;SEP&gt;1967&lt;SEP&gt;20/11/1947&lt;SEP&gt;20/11/1953&lt;SEP&gt;23/09/1945&lt;SEP&gt;23/11/1953&lt;SEP&gt;24/10/1946&lt;SEP&gt;28/10/1947&lt;SEP&gt;31/03/1954&lt;SEP&gt;31/05/1946&lt;SEP&gt;31/05/1954&lt;SEP&gt;31/12/1950&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Việt Bắc#row31&lt;SEP&gt;Chiến dịch Việt Bắc#row36&lt;SEP&gt;Chiến dịch Việt Bắc#row39&lt;SEP&gt;Chiến dịch Việt Bắc#row40&lt;SEP&gt;Chiến dịch Việt Bắc#row41&lt;SEP&gt;Chiến dịch Việt Bắc#row46&lt;SEP&gt;Chiến dịch Việt Bắc#row48&lt;SEP&gt;Chiến dịch Việt Bắc#row51&lt;SEP&gt;Chiến dịch Việt Bắc#row52&lt;SEP&gt;Chiến dịch Việt Bắc#row53&lt;SEP&gt;Chiến dịch Việt Bắc#row54&lt;SEP&gt;Chiến dịch Việt Bắc#row56&lt;SEP&gt;Chiến dịch Việt Bắc#row59&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row100&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row103&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row104&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row105&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row107&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row111&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row113&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row114&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row118&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row119&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row121&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row122&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row124&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row125&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row126&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row128&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row129&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row139&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row140&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row141&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row156&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row160&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row161&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row163&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row165&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row169&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row170&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row171&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row172&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row173&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row175&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row176&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row177&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row178&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row180&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row192&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row194&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row195&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row205&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row207&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row208&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row209&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row211&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row214&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row91&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row92&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row95&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row96&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row97&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row98&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row99&lt;SEP&gt;Cách mạng tháng Tám#row218&lt;SEP&gt;Cách mạng tháng Tám#row219&lt;SEP&gt;Cách mạng tháng Tám#row245&lt;SEP&gt;Cách mạng tháng Tám#row247&lt;SEP&gt;Hồ Chí Minh#row267&lt;SEP&gt;Hồ Chí Minh#row295&lt;SEP&gt;Hồ Chí Minh#row300&lt;SEP&gt;Hồ Chí Minh#row304&lt;SEP&gt;Hồ Chí Minh#row305&lt;SEP&gt;Hồ Chí Minh#row306&lt;SEP&gt;Hồ Chí Minh#row307&lt;SEP&gt;Phong trào Cần Vương#row63&lt;SEP&gt;Phong trào Cần Vương#row67&lt;SEP&gt;Phong trào Cần Vương#row68&lt;SEP&gt;Phong trào Cần Vương#row69&lt;SEP&gt;Phong trào Cần Vương#row70&lt;SEP&gt;Phong trào Cần Vương#row71&lt;SEP&gt;Phong trào Cần Vương#row75&lt;SEP&gt;Phong trào Cần Vương#row77&lt;SEP&gt;Phong trào Cần Vương#row78&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row80&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row87&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row88</data>
+      <data key="d4">["1 tiểu đoàn quân Pháp", "Pháp", "quân Pháp"]</data>
+      <data key="d5" />
+    </node>
+    <node id="quân đồn trú ở Điện Biên Phủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Ngày 15 tháng 12, lực lượng Pháp ở Điện Biên Phủ tiếp tục tăng lên 11 tiểu đoàn. 9 ngày sau, Navarre tới Điện Biên Phủ dự lễ Giáng sinh với quân đồn trú. Tại đây, một tập đoàn cứ điểm đã xuất hiện, chạy suốt chiều dài cánh đồng Mường Thanh, hai bên b</data>
+      <data key="d2">24/12/1953</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row108</data>
+      <data key="d4" />
+    </node>
+    <node id="Quân đội Nhân dân Việt Nam">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Mỹ cung cấp pháo, súng cối, đạn pháo và đạn cối cho quân Pháp, đồng thời viện trợ bom Henlipholit. Ngày 22 tháng 3 năm 1954, Tổng thống Eisenhower chỉ thị Hội đồng Tham mưu trưởng Liên quân khẩn trương giải quyết các yêu cầu của Navarre. Bên cạnh đó,&lt;SEP&gt;Quân đội Nhân dân Việt Nam giao chiến với Quân đội Liên hiệp Pháp trong trận Điện Biên Phủ, diễn ra tại lòng chảo Mường Thanh.&lt;SEP&gt;Trong chiến dịch Điện Biên Phủ, Quân đội Nhân dân Việt Nam dưới sự chỉ huy của Đại tướng Võ Nguyên Giáp đã tổ chức các đợt tiến công vào quân Pháp tại đây. Lực lượng Pháp ở Điện Biên Phủ có quân số lên tới 16.200 người, đồng thời nhận được sự hỗ trợ &lt;SEP&gt;Chiến tranh nhân dân của Quân đội Nhân dân Việt Nam buộc quân Pháp phải phân tán lực lượng trên nhiều địa bàn. Quân Pháp bố trí 185 tiểu đoàn làm nhiệm vụ chiếm đóng và 82 tiểu đoàn làm nhiệm vụ cơ động, trong đó có 44 tiểu đoàn cơ động tập trung tại</data>
+      <data key="d2">01/01/1953&lt;SEP&gt;01/01/1954&lt;SEP&gt;07/05/1954&lt;SEP&gt;1953&lt;SEP&gt;1954&lt;SEP&gt;26/04/1954&lt;SEP&gt;30/03/1954&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row100&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row101&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row113&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row114&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row115&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row122&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row124&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row160&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row164&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row206&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row90&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row91&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row99</data>
+      <data key="d4">["Cầu hàng không của Mỹ"]</data>
+      <data key="d5" />
+    </node>
+    <node id="các xã thuộc Anh Sơn">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">09/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4" />
+    </node>
+    <node id="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung&lt;SEP&gt;Pháp xây dựng Tập đoàn cứ điểm Điện Biên Phủ có mục tiêu án ngữ khu vực miền Tây Bắc Việt Nam và kiểm soát tuyến liên thông với Thượng Lào. Đồng thời, quân Pháp sử dụng tập đoàn cứ điểm này làm bẫy nhử, có mục tiêu dụ quân chủ lực Việt Minh tiến vào &lt;SEP&gt;Ngày 15 tháng 12, lực lượng Pháp ở Điện Biên Phủ tiếp tục tăng lên 11 tiểu đoàn. 9 ngày sau, Navarre tới Điện Biên Phủ dự lễ Giáng sinh với quân đồn trú. Tại đây, một tập đoàn cứ điểm đã xuất hiện, chạy suốt chiều dài cánh đồng Mường Thanh, hai bên b&lt;SEP&gt;Ngày 3 tháng 12 năm 1953, tướng Henri Navarre quyết định chấp nhận giao chiến với Quân đội Nhân dân Việt Nam tại Điện Biên Phủ. Đến ngày 7 tháng 12 năm 1953, cả tướng Navarre, tướng René Cogny đều chỉ định Đại tá Christian de Castries làm chỉ huy Tập&lt;SEP&gt;Vào cuối năm 1953, cụ thể từ ngày 6 tháng 12, de Castries huy động một nửa lực lượng của tập đoàn cứ điểm vào các cuộc hành binh giải tỏa, kéo dài đến ngày 13 tháng 3 năm 1954. Trong khoảng thời gian này, đại tá de Castries tiến hành các trận chiến đ&lt;SEP&gt;Ngày 30 tháng 3 năm 1954, lúc 18 giờ, đợt tiến công thứ hai vào tập đoàn cứ điểm Điện Biên Phủ bắt đầu. Trong đợt này, Quân đội Nhân dân Việt Nam đánh phân khu trung tâm, dãy điểm cao phía đông và vây lấn tập đoàn cứ điểm từ ngày 30 tháng 3 năm 1954&lt;SEP&gt;Máy bay Mỹ thực hiện nhiệm vụ thả dù tiếp tế cho tập đoàn cứ điểm Điện Biên Phủ trong điều kiện vòng vây ngày càng thu hẹp. Ngày 26 tháng 4 năm 1954, ba máy bay bị bắn hạ tại Điện Biên Phủ, trong đó có một máy bay A-26 Invader và hai máy bay F6F Hell</data>
+      <data key="d2">06/12/1953&lt;SEP&gt;07/12/1953&lt;SEP&gt;13/03/1954&lt;SEP&gt;24/12/1953&lt;SEP&gt;26/04/1954&lt;SEP&gt;30/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row104&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row108&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row109&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row116&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row136&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row140&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row145&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row162&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row164&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row179</data>
+      <data key="d4">["Khu trung tâm Tập đoàn cứ điểm Điện Biên Phủ", "tập đoàn cứ điểm", "tập đoàn cứ điểm Điện Biên Phủ"]</data>
+      <data key="d5" />
+    </node>
+    <node id="tù binh">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tháng 5 năm 1954, Việt Nam Dân chủ Cộng hòa dẫn tù binh từ Điện Biên Phủ hành quân về hậu phương. Trên đường đi, đoàn tù binh bị máy bay Pháp dội bom, trong khi nhiều tù binh mắc các bệnh như sốt rét, kiết lỵ, thương hàn và ghẻ lở. Trong số 3.290 tù&lt;SEP&gt;Ngày 16 tháng 4 năm 1954, đoàn 35 lính người Việt do một đại úy Pháp chỉ huy tải nước đến vị trí Huy–ghét 6. Trong đêm 16 rạng ngày 17 tháng 4, hai đại đội chiến đấu suốt 10 tiếng đồng hồ trên đường ra sông lấy nước và thu hòm quân nhu. Tháng 4 năm 1&lt;SEP&gt;Khoảng 17 giờ ngày 7 tháng 5 năm 1954, Tạ Quốc Luật dùng thủ pháo tiêu diệt tổ bảo vệ ở phòng ngoài, sau đó cùng các chiến sĩ tiến vào hầm và bắt giữ tướng de Castries. Tạ Quốc Luật yêu cầu de Castries ra lệnh cho các ổ đề kháng đầu hàng và điện về H&lt;SEP&gt;Trong tháng 5 năm 1954, Hồ Chủ tịch chỉ thị cứu chữa và săn sóc thương binh Pháp bị bắt tại Điện Biên Phủ. Sau đó, Việt Minh trao trả cho Hội Chữ thập Đỏ 858 lính Pháp bị thương nặng và một nữ y tá. Lực lượng này cũng dẫn tù binh đến các trại tù binh</data>
+      <data key="d2">15/05/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row181&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row202&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row213&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row214</data>
+      <data key="d4">["Các tù binh", "tù binh đến các trại tù binh"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Đại đoàn 308">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Bộ chỉ huy Việt Nam phát động phong trào “săn Tây bắn tỉa”. Trong thời gian này, Đại đoàn 312, Trung đoàn 88, Trung đoàn 165 và Đại đoàn 308 triển khai hoạt động bắn tỉa quân Pháp. Các chiến sĩ bắn tỉa của Đại đoàn 312 tiêu diệt 110 lính Pháp. Đoàn T&lt;SEP&gt;Ngày 14/01/1954, Đại tướng Võ Nguyên Giáp cùng Bộ Chỉ huy chiến dịch phổ biến bí mật phương án tác chiến “đánh nhanh thắng nhanh”, sau khi phương án này được Trung ương Đảng Lao động Việt Nam và Quân ủy Trung ương phê duyệt. Theo kế hoạch ban đầu, Võ&lt;SEP&gt;Đêm ngày 4 tháng 5 năm 1954, Đại đoàn 308 tiếp tục đánh cứ điểm 311B (Huguette 4). Tại đây, Trung đoàn 36 tiêu diệt một đại đội gồm lính lê dương và lính Maroc, đồng thời đưa trận địa tới gần trung tâm đề kháng Lili. Sáng ngày 5 tháng 5, quân Pháp ph&lt;SEP&gt;Ngày 7 tháng 5 năm 1954, QĐNDVN tổng tiến công trên khắp các mặt trận. Đại đội trưởng Tạ Quốc Luật dẫn đầu Đại đội 360 băng qua cầu Mường Thanh, sau đó tiến nhanh tới sở chỉ huy của de Castries. Cùng lúc đó, Đại đoàn 312 tiến qua cầu Mường Thanh, còn</data>
+      <data key="d2">04/05/1954&lt;SEP&gt;05/05/1954&lt;SEP&gt;07/05/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row136&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row177&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row195&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row201</data>
+      <data key="d4">["Bốn tổ thiện xạ thuộc một đơn vị của Đại đoàn 308"]</data>
+      <data key="d5" />
+    </node>
+    <node id="đất đai của địa chủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4" />
+    </node>
+    <node id="dân quân Việt Nam">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong khi hỏa lực Pháp tìm cách phá hủy các trận địa pháo của Quân đội Nhân dân Việt Nam, chủ lực Việt Minh tổ chức tiến công Điện Biên Phủ. Để duy trì chiến đấu, QĐNDVN tiếp tế lương thực và đạn dược cho 4 đại đoàn, trong khi quân Pháp chủ yếu tiếp&lt;SEP&gt;Trung ương Đảng Lao động Việt Nam hạ quyết tâm tiêu diệt tập đoàn cứ điểm Điện Biên Phủ. Trên cơ sở đó, Bộ Tổng Tư lệnh Quân đội Quốc gia và dân quân Việt Nam quyết định tiến công tập đoàn cứ điểm này.</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row116&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row128</data>
+      <data key="d4">["các trận địa pháo của Quân đội Nhân dân Việt Nam"]</data>
+      <data key="d5" />
+    </node>
+    <node id="4 khẩu đại bác 105 mm và 155 mm">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung&lt;SEP&gt;Trong các trận đánh tại Điện Biên Phủ, quân Pháp sử dụng 12.600 viên đạn đại bác 105 ly, 10.000 viên đạn cối 120 ly và 3.000 viên đạn trọng pháo 155 ly, nhưng vẫn để mất 11 khẩu súng cối 120 ly và làm hỏng 4 khẩu đại bác 105 mm và 155 mm. Trong khi đ</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row161</data>
+      <data key="d4">["4 khẩu pháo 155 mm"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Vĩnh Yên">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Việt Minh tiến hành khởi nghĩa từng phần chống Nhật, mở rộng căn cứ địa và chiếm giữ nhiều vùng từ tay Nhật, tạo tiền đề cho Tổng khởi nghĩa. Phong trào hình thành nhiều vùng căn cứ cộng sản, trong đó có Khu Giải phóng Việt Bắc, gồm Cao Bằng, Lạng Sơ&lt;SEP&gt;Quần chúng phá các kho thóc của Nhật, Pháp tại Bắc Giang và Bắc Ninh. Những cuộc phá kho thóc cũng diễn ra tại Vĩnh Yên và Phúc Yên; riêng tại Phú Thọ, quần chúng phá 14 kho thóc.&lt;SEP&gt;Quần chúng phá các kho thóc của Nhật, Pháp tại Bắc Giang và Bắc Ninh. Những cuộc phá kho thóc cũng diễn ra tại Vĩnh Yên và Phúc Yên; riêng tại Phú Thọ, quần chúng phá 14 kho thóc.&lt;SEP&gt;Việt Minh tiến hành khởi nghĩa từng phần chống Nhật, mở rộng căn cứ địa và chiếm giữ nhiều vùng từ tay Nhật, tạo tiền đề cho Tổng khởi nghĩa. Phong trào hình thành nhiều vùng căn cứ cộng sản, trong đó có Khu Giải phóng Việt Bắc, gồm Cao Bằng, Lạng Sơ&lt;SEP&gt;Quần chúng phá các kho thóc của Nhật, Pháp tại Bắc Giang và Bắc Ninh. Những cuộc phá kho thóc cũng diễn ra tại Vĩnh Yên và Phúc Yên; riêng tại Phú Thọ, quần chúng phá 14 kho thóc.&lt;SEP&gt;Trong tháng 8 năm 1945, Chính phủ Đế quốc Việt Nam chuyển giao quyền lực cho Việt Minh, lực lượng này đồng thời thiết lập cơ sở chính quyền tại các tỉnh lỵ trên khắp Việt Nam, trong đó có Đồng Nai Thượng và Hà Tiên vào ngày 28 tháng 8. Trước đó, ngày</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Cao trào Kháng Nhật#row16&lt;SEP&gt;Cao trào Kháng Nhật#row24&lt;SEP&gt;Cách mạng tháng Tám#row216</data>
+      <data key="d4">["Bắc Giang", "Bắc Ninh", "Phúc Yên"]</data>
+      <data key="d5" />
+    </node>
+    <node id="hơn 15.000 viên đạn pháo 105 mm">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung&lt;SEP&gt;Trung Quốc đã viện trợ vũ khí, pháo binh và đạn dược cho Việt Nam. Bên cạnh nguồn viện trợ này, trang bị vũ khí của QĐNDVN còn có nguồn gốc từ chiến lợi phẩm. Do nguồn đạn dược có hạn, Quân đội nhân dân Việt Nam phải sử dụng tiết kiệm cả đạn pháo và</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row134</data>
+      <data key="d4">["hơn 100.000 viên đạn"]</data>
+      <data key="d5" />
+    </node>
+    <node id="pháo 155 ly">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong các trận đánh tại Điện Biên Phủ, quân Pháp sử dụng 12.600 viên đạn đại bác 105 ly, 10.000 viên đạn cối 120 ly và 3.000 viên đạn trọng pháo 155 ly, nhưng vẫn để mất 11 khẩu súng cối 120 ly và làm hỏng 4 khẩu đại bác 105 mm và 155 mm. Trong khi đ&lt;SEP&gt;Rạng sáng ngày 15 tháng 3 năm 1954, lúc 3 giờ 30 phút, chỉ huy trưởng trận đánh hạ lệnh cho QĐNDVN tiến công cứ điểm Gabrielle (đồi Độc Lập). Đến 4 giờ cùng ngày, Roland de Mecquenem báo cáo tình hình qua điện đài và de Castries hứa chi viện bằng phá</data>
+      <data key="d2">15/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row155&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row161</data>
+      <data key="d4">["3.000 viên đạn trọng pháo 155 ly"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Điện Biên Phủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong chiến dịch Điện Biên Phủ, Quân đội Nhân dân Việt Nam dưới sự chỉ huy của Đại tướng Võ Nguyên Giáp đã tổ chức các đợt tiến công vào quân Pháp tại đây. Lực lượng Pháp ở Điện Biên Phủ có quân số lên tới 16.200 người, đồng thời nhận được sự hỗ trợ &lt;SEP&gt;Chính phủ Pháp bổ nhiệm Henri Navarre làm Tổng Chỉ huy quân đội Pháp tại Đông Dương. Sau khi sang Đông Dương, Navarre tìm kiếm một chiến thắng quân sự quyết định có mục tiêu thay đổi cục diện chiến trường. Để thực hiện mục tiêu này, Pháp tập trung xâ&lt;SEP&gt;Trong chiến dịch Điện Biên Phủ, Quân đội Nhân dân Việt Nam dưới sự chỉ huy của Đại tướng Võ Nguyên Giáp đã tổ chức các đợt tiến công vào quân Pháp tại đây. Lực lượng Pháp ở Điện Biên Phủ có quân số lên tới 16.200 người, đồng thời nhận được sự hỗ trợ &lt;SEP&gt;Trên phương diện quốc tế, Chiến thắng Điện Biên Phủ đã tạo nên một dấu mốc có ý nghĩa lịch sử to lớn, khi Quân đội Việt Nam đánh bại quân đội Pháp, một cường quốc châu Âu có lực lượng quân sự hiện đại và được Hoa Kỳ hỗ trợ. Chiến thắng này buộc Pháp &lt;SEP&gt;Sau khi phát xít Nhật rời khỏi Đông Dương năm 1945, Điện Biên Phủ trở thành một địa bàn có vị trí chiến lược quan trọng trong việc bảo vệ Tây Bắc Lào và Luangprabang. Điện Biên Phủ nằm trong thung lũng có sông Nậm Rốm chảy qua, cách Hà Nội khoảng 300</data>
+      <data key="d2">01/01/1953&lt;SEP&gt;01/01/1954&lt;SEP&gt;03/12/1953&lt;SEP&gt;07/05/1954&lt;SEP&gt;09/12/1953&lt;SEP&gt;20/11/1953&lt;SEP&gt;20/12/1953&lt;SEP&gt;21/11/1953&lt;SEP&gt;22/11/1953&lt;SEP&gt;22/12/1953&lt;SEP&gt;23/11/1953&lt;SEP&gt;24/11/1953&lt;SEP&gt;24/12/1953&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row103&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row105&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row106&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row108&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row109&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row110&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row112&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row113&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row114&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row121&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row122&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row125&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row128&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row137&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row140&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row142&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row161&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row180&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row182&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row91&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row92&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row97&lt;SEP&gt;Hồ Chí Minh#row311</data>
+      <data key="d4">["Quân đội Quốc gia Việt Nam"]</data>
+      <data key="d5" />
+    </node>
+    <node id="ba phân khu">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123</data>
+      <data key="d4" />
+    </node>
+    <node id="chiến xa">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Rạng sáng ngày 15 tháng 3 năm 1954, lúc 3 giờ 30 phút, chỉ huy trưởng trận đánh hạ lệnh cho QĐNDVN tiến công cứ điểm Gabrielle (đồi Độc Lập). Đến 4 giờ cùng ngày, Roland de Mecquenem báo cáo tình hình qua điện đài và de Castries hứa chi viện bằng phá</data>
+      <data key="d2">15/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row155</data>
+      <data key="d4" />
+    </node>
+    <node id="sức mạnh phòng thủ của Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123</data>
+      <data key="d4" />
+    </node>
+    <node id="bộ binh">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Quân Pháp đã gia tăng quân số lên đến 16.000 người. Tại Điện Biên Phủ, QĐNDVN tiêu diệt và bắt làm tù binh quân Pháp, trong đó có 17 tiểu đoàn bộ binh và lính dù, 3 tiểu đoàn pháo binh cùng 10 đại đội Quân đội Quốc gia Việt Nam. Trong tổng số quân Ph&lt;SEP&gt;Rạng sáng ngày 15 tháng 3 năm 1954, lúc 3 giờ 30 phút, chỉ huy trưởng trận đánh hạ lệnh cho QĐNDVN tiến công cứ điểm Gabrielle (đồi Độc Lập). Đến 4 giờ cùng ngày, Roland de Mecquenem báo cáo tình hình qua điện đài và de Castries hứa chi viện bằng phá</data>
+      <data key="d2">15/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row155&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row204</data>
+      <data key="d4">["17 tiểu đoàn bộ binh và lính dù"]</data>
+      <data key="d5" />
+    </node>
+    <node id="máy bay Mỹ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Ngày 2 tháng 9 năm 1945, tại quảng trường Ba Đình, Hồ Chí Minh kêu gọi các nước Đồng minh ủng hộ nền độc lập của Việt Nam. Cùng ngày, Chính phủ lâm thời tuyên bố hủy bỏ mọi hiệp ước do Pháp ký trong quan hệ với Việt Nam và bãi bỏ mọi đặc quyền của ng&lt;SEP&gt;Máy bay Mỹ thực hiện nhiệm vụ thả dù tiếp tế cho tập đoàn cứ điểm Điện Biên Phủ trong điều kiện vòng vây ngày càng thu hẹp. Ngày 26 tháng 4 năm 1954, ba máy bay bị bắn hạ tại Điện Biên Phủ, trong đó có một máy bay A-26 Invader và hai máy bay F6F Hell&lt;SEP&gt;Trong các trận đánh tại Điện Biên Phủ, quân Pháp sử dụng 12.600 viên đạn đại bác 105 ly, 10.000 viên đạn cối 120 ly và 3.000 viên đạn trọng pháo 155 ly, nhưng vẫn để mất 11 khẩu súng cối 120 ly và làm hỏng 4 khẩu đại bác 105 mm và 155 mm. Trong khi đ</data>
+      <data key="d2">02/09/1945</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row161&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row179&lt;SEP&gt;Cách mạng tháng Tám#row245</data>
+      <data key="d4">["Hai máy bay P-38 của Mỹ", "Máy bay Mỹ"]</data>
+      <data key="d5" />
+    </node>
+    <node id="QĐNDVN">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong các trận đánh tại Điện Biên Phủ, quân Pháp sử dụng 12.600 viên đạn đại bác 105 ly, 10.000 viên đạn cối 120 ly và 3.000 viên đạn trọng pháo 155 ly, nhưng vẫn để mất 11 khẩu súng cối 120 ly và làm hỏng 4 khẩu đại bác 105 mm và 155 mm. Trong khi đ&lt;SEP&gt;Ở quy mô chiến dịch, quân Pháp bị bao vây trong lòng chảo Điện Biên, ở đáy lòng chảo, còn QĐNDVN đóng trên vành. Các đồn Pháp cách rìa thung lũng trung bình 2–3 km. Trong từng trận đánh, quân Pháp ở vị trí cao hơn, buộc QĐNDVN tấn công từ dưới lên. Q&lt;SEP&gt;Quân đội Nhân dân Việt Nam sử dụng súng trường MAS-36 và Mosin-Nagant trong chiến đấu, trong đó súng Mosin-Nagant do Trung Quốc viện trợ.&lt;SEP&gt;Trong khi hỏa lực Pháp tìm cách phá hủy các trận địa pháo của Quân đội Nhân dân Việt Nam, chủ lực Việt Minh tổ chức tiến công Điện Biên Phủ. Để duy trì chiến đấu, QĐNDVN tiếp tế lương thực và đạn dược cho 4 đại đoàn, trong khi quân Pháp chủ yếu tiếp</data>
+      <data key="d2">01/05/1954&lt;SEP&gt;07/05/1954&lt;SEP&gt;13/03/1954&lt;SEP&gt;15/03/1954&lt;SEP&gt;15/04/1954&lt;SEP&gt;15/05/1954&lt;SEP&gt;17/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row126&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row127&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row128&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row134&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row137&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row138&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row147&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row154&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row155&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row161&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row163&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row165&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row167&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row169&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row174&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row175&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row181&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row189&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row192&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row193&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row199&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row201&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row203&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row204&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row205</data>
+      <data key="d4">["Chiến hào của QĐNDVN"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Mỗi bộ đội Việt Nam">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trung ương Đảng Lao động Việt Nam hạ quyết tâm tiêu diệt tập đoàn cứ điểm Điện Biên Phủ. Trên cơ sở đó, Bộ Tổng Tư lệnh Quân đội Quốc gia và dân quân Việt Nam quyết định tiến công tập đoàn cứ điểm này.&lt;SEP&gt;Trong quá trình chuẩn bị chiến dịch Điện Biên Phủ, lần đầu tiên xe cơ giới được huy động hàng loạt để vận chuyển người và phương tiện ra chiến trường. Tổng cục Cung cấp sử dụng toàn bộ 16 đại đội xe ô tô vận tải với 534 xe, trong đó tuyến chiến dịch&lt;SEP&gt;Trong tháng 12 năm 1953, Sư đoàn 316 đuổi đánh lực lượng lính chặn hậu Pháp. Trong hai ngày 10 và 11 tháng 12 năm 1953, 200 lính người Thái do Trung sĩ Blanc chỉ huy bị quân Việt Nam tiêu diệt toàn bộ tại Mường Pồn. Cũng trong quá trình truy kích, Qu&lt;SEP&gt;Ngày 31 tháng 3 năm 1954, Tiểu đoàn 8e BPC tiến lên Dominique 2, trong khi pháo Pháp bắn phá lực lượng cảnh giới QĐNDVN. Quân Pháp chiếm lại gần hết đồi D1, nhưng đài quan sát trung đoàn đã phát hiện lực lượng đối phương trên cao điểm và pháo 105 mm&lt;SEP&gt;Ở quy mô chiến dịch, quân Pháp bị bao vây trong lòng chảo Điện Biên, ở đáy lòng chảo, còn QĐNDVN đóng trên vành. Các đồn Pháp cách rìa thung lũng trung bình 2–3 km. Trong từng trận đánh, quân Pháp ở vị trí cao hơn, buộc QĐNDVN tấn công từ dưới lên. Q&lt;SEP&gt;Tướng Giáp cho rằng: phương án "đánh nhanh thắng nhanh" mang nhiều tính chủ quan, không đánh giá đúng thực lực hai bên, không thể đảm bảo chắc thắng. Ông tổ chức lại trận đánh, chọn phương án "đánh chắc, tiến chắc". Cùng ngày, ông quyết định hoãn cuộ</data>
+      <data key="d2">26/01/1954&lt;SEP&gt;31/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row116&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row126&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row131&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row137&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row141&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row171</data>
+      <data key="d4">["Bộ Tổng Tư lệnh Quân đội Quốc gia Việt Nam", "bộ đội", "Bộ đội", "Bộ đội Việt Nam"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Việt Minh">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Ngày 10 tháng 9 năm 1943, Hồ Chí Minh được trả tự do theo yêu cầu của Hoa Kỳ. Trong quá trình vận động giải thoát ông, OSS và cơ quan ngoại giao Mỹ đã thương lượng với chính phủ Trung Hoa Dân quốc. Đến ngày 25 tháng 10 năm 1943, Hội Quốc tế Chống Xâm&lt;SEP&gt;Việt Minh tiến hành khởi nghĩa từng phần chống Nhật, mở rộng căn cứ địa và chiếm giữ nhiều vùng từ tay Nhật, tạo tiền đề cho Tổng khởi nghĩa. Phong trào hình thành nhiều vùng căn cứ cộng sản, trong đó có Khu Giải phóng Việt Bắc, gồm Cao Bằng, Lạng Sơ&lt;SEP&gt;Tại Việt Bắc, Liên tỉnh ủy Cao-Bắc-Lạng quyết định nổi dậy cướp chính quyền ở những nơi đã đủ điều kiện. Việt Nam Tuyên truyền Giải phóng quân và Cứu quốc quân phối hợp với nhân dân nổi dậy; Việt Minh chiếm giữ nhiều xã, tỉnh và châu ở Cao Bằng, Bắc &lt;SEP&gt;Quần chúng tại Bắc Giang lập các Ủy ban giải phóng. Việt Minh huy động cướp vũ khí của lính đồn; quân nổi dậy kiểm soát toàn bộ huyện Hiệp Hòa cùng một phần Yên Thế và Phú Bình.</data>
+      <data key="d2">01/06/1950&lt;SEP&gt;01/07/1945&lt;SEP&gt;01/08/1945&lt;SEP&gt;07/05/1954&lt;SEP&gt;07/10/1947&lt;SEP&gt;08/05/1954&lt;SEP&gt;08/1945&lt;SEP&gt;09/10/1947&lt;SEP&gt;13/03/1954&lt;SEP&gt;13/08/1942&lt;SEP&gt;18/08/1945&lt;SEP&gt;20/12/1947&lt;SEP&gt;21/08/1945&lt;SEP&gt;23/08/1945&lt;SEP&gt;25/08/1945&lt;SEP&gt;28/08/1945&lt;SEP&gt;29/03/1945&lt;SEP&gt;29/07/1945&lt;SEP&gt;30/06/1954&lt;SEP&gt;30/08/1945&lt;SEP&gt;31/01/1954&lt;SEP&gt;31/08/1945</data>
+      <data key="d3">Cao trào Kháng Nhật#row16&lt;SEP&gt;Cao trào Kháng Nhật#row18&lt;SEP&gt;Cao trào Kháng Nhật#row19&lt;SEP&gt;Cao trào Kháng Nhật#row29&lt;SEP&gt;Chiến dịch Việt Bắc#row44&lt;SEP&gt;Chiến dịch Việt Bắc#row51&lt;SEP&gt;Chiến dịch Việt Bắc#row57&lt;SEP&gt;Chiến dịch Việt Bắc#row58&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row100&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row102&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row111&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row129&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row132&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row135&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row149&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row180&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row209&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row210&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row212&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row213&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row96&lt;SEP&gt;Cách mạng tháng Tám#row216&lt;SEP&gt;Cách mạng tháng Tám#row218&lt;SEP&gt;Cách mạng tháng Tám#row222&lt;SEP&gt;Cách mạng tháng Tám#row224&lt;SEP&gt;Cách mạng tháng Tám#row226&lt;SEP&gt;Cách mạng tháng Tám#row233&lt;SEP&gt;Cách mạng tháng Tám#row235&lt;SEP&gt;Cách mạng tháng Tám#row236&lt;SEP&gt;Cách mạng tháng Tám#row249&lt;SEP&gt;Cách mạng tháng Tám#row250&lt;SEP&gt;Cách mạng tháng Tám#row251&lt;SEP&gt;Hồ Chí Minh#row286&lt;SEP&gt;Hồ Chí Minh#row288&lt;SEP&gt;Hồ Chí Minh#row289&lt;SEP&gt;Hồ Chí Minh#row290&lt;SEP&gt;Hồ Chí Minh#row291&lt;SEP&gt;Hồ Chí Minh#row303&lt;SEP&gt;Hồ Chí Minh#row305</data>
+      <data key="d4">["Ban Chấp hành Trung ương Việt Nam Cách mệnh Đồng minh Hội"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Phan Kích Nam">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Do bất đồng với Việt Minh về Hiệp định Sơ bộ và phản đối việc sáp nhập quân đội vào Vệ quốc đoàn, các lãnh đạo Việt Nam Quốc dân Đảng và Việt Nam Cách mệnh Đồng minh Hội lần lượt rời bỏ Chính phủ liên hiệp. Ngày 19 tháng 6 năm 1946, báo Cứu Quốc của </data>
+      <data key="d2">unknown</data>
+      <data key="d3">Hồ Chí Minh#row305</data>
+      <data key="d4" />
+    </node>
+    <node id="Jean Pouget">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chỉ huy Pháp tin tưởng vào lợi thế công nghệ quân sự của Pháp và sự trợ giúp từ Mỹ trong cuộc đối đầu với QĐNDVN giai đoạn 1953–1954. Trong thời gian này, Jean Pouget giữ chức sĩ quan tùy tùng của Tổng Chỉ huy Henri Navarre và viết về Điện Biên P</data>
+      <data key="d2">01/01/1953&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row113</data>
+      <data key="d4" />
+    </node>
+    <node id="nhiều thôn xã tại Hà Tĩnh">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Từ tháng 9 năm 1930, chính quyền Xô viết được thành lập tại nhiều thôn, xã ở Nghệ An và Hà Tĩnh dưới sự lãnh đạo của Đảng Cộng sản Việt Nam. Phong trào đấu tranh làm tê liệt bộ máy thống trị của Pháp và phong kiến. Trước tình hình đó, chính quyền thự</data>
+      <data key="d2">09/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row81</data>
+      <data key="d4">["nhiều thôn xã"]</data>
+      <data key="d5" />
+    </node>
+    <node id="các xã thuộc Hưng Nguyên">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">09/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4" />
+    </node>
+    <node id="thóc gạo của địa chủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4" />
+    </node>
+    <node id="nhiều thôn xã tại Nghệ An">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Từ tháng 9 năm 1930, chính quyền Xô viết được thành lập tại nhiều thôn, xã ở Nghệ An và Hà Tĩnh dưới sự lãnh đạo của Đảng Cộng sản Việt Nam. Phong trào đấu tranh làm tê liệt bộ máy thống trị của Pháp và phong kiến. Trước tình hình đó, chính quyền thự</data>
+      <data key="d2">09/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row81</data>
+      <data key="d4" />
+    </node>
+    <node id="tiền bạc của địa chủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4" />
+    </node>
+    <node id="Thực dân Pháp">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Từ tháng 9 năm 1930, chính quyền Xô viết được thành lập tại nhiều thôn, xã ở Nghệ An và Hà Tĩnh dưới sự lãnh đạo của Đảng Cộng sản Việt Nam. Phong trào đấu tranh làm tê liệt bộ máy thống trị của Pháp và phong kiến. Trước tình hình đó, chính quyền thự&lt;SEP&gt;Trước cuộc biểu tình, chính quyền thực dân Pháp huy động máy bay ném bom đoàn người, khiến 217 người chết và 125 người bị thương. Sau đó, người biểu tình đập phá nhà lao, đốt phá huyện đường và bao vây đồn lính khố xanh. Nhà Nguyễn và chính quyền Bảo&lt;SEP&gt;Chính quyền thực dân Pháp điều động binh lính và thiết lập hệ thống đồn bốt tại Nghệ An và Hà Tĩnh. Quân Pháp liên tục càn quét và triệt hạ làng mạc, bắn vào những người nổi dậy và tìm cách mua chuộc một số người biểu tình.&lt;SEP&gt;Đầu năm 1947, thực dân Pháp đã quyết định dùng quân sự để giải quyết vấn đề Chiến tranh Đông Dương. Tướng Salan được cử sang Bắc kỳ thay thế đại tá Dèbes trong chức vụ Chỉ huy quân lực Pháp ở Bắc Đông Dương. Tướng Valluy vẫn giữ chức Chỉ huy tối cao &lt;SEP&gt;Ngày 30 tháng 10 năm 1888, vua Hàm Nghi bị thực dân Pháp bắt giữ. Sau khi bị bắt, nhà vua từ chối lời đề nghị cộng tác của Pháp và bị chính quyền thực dân đưa đi đày tại Algeria. Trong khi đó, các cuộc khởi nghĩa thuộc phong trào Cần Vương vẫn tiếp t&lt;SEP&gt;Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">01/01/1954&lt;SEP&gt;12/09/1930&lt;SEP&gt;1931&lt;SEP&gt;1947&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Việt Bắc#row34&lt;SEP&gt;Hồ Chí Minh#row311&lt;SEP&gt;Phong trào Cần Vương#row78&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row81&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row83&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row86&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row87&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row88</data>
+      <data key="d4">["Chính quyền thực dân Pháp"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Hải Ninh">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 8 năm 1945, Chính phủ Đế quốc Việt Nam chuyển giao quyền lực cho Việt Minh, lực lượng này đồng thời thiết lập cơ sở chính quyền tại các tỉnh lỵ trên khắp Việt Nam, trong đó có Đồng Nai Thượng và Hà Tiên vào ngày 28 tháng 8. Trước đó, ngày</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Cách mạng tháng Tám#row216</data>
+      <data key="d4">["Hải Ninh – Móng Cái"]</data>
+      <data key="d5" />
+    </node>
+    <node id="miền Bắc">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Pháp xây dựng Tập đoàn cứ điểm Điện Biên Phủ có mục tiêu án ngữ khu vực miền Tây Bắc Việt Nam và kiểm soát tuyến liên thông với Thượng Lào. Đồng thời, quân Pháp sử dụng tập đoàn cứ điểm này làm bẫy nhử, có mục tiêu dụ quân chủ lực Việt Minh tiến vào&lt;SEP&gt;Tháng 10 năm 1945, Hà Ứng Khâm đến Hà Nội, được khoảng 300.000 người dân xuống đường đón tiếp. Tại đây, đám đông hô vang các khẩu hiệu “Ủng hộ chính phủ Hồ Chí Minh” và “Ủng hộ chính phủ lâm thời nước Việt Nam Dân chủ Cộng hòa”. Trong bối cảnh đó, Tr</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row104&lt;SEP&gt;Hồ Chí Minh#row300</data>
+      <data key="d4">["khu vực miền Tây Bắc Việt Nam"]</data>
+      <data key="d5" />
+    </node>
+    <node id="chủ tàu">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4" />
+    </node>
+    <node id="các xã thuộc Diễn Châu">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">09/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4" />
+    </node>
+    <node id="vị trí có lợi thế chiến lược">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chỉ huy Pháp tin tưởng vào lợi thế công nghệ quân sự của Pháp và sự trợ giúp từ Mỹ trong cuộc đối đầu với QĐNDVN giai đoạn 1953–1954. Trong thời gian này, Jean Pouget giữ chức sĩ quan tùy tùng của Tổng Chỉ huy Henri Navarre và viết về Điện Biên P</data>
+      <data key="d2">01/01/1953&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row113</data>
+      <data key="d4" />
+    </node>
+    <node id="sông Nậm Rốm">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Ngày 30 tháng 3 năm 1954, lúc 18 giờ, đợt tiến công thứ hai vào tập đoàn cứ điểm Điện Biên Phủ bắt đầu. Trong đợt này, Quân đội Nhân dân Việt Nam đánh phân khu trung tâm, dãy điểm cao phía đông và vây lấn tập đoàn cứ điểm từ ngày 30 tháng 3 năm 1954&lt;SEP&gt;Ngày 15 tháng 12, lực lượng Pháp ở Điện Biên Phủ tiếp tục tăng lên 11 tiểu đoàn. 9 ngày sau, Navarre tới Điện Biên Phủ dự lễ Giáng sinh với quân đồn trú. Tại đây, một tập đoàn cứ điểm đã xuất hiện, chạy suốt chiều dài cánh đồng Mường Thanh, hai bên b</data>
+      <data key="d2">24/12/1953</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row108&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row164</data>
+      <data key="d4">["hai chiếc cầu trên sông Nậm Rốm"]</data>
+      <data key="d5" />
+    </node>
+    <node id="các xã thuộc Thanh Chương">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">09/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4" />
+    </node>
+    <node id="địa vị của Pháp đã chuyển thành địa vị của một lực lượng đánh thuê đơn thuần cho Mỹ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Đến năm 1954, Hoa Kỳ đã chi trả 73% chiến phí của Pháp tại Đông Dương và viện trợ cho Pháp hơn 200 triệu Franc vũ khí. Trước đó, trong năm 1953, tổng viện trợ kinh tế và quân sự của Mỹ cho Pháp đã lên tới hơn 2,7 tỷ USD, trong đó viện trợ quân sự chi</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row95</data>
+      <data key="d4">["Địa vị của Pháp"]</data>
+      <data key="d5" />
+    </node>
+    <node id="de Castries">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Ngày 3 tháng 12 năm 1953, tướng Henri Navarre quyết định chấp nhận giao chiến với Quân đội Nhân dân Việt Nam tại Điện Biên Phủ. Đến ngày 7 tháng 12 năm 1953, cả tướng Navarre, tướng René Cogny đều chỉ định Đại tá Christian de Castries làm chỉ huy Tập&lt;SEP&gt;Vào cuối năm 1953, cụ thể từ ngày 6 tháng 12, de Castries huy động một nửa lực lượng của tập đoàn cứ điểm vào các cuộc hành binh giải tỏa, kéo dài đến ngày 13 tháng 3 năm 1954. Trong khoảng thời gian này, đại tá de Castries tiến hành các trận chiến đ&lt;SEP&gt;Rạng sáng ngày 15 tháng 3 năm 1954, lúc 3 giờ 30 phút, chỉ huy trưởng trận đánh hạ lệnh cho QĐNDVN tiến công cứ điểm Gabrielle (đồi Độc Lập). Đến 4 giờ cùng ngày, Roland de Mecquenem báo cáo tình hình qua điện đài và de Castries hứa chi viện bằng phá&lt;SEP&gt;Ngày 16 tháng 4 năm 1954, đoàn 35 lính người Việt do một đại úy Pháp chỉ huy tải nước đến vị trí Huy–ghét 6. Trong đêm 16 rạng ngày 17 tháng 4, hai đại đội chiến đấu suốt 10 tiếng đồng hồ trên đường ra sông lấy nước và thu hòm quân nhu. Tháng 4 năm 1&lt;SEP&gt;Bắt đầu từ tháng 12 năm 1953, quân Pháp dưới sự chỉ huy của Đại tá Christian de Castries tiến hành biến Tập đoàn cứ điểm Điện Biên Phủ thành một pháo đài bằng cách thiết lập bảy vị trí vệ tinh. Sở chỉ huy kiên cố được bố trí tại trung tâm, xung quanh</data>
+      <data key="d2">01/12/1953&lt;SEP&gt;06/12/1953&lt;SEP&gt;07/12/1953&lt;SEP&gt;13/03/1954&lt;SEP&gt;15/03/1954&lt;SEP&gt;15/05/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row107&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row109&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row140&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row155&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row181</data>
+      <data key="d4">["Christian de Castries", "Đại tá Christian de Castries"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Huỳnh Phú Sổ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Huỳnh Phú Sổ đã kết hợp các tổ chức chính trị Cao Đài, Hoà Hảo, Việt Nam Quốc dân đảng và Đại Việt Quốc dân đảng để thành lập Mặt trận Quốc gia Việt Nam Thống nhất. Mặt trận này sau đó tổ chức một cuộc biểu tình lớn chống Pháp tại Sài Gòn.</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Cách mạng tháng Tám#row234</data>
+      <data key="d4" />
+    </node>
+    <node id="một nửa lực lượng">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Vào cuối năm 1953, cụ thể từ ngày 6 tháng 12, de Castries huy động một nửa lực lượng của tập đoàn cứ điểm vào các cuộc hành binh giải tỏa, kéo dài đến ngày 13 tháng 3 năm 1954. Trong khoảng thời gian này, đại tá de Castries tiến hành các trận chiến đ</data>
+      <data key="d2">06/12/1953&lt;SEP&gt;13/03/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row140</data>
+      <data key="d4" />
+    </node>
+    <node id="hồi ký Điện Biên Phủ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Sau này, các tướng lĩnh và nhà nghiên cứu hai bên đều thống nhất rằng việc huy động nguồn sức người lớn để bảo đảm hậu cần là một nguyên nhân chính làm nên chiến thắng của QĐNDVN tại Điện Biên Phủ, điều mà Pháp cho là không thể thực hiện được. Trong&lt;SEP&gt;Mỹ viện trợ cho Pháp, trong khi Trung Quốc viện trợ cho Việt Minh. Trong hồi ký Điện Biên Phủ, Đại tá Pierre Langlais đã viết về chiến dịch này. Nhà báo Pháp Giuyn Roa khẳng định rằng xe đạp Peugeot thồ hàng và sức người đã đánh bại tướng Navarre.</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row139&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row209</data>
+      <data key="d4">["hồi ký"]</data>
+      <data key="d5" />
+    </node>
+    <node id="tẩy chay bầu cử">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Ngày 6 tháng 1 năm 1946, Việt Nam tổ chức cuộc Tổng tuyển cử tự do trong cả nước có mục tiêu bầu ra Quốc hội. Trước cuộc bầu cử, Hồ Chí Minh gửi thư mời Nguyễn Hải Thần và Vũ Hồng Khanh tham gia Tổng tuyển cử. Tuy nhiên, trong năm 1946, Việt Nam Quốc</data>
+      <data key="d2">01/01/1946&lt;SEP&gt;31/12/1946</data>
+      <data key="d3">Hồ Chí Minh#row296</data>
+      <data key="d4" />
+    </node>
+    <node id="các xã thuộc Nghi Xuân">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">11/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4" />
+    </node>
+    <node id="Đông Dương">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Mỹ cung cấp pháo, súng cối, đạn pháo và đạn cối cho quân Pháp, đồng thời viện trợ bom Henlipholit. Ngày 22 tháng 3 năm 1954, Tổng thống Eisenhower chỉ thị Hội đồng Tham mưu trưởng Liên quân khẩn trương giải quyết các yêu cầu của Navarre. Bên cạnh đó,&lt;SEP&gt;Ngày 20 tháng 11 năm 1953, quân Pháp nhảy dù xuống Điện Biên Phủ và dồn hàng nghìn dân cư trong khu vực vào bản Noong Nhai. Sau khi chiếm đóng thung lũng, quân Pháp san phẳng các lùm cây và chướng ngại vật, đồng thời bố trí xe tăng, lựu pháo, súng cố&lt;SEP&gt;Từ cuối năm 1944 đến đầu năm 1945, phe Trục liên tục thất bại trước phe Đồng minh. Trước giai đoạn đó, vào tháng 8 năm 1944, Paris được chiếm lại và chính phủ Vichy sụp đổ; tướng Charles de Gaulle lên nắm chính phủ chống phát xít Đức. Đến năm 1945, l&lt;SEP&gt;Quân Pháp mở cuộc tấn công vào chiến khu Việt Bắc, có mục tiêu tái chiếm Đông Dương. Tại thời điểm đó, Việt Bắc là nơi đóng quân của đầu não kháng chiến Việt Minh, cũng chính là mục tiêu mà quân Pháp dự định tiêu diệt trong cuộc tiến công này.&lt;SEP&gt;Trên phương diện quốc tế, Chiến thắng Điện Biên Phủ đã tạo nên một dấu mốc có ý nghĩa lịch sử to lớn, khi Quân đội Việt Nam đánh bại quân đội Pháp, một cường quốc châu Âu có lực lượng quân sự hiện đại và được Hoa Kỳ hỗ trợ. Chiến thắng này buộc Pháp</data>
+      <data key="d2">01/01/1945&lt;SEP&gt;07/1953&lt;SEP&gt;1945&lt;SEP&gt;1954&lt;SEP&gt;31/12/1945</data>
+      <data key="d3">Cao trào Kháng Nhật#row11&lt;SEP&gt;Chiến dịch Việt Bắc#row36&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row103&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row122&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row125&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row144&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row208&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row214&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row92&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row95&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row96&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row97&lt;SEP&gt;Hồ Chí Minh#row300</data>
+      <data key="d4">["súng cối"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Hội nghị Genève">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Bộ Chỉ huy Pháp hy vọng mùa mưa sẽ làm gián đoạn hoạt động hậu cần của QĐNDVN, đồng thời kỳ vọng Hội nghị Genève sẽ đạt được thỏa thuận ngừng bắn. Tuy nhiên, Tập đoàn cứ điểm Điện Biên Phủ đã phải đầu hàng trước khi Hội nghị Genève về vấn đề Đông Dươ&lt;SEP&gt;Ngày 8 tháng 5 năm 1954, Hội nghị Genève bắt đầu bàn về vấn đề Đông Dương. Tại hội nghị, Pháp công nhận quyền tự do, thống nhất, chủ quyền và toàn vẹn lãnh thổ của các nước Đông Dương, đồng thời chấm dứt chế độ thực dân Pháp tại khu vực này. Năm 1993&lt;SEP&gt;Bộ Chỉ huy Pháp hy vọng mùa mưa sẽ làm gián đoạn hoạt động hậu cần của QĐNDVN, đồng thời kỳ vọng Hội nghị Genève sẽ đạt được thỏa thuận ngừng bắn. Tuy nhiên, Tập đoàn cứ điểm Điện Biên Phủ đã phải đầu hàng trước khi Hội nghị Genève về vấn đề Đông Dươ</data>
+      <data key="d2">08/05/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row162&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row208</data>
+      <data key="d4">["Hội nghị Genève về vấn đề Đông Dương"]</data>
+      <data key="d5" />
+    </node>
+    <node id="2, 5 km²">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu, với hệ thống công sự phòng thủ kiên cố. Pháp rải hàng ngàn km dây kẽm gai, chôn hàng vạn quả mìn và trang bị máy hồng ngoại tuyến bắn đêm, áo chống đạn cùng súng phóng lựu. Riêng khu trung</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row123</data>
+      <data key="d4" />
+    </node>
+    <node id="Đảng Lao động Việt Nam">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Hồ Chí Minh, sinh ngày 19 tháng 5 năm 1890, có tên khai sinh là Nguyễn Sinh Cung và còn được gọi là Nguyễn Tất Thành. Trong quá trình hoạt động, ông còn sử dụng các tên gọi Bác Hồ và Nguyễn Ái Quốc. Ông là người sáng lập Đảng Cộng sản Việt Nam, đồng&lt;SEP&gt;Trung ương Đảng Lao động Việt Nam hạ quyết tâm tiêu diệt tập đoàn cứ điểm Điện Biên Phủ. Trên cơ sở đó, Bộ Tổng Tư lệnh Quân đội Quốc gia và dân quân Việt Nam quyết định tiến công tập đoàn cứ điểm này.&lt;SEP&gt;Ngày 14/01/1954, Đại tướng Võ Nguyên Giáp cùng Bộ Chỉ huy chiến dịch phổ biến bí mật phương án tác chiến “đánh nhanh thắng nhanh”, sau khi phương án này được Trung ương Đảng Lao động Việt Nam và Quân ủy Trung ương phê duyệt. Theo kế hoạch ban đầu, Võ&lt;SEP&gt;Vào tháng 2 năm 1951, Đại hội Đảng toàn quốc lần thứ II được tổ chức tại Tuyên Quang. Tại đại hội, Hồ Chí Minh quyết định đưa Đảng Cộng sản ra hoạt động công khai và đổi tên thành Đảng Lao động Việt Nam.&lt;SEP&gt;Tháng 2 năm 1951, Đảng Lao động Việt Nam khởi xướng Cải cách ruộng đất. Đến cuối năm 1953, Việt Nam Dân chủ Cộng hòa phát động phong trào này, kéo dài đến cuối năm 1957, có mục tiêu đánh đổ giai cấp địa chủ và Việt gian phản động, đồng thời phân chia</data>
+      <data key="d2">01/01/1951&lt;SEP&gt;01/02/1951&lt;SEP&gt;01/02/1956&lt;SEP&gt;28/02/1951&lt;SEP&gt;28/02/1956&lt;SEP&gt;31/12/1969</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row116&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row136&lt;SEP&gt;Hồ Chí Minh#row254&lt;SEP&gt;Hồ Chí Minh#row309&lt;SEP&gt;Hồ Chí Minh#row310</data>
+      <data key="d4">["Chủ tịch Ban Chấp hành Trung ương Đảng Lao động Việt Nam", "Trung ương Đảng Lao động Việt Nam"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Chính phủ Pháp">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Vào năm 1885, trong tháng 7, quân Pháp đã chiếm toàn bộ vàng bạc tại Phủ Nội vụ và kho gần cửa Thọ Chỉ, đồng thời họ cũng thu giữ 34 hòm bạc cùng 6 hòm bạc tại tỉnh Quảng Trị. Đến ngày 24 của tháng đó, tướng Henri Roussel de Courcy đã gửi một bức điệ&lt;SEP&gt;Đến năm 1953, Việt Nam Dân chủ Cộng hòa đã thiết lập quyền kiểm soát nhiều khu vực ở Tây Nguyên, Khu 5, Cao-Bắc-Lạng và đồng bằng Bắc Bộ. Trước tình hình này, trong năm 1953, Chính phủ Pháp đã phải cầu viện Hoa Kỳ để tiếp tục duy trì cuộc chiến tranh&lt;SEP&gt;Trong bối cảnh Chính phủ Pháp vừa tìm kiếm giải pháp hòa bình, vừa tìm cách duy trì các quyền lợi tại Đông Dương, lãnh đạo Việt Minh nhận định rằng Mỹ có thể can thiệp trực tiếp vào Chiến tranh Đông Dương và tập trung vào mục tiêu chống cộng tại khu&lt;SEP&gt;Chính phủ Pháp đã tiến hành thị sát tình hình tại Đông Dương, trong đó có Bộ trưởng Quốc phòng René Pleven trực tiếp tham gia chuyến thị sát. Sau chuyến đi, ông báo cáo với Chính phủ Pháp về tình hình Điện Biên Phủ.</data>
+      <data key="d2">01/04/1954&lt;SEP&gt;1953&lt;SEP&gt;24/07/1885&lt;SEP&gt;30/04/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row144&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row181&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row94&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row96&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row97&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row98&lt;SEP&gt;Phong trào Cần Vương#row71</data>
+      <data key="d4">["chính phủ Pháp"]</data>
+      <data key="d5" />
+    </node>
+    <node id="chiến thắng quân sự quyết định">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Chính phủ Pháp bổ nhiệm Henri Navarre làm Tổng Chỉ huy quân đội Pháp tại Đông Dương. Sau khi sang Đông Dương, Navarre tìm kiếm một chiến thắng quân sự quyết định có mục tiêu thay đổi cục diện chiến trường. Để thực hiện mục tiêu này, Pháp tập trung xâ</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row97</data>
+      <data key="d4" />
+    </node>
+    <node id="Chính quyền Xô viết">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Từ tháng 9 năm 1930, chính quyền Xô viết được thành lập tại nhiều thôn, xã ở Nghệ An và Hà Tĩnh dưới sự lãnh đạo của Đảng Cộng sản Việt Nam. Phong trào đấu tranh làm tê liệt bộ máy thống trị của Pháp và phong kiến. Trước tình hình đó, chính quyền thự&lt;SEP&gt;Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,&lt;SEP&gt;Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc&lt;SEP&gt;Từ tháng 9 năm 1930, chính quyền Xô viết được thành lập tại nhiều thôn, xã ở Nghệ An và Hà Tĩnh dưới sự lãnh đạo của Đảng Cộng sản Việt Nam. Phong trào đấu tranh làm tê liệt bộ máy thống trị của Pháp và phong kiến. Trước tình hình đó, chính quyền thự</data>
+      <data key="d2">09/1930&lt;SEP&gt;11/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row81&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row84&lt;SEP&gt;Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4">["chính quyền Xô viết", "Các chính quyền Xô viết"]</data>
+      <data key="d5" />
+    </node>
+    <node id="chính sách mới">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4" />
+    </node>
+    <node id="René Cogny">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Việt Minh kiểm soát khu vực miền cực Bắc Đông Dương. Trước tình hình chiến trường, tướng René Cogny, Tư lệnh Bắc Bộ, tán đồng ý kiến về nguy cơ Pháp có thể mất Thượng Lào.&lt;SEP&gt;Sau khi phát xít Nhật rời khỏi Đông Dương năm 1945, Điện Biên Phủ trở thành một địa bàn có vị trí chiến lược quan trọng trong việc bảo vệ Tây Bắc Lào và Luangprabang. Điện Biên Phủ nằm trong thung lũng có sông Nậm Rốm chảy qua, cách Hà Nội khoảng 300&lt;SEP&gt;Ngày 3 tháng 12 năm 1953, tướng Henri Navarre quyết định chấp nhận giao chiến với Quân đội Nhân dân Việt Nam tại Điện Biên Phủ. Đến ngày 7 tháng 12 năm 1953, cả tướng Navarre, tướng René Cogny đều chỉ định Đại tá Christian de Castries làm chỉ huy Tập</data>
+      <data key="d2">07/12/1953&lt;SEP&gt;01/01/1953&lt;SEP&gt;31/12/1954</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row102&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row103&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row109&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row110&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row113</data>
+      <data key="d4" />
+    </node>
+    <node id="hệ thống chính quyền cũ">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Các chính quyền Xô viết thi hành nhiều chính sách mới, phá bỏ hệ thống chính quyền cũ, trưng thu đất đai thóc gạo và tiền bạc của địa chủ, đồng thời đưa ra các yêu sách đối với chủ xưởng và chủ tàu. Trước những hoạt động này, chính quyền Pháp ở thuộc</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row86</data>
+      <data key="d4" />
+    </node>
+    <node id="tướng Navarre">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Ngày 3 tháng 12 năm 1953, tướng Henri Navarre quyết định chấp nhận giao chiến với Quân đội Nhân dân Việt Nam tại Điện Biên Phủ. Đến ngày 7 tháng 12 năm 1953, cả tướng Navarre, tướng René Cogny đều chỉ định Đại tá Christian de Castries làm chỉ huy Tập&lt;SEP&gt;Mỹ viện trợ cho Pháp, trong khi Trung Quốc viện trợ cho Việt Minh. Trong hồi ký Điện Biên Phủ, Đại tá Pierre Langlais đã viết về chiến dịch này. Nhà báo Pháp Giuyn Roa khẳng định rằng xe đạp Peugeot thồ hàng và sức người đã đánh bại tướng Navarre.</data>
+      <data key="d2">03/12/1953&lt;SEP&gt;07/12/1953</data>
+      <data key="d3">Chiến dịch Điện Biên Phủ#row109&lt;SEP&gt;Chiến dịch Điện Biên Phủ#row209</data>
+      <data key="d4" />
+    </node>
+    <node id="các xã thuộc Nghi Lộc">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Trong tháng 9 năm 1930, chính quyền Xô viết lần lượt hình thành tại các xã thuộc những huyện Thanh Chương, Nam Đàn, Anh Sơn, Nghi Lộc, Hưng Nguyên và Diễn Châu. Đến tháng 11 cùng năm, mô hình chính quyền này tiếp tục xuất hiện ở các xã thuộc Can Lộc,</data>
+      <data key="d2">09/1930&lt;SEP&gt;11/1930</data>
+      <data key="d3">Xô Viết Nghệ Tĩnh#row84</data>
+      <data key="d4">["các xã thuộc Can Lộc"]</data>
+      <data key="d5" />
+    </node>
+    <node id="Công an">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">Do bất đồng với Việt Minh về Hiệp định Sơ bộ và phản đối việc sáp nhập quân đội vào Vệ quốc đoàn, các lãnh đạo Việt Nam Quốc dân Đảng và Việt Nam Cách mệnh Đồng minh Hội lần lượt rời bỏ Chính phủ liên hiệp. Ngày 19 tháng 6 năm 1946, báo Cứu Quốc của</data>
+      <data key="d2">unknown</data>
+      <data key="d3">Hồ Chí Minh#row305</data>
+      <data key="d4">["công an và quân đội"]</data>
+      <data key="d5" />
+    </node>
+    <edge source="chủ xưởng" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Các chính quyền Xô viết đòi yêu sách với chủ xưởng</data>
+      <data key="d8">đòi yêu sách với</data>
+    </edge>
+    <edge source="lòng chảo Điện Biên" target="Quân Pháp">
+      <data key="d6">1.0</data>
+      <data key="d7">Quân Pháp bị bao vây tại lòng chảo Điện Biên</data>
+      <data key="d8">bị bao vây tại</data>
+    </edge>
+    <edge source="lòng chảo Điện Biên" target="Henri Navarre">
+      <data key="d6">1.0</data>
+      <data key="d7">Navarre muốn đưa Việt Minh xuống lòng chảo Điện Biên Phủ</data>
+      <data key="d8">muốn đưa</data>
+    </edge>
+    <edge source="Võ Nguyên Giáp" target="Công an">
+      <data key="d6">1.0</data>
+      <data key="d7">Võ Nguyên Giáp sử dụng công an và quân đội</data>
+      <data key="d8">sử dụng</data>
+    </edge>
+    <edge source="Võ Nguyên Giáp" target="Việt Nam Quốc dân Đảng">
+      <data key="d6">1.0</data>
+      <data key="d7">Võ Nguyên Giáp giải tán Đại Việt Quốc dân đảng</data>
+      <data key="d8">giải tán</data>
+    </edge>
+    <edge source="24 khẩu súng cối 120 mm và 81 mm" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Khu trung tâm Tập đoàn cứ điểm Điện Biên Phủ có 24 khẩu súng cối 120 mm và 81 mm</data>
+      <data key="d8">có</data>
+    </edge>
+    <edge source="Henri Navarre" target="Quân Pháp">
+      <data key="d6">1.0</data>
+      <data key="d7">Navarre chỉ huy Pháp&lt;SEP&gt;Pháp bổ nhiệm Henri Navarre</data>
+      <data key="d8">bổ nhiệm&lt;SEP&gt;chỉ huy</data>
+    </edge>
+    <edge source="Henri Navarre" target="Chính phủ Pháp">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính phủ Pháp cấp 9 tiểu đoàn tinh nhuệ cho Navarre&lt;SEP&gt;Henri Navarre yêu cầu Chính phủ Pháp</data>
+      <data key="d8">cấp 9 tiểu đoàn tinh nhuệ cho&lt;SEP&gt;yêu cầu</data>
+    </edge>
+    <edge source="Henri Navarre" target="bản kế hoạch tiến công Việt Bắc về Bộ Tổng chỉ huy">
+      <data key="d6">1.0</data>
+      <data key="d7">Henri Navarre được bổ nhiệm làm Tổng Chỉ huy</data>
+      <data key="d8">được bổ nhiệm làm</data>
+    </edge>
+    <edge source="Henri Navarre" target="chiến thắng quân sự quyết định">
+      <data key="d6">1.0</data>
+      <data key="d7">Henri Navarre tìm kiếm chiến thắng quân sự quyết định</data>
+      <data key="d8">tìm kiếm</data>
+    </edge>
+    <edge source="Henri Navarre" target="sức mạnh phòng thủ của Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Henri Navarre đánh giá cao sức mạnh phòng thủ của Tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">đánh giá cao</data>
+    </edge>
+    <edge source="Henri Navarre" target="vị trí có lợi thế chiến lược">
+      <data key="d6">1.0</data>
+      <data key="d7">Henri Navarre đánh giá Điện Biên Phủ là vị trí có lợi thế chiến lược</data>
+      <data key="d8">đánh giá Điện Biên Phủ là</data>
+    </edge>
+    <edge source="Henri Navarre" target="Đông Dương">
+      <data key="d6">1.0</data>
+      <data key="d7">Henri Navarre được bổ nhiệm làm Tổng Chỉ huy tại Đông Dương</data>
+      <data key="d8">được bổ nhiệm làm Tổng Chỉ huy tại</data>
+    </edge>
+    <edge source="Henri Navarre" target="địa vị của Pháp đã chuyển thành địa vị của một lực lượng đánh thuê đơn thuần cho Mỹ">
+      <data key="d6">1.0</data>
+      <data key="d7">Henri Navarre than phiền trong hồi ký rằng địa vị của Pháp đã chuyển thành địa vị của một lực lượng đánh thuê đơn thuần cho Mỹ</data>
+      <data key="d8">than phiền trong hồi ký rằng</data>
+    </edge>
+    <edge source="Henri Navarre" target="Jean Pouget">
+      <data key="d6">1.0</data>
+      <data key="d7">Jean Pouget giữ chức sĩ quan tùy tùng của Tổng Chỉ huy Henri Navarre</data>
+      <data key="d8">giữ chức sĩ quan tùy tùng của</data>
+    </edge>
+    <edge source="Henri Navarre" target="hồi ký Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Navarre khẳng định trong hồi ký</data>
+      <data key="d8">khẳng định trong</data>
+    </edge>
+    <edge source="Henri Navarre" target="quân đồn trú ở Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Navarre dự lễ Giáng sinh cùng quân đồn trú ở Điện Biên Phủ</data>
+      <data key="d8">dự lễ Giáng sinh cùng</data>
+    </edge>
+    <edge source="Henri Navarre" target="Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Navarre tới Điện Biên Phủ</data>
+      <data key="d8">tới</data>
+    </edge>
+    <edge source="Chiến thắng Điện Biên Phủ" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Chiến dịch Điện Biên Phủ có mục tiêu tiêu diệt Tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">có mục tiêu tiêu diệt</data>
+    </edge>
+    <edge source="cánh đồng Mường Thanh" target="Quân Pháp">
+      <data key="d6">1.0</data>
+      <data key="d7">Quân Pháp thả dù xuống cánh đồng Mường Thanh</data>
+      <data key="d8">thả dù xuống</data>
+    </edge>
+    <edge source="cánh đồng Mường Thanh" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Tập đoàn cứ điểm Điện Biên Phủ chạy suốt chiều dài cánh đồng Mường Thanh</data>
+      <data key="d8">chạy suốt chiều dài</data>
+    </edge>
+    <edge source="tuyến liên thông với Thượng Lào" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Tập đoàn cứ điểm Điện Biên Phủ kiểm soát tuyến liên thông với Thượng Lào</data>
+      <data key="d8">kiểm soát</data>
+    </edge>
+    <edge source="các cuộc hành binh" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">de Castries mở các cuộc hành binh</data>
+      <data key="d8">mở</data>
+    </edge>
+    <edge source="các xã thuộc Nam Đàn" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Nam Đàn</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="hệ thống công sự phòng thủ kiên cố" target="QĐNDVN">
+      <data key="d6">1.0</data>
+      <data key="d7">QĐNDVN xây dựng hệ thống công sự</data>
+      <data key="d8">xây dựng</data>
+    </edge>
+    <edge source="hệ thống công sự phòng thủ kiên cố" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Tập đoàn cứ điểm Điện Biên Phủ có hệ thống công sự phòng thủ kiên cố</data>
+      <data key="d8">có</data>
+    </edge>
+    <edge source="một khẩu pháo 105 mm" target="Quân Pháp">
+      <data key="d6">1.0</data>
+      <data key="d7">Pháo 105 mm bắn chặn quân Pháp</data>
+      <data key="d8">bắn chặn</data>
+    </edge>
+    <edge source="một khẩu pháo 105 mm" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Khu trung tâm Tập đoàn cứ điểm Điện Biên Phủ có 12 khẩu pháo 105 mm</data>
+      <data key="d8">có</data>
+    </edge>
+    <edge source="các xã thuộc Hương Khê" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Hương Khê</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="Việt Nam Quốc dân Đảng" target="Việt Minh">
+      <data key="d6">1.0</data>
+      <data key="d7">Việt Nam Quốc dân Đảng bất đồng với Việt Minh</data>
+      <data key="d8">bất đồng với</data>
+    </edge>
+    <edge source="Việt Nam Quốc dân Đảng" target="Vĩnh Yên">
+      <data key="d6">1.0</data>
+      <data key="d7">Quốc dân Đảng nắm giữ Vĩnh Yên</data>
+      <data key="d8">nắm giữ</data>
+    </edge>
+    <edge source="Việt Nam Quốc dân Đảng" target="Công an">
+      <data key="d6">1.0</data>
+      <data key="d7">Công an khám xét trụ sở Việt Nam Quốc dân Đảng&lt;SEP&gt;Công an khám xét trụ sở Đại Việt Quốc dân Đảng</data>
+      <data key="d8">khám xét trụ sở</data>
+    </edge>
+    <edge source="Việt Nam Quốc dân Đảng" target="Huỳnh Phú Sổ">
+      <data key="d6">1.0</data>
+      <data key="d7">Huỳnh Phú Sổ kết hợp Việt Nam Quốc dân đảng&lt;SEP&gt;Huỳnh Phú Sổ kết hợp Đại Việt Quốc dân đảng</data>
+      <data key="d8">kết hợp</data>
+    </edge>
+    <edge source="Việt Nam Quốc dân Đảng" target="Hải Ninh">
+      <data key="d6">1.0</data>
+      <data key="d7">Việt Nam Quốc dân Đảng nắm giữ Hải Ninh</data>
+      <data key="d8">nắm giữ</data>
+    </edge>
+    <edge source="Việt Nam Quốc dân Đảng" target="Phan Kích Nam">
+      <data key="d6">1.0</data>
+      <data key="d7">Phan Kích Nam bị bắt tại Việt Nam Quốc dân Đảng</data>
+      <data key="d8">bị bắt tại</data>
+    </edge>
+    <edge source="Việt Nam Quốc dân Đảng" target="tẩy chay bầu cử">
+      <data key="d6">1.0</data>
+      <data key="d7">Việt Nam Quốc dân Đảng phát động tẩy chay bầu cử</data>
+      <data key="d8">phát động</data>
+    </edge>
+    <edge source="Quân Pháp" target="QĐNDVN">
+      <data key="d6">1.0</data>
+      <data key="d7">QĐNDVN bắt 1 tiểu đoàn quân Pháp&lt;SEP&gt;QĐNDVN triển khai chiến thuật vây lấn đối với quân Pháp</data>
+      <data key="d8">bắt&lt;SEP&gt;triển khai chiến thuật vây lấn đối với</data>
+    </edge>
+    <edge source="Quân Pháp" target="4 khẩu đại bác 105 mm và 155 mm">
+      <data key="d6">1.0</data>
+      <data key="d7">Quân Pháp để hỏng 4 khẩu đại bác 105 mm và 155 mm</data>
+      <data key="d8">để hỏng</data>
+    </edge>
+    <edge source="Quân Pháp" target="Quân đội Nhân dân Việt Nam">
+      <data key="d6">1.0&lt;SEP&gt;4.0</data>
+      <data key="d7">Cầu hàng không của Mỹ tiếp tế quân Pháp&lt;SEP&gt;Pháp đối đầu với Quân đội Nhân dân Việt Nam&lt;SEP&gt;Quân Pháp đông hơn Quân đội Nhân dân Việt Nam&lt;SEP&gt;Quân đội Nhân dân Việt Nam tổ chức các đợt tiến công vào quân Pháp&lt;SEP&gt;Quân đội Nhân dân Việt Nam có quân số đông hơn quân Pháp&lt;SEP&gt;Quân đội Nhân dân Việt Nam kém về hỏa lực so với quân Pháp</data>
+      <data key="d8">tiếp tế&lt;SEP&gt;tổ chức các đợt tiến công vào&lt;SEP&gt;có quân số đông hơn&lt;SEP&gt;kém về hỏa lực so với&lt;SEP&gt;kém về trang bị so với&lt;SEP&gt;đông hơn&lt;SEP&gt;đối đầu với</data>
+    </edge>
+    <edge source="Quân Pháp" target="Điện Biên Phủ">
+      <data key="d6">1.0&lt;SEP&gt;2.0</data>
+      <data key="d7">Pháp mở rộng Quân đội Quốc gia Việt Nam&lt;SEP&gt;Pháp xây dựng Điện Biên Phủ&lt;SEP&gt;Pháp tiếp tục thả dù tiếp tế cho Điện Biên Phủ&lt;SEP&gt;Quân Pháp tiến hành đổ quân bằng đường không xuống Điện Biên Phủ&lt;SEP&gt;Quân Pháp đưa khoảng 9.000 binh lính đến Điện Biên Phủ&lt;SEP&gt;quân Pháp nhảy dù xuống Điện Biên Phủ</data>
+      <data key="d8">mở rộng&lt;SEP&gt;nhảy dù xuống&lt;SEP&gt;tiến hành đổ quân bằng đường không xuống&lt;SEP&gt;đưa khoảng 9.000 binh lính đến&lt;SEP&gt;xây dựng&lt;SEP&gt;tiếp tục thả dù tiếp tế cho</data>
+    </edge>
+    <edge source="Quân Pháp" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Pháp xây dựng Tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">xây dựng</data>
+    </edge>
+    <edge source="Quân Pháp" target="Đông Dương">
+      <data key="d6">1.0&lt;SEP&gt;2.0</data>
+      <data key="d7">Pháp rút quân khỏi Đông Dương&lt;SEP&gt;Pháp có ý đồ khôi phục địa vị tại Đông Dương&lt;SEP&gt;Quân Pháp bố trí súng cối&lt;SEP&gt;Quân Pháp có mục tiêu tái chiếm Đông Dương</data>
+      <data key="d8">bố trí&lt;SEP&gt;có mục tiêu tái chiếm&lt;SEP&gt;rút quân khỏi&lt;SEP&gt;có ý đồ khôi phục địa vị tại</data>
+    </edge>
+    <edge source="Quân Pháp" target="Đại đoàn 308">
+      <data key="d6">1.0</data>
+      <data key="d7">Pháp phản kích Đại đoàn 308</data>
+      <data key="d8">phản kích</data>
+    </edge>
+    <edge source="Quân Pháp" target="Việt Minh">
+      <data key="d6">1.0</data>
+      <data key="d7">Quân Pháp bị bao vây bởi Việt Minh&lt;SEP&gt;Việt Minh không thể gây khó khăn cho quân Pháp</data>
+      <data key="d8">bị bao vây bởi&lt;SEP&gt;không thể gây khó khăn cho</data>
+    </edge>
+    <edge source="Quân Pháp" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">Quân Pháp dưới sự chỉ huy của Đại tá Christian de Castries</data>
+      <data key="d8">dưới sự chỉ huy của</data>
+    </edge>
+    <edge source="Quân đội Nhân dân Việt Nam" target="Điện Biên Phủ">
+      <data key="d6">1.0&lt;SEP&gt;3.0</data>
+      <data key="d7">Cầu hàng không của Mỹ tiếp tế quân Pháp tại Điện Biên Phủ&lt;SEP&gt;Quân đội Nhân dân Việt Nam buộc đầu hàng Quân đội Quốc gia Việt Nam&lt;SEP&gt;Quân đội Nhân dân Việt Nam tổ chức các đợt tiến công tại Điện Biên Phủ&lt;SEP&gt;Quân đội Nhân dân Việt Nam buộc quân đội Pháp đầu hàng tại Điện Biên Phủ&lt;SEP&gt;Quân đội Nhân dân Việt Nam buộc Quân đội Quốc gia Việt Nam đầu hàng tại Điện Biên Phủ</data>
+      <data key="d8">buộc đầu hàng&lt;SEP&gt;tiếp tế quân Pháp tại&lt;SEP&gt;tổ chức các đợt tiến công tại&lt;SEP&gt;buộc quân đội Pháp đầu hàng tại&lt;SEP&gt;buộc Quân đội Quốc gia Việt Nam đầu hàng tại</data>
+    </edge>
+    <edge source="Quân đội Nhân dân Việt Nam" target="Tập đoàn cứ điểm Điện Biên Phủ">
+      <data key="d6">1.0</data>
+      <data key="d7">Quân đội Nhân dân Việt Nam vây lấn tập đoàn cứ điểm</data>
+      <data key="d8">vây lấn</data>
+    </edge>
+    <edge source="các xã thuộc Anh Sơn" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Anh Sơn</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="2, 5 km²">
+      <data key="d6">1.0</data>
+      <data key="d7">Khu trung tâm Tập đoàn cứ điểm Điện Biên Phủ có diện tích 2, 5 km²</data>
+      <data key="d8">có diện tích</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="4 khẩu đại bác 105 mm và 155 mm">
+      <data key="d6">1.0</data>
+      <data key="d7">Khu trung tâm Tập đoàn cứ điểm Điện Biên Phủ có 4 khẩu pháo 155 mm</data>
+      <data key="d8">có</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="Đại đoàn 308">
+      <data key="d6">1.0</data>
+      <data key="d7">Đại đoàn 308 được giao nhiệm vụ đánh vào Tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">được giao nhiệm vụ đánh vào</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="Mỗi bộ đội Việt Nam">
+      <data key="d6">1.0</data>
+      <data key="d7">Bộ Tổng Tư lệnh Quân đội Quốc gia Việt Nam quyết định tiến công Tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">quyết định tiến công</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">Christian de Castries chỉ huy Tập đoàn cứ điểm Điện Biên Phủ&lt;SEP&gt;de Castries huy động một nửa lực lượng của tập đoàn cứ điểm</data>
+      <data key="d8">chỉ huy&lt;SEP&gt;huy động một nửa lực lượng của</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="Đảng Lao động Việt Nam">
+      <data key="d6">1.0</data>
+      <data key="d7">Trung ương Đảng Lao động Việt Nam hạ quyết tâm tiêu diệt Tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">hạ quyết tâm tiêu diệt</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="máy bay Mỹ">
+      <data key="d6">1.0</data>
+      <data key="d7">Máy bay Mỹ thả dù tiếp tế cho tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">thả dù tiếp tế cho</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="Hội nghị Genève">
+      <data key="d6">1.0</data>
+      <data key="d7">Tập đoàn cứ điểm Điện Biên Phủ đầu hàng trước Hội nghị Genève về vấn đề Đông Dương</data>
+      <data key="d8">đầu hàng trước</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="hơn 15.000 viên đạn pháo 105 mm">
+      <data key="d6">1.0</data>
+      <data key="d7">Khu trung tâm Tập đoàn cứ điểm Điện Biên Phủ dự trữ hơn 100.000 viên đạn</data>
+      <data key="d8">dự trữ</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="ba phân khu">
+      <data key="d6">1.0</data>
+      <data key="d7">Tập đoàn cứ điểm Điện Biên Phủ được bố trí thành ba phân khu</data>
+      <data key="d8">được bố trí thành</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="dân quân Việt Nam">
+      <data key="d6">1.0</data>
+      <data key="d7">dân quân Việt Nam quyết định tiến công Tập đoàn cứ điểm Điện Biên Phủ</data>
+      <data key="d8">quyết định tiến công</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="miền Bắc">
+      <data key="d6">1.0</data>
+      <data key="d7">Tập đoàn cứ điểm Điện Biên Phủ có mục tiêu án ngữ khu vực miền Tây Bắc Việt Nam</data>
+      <data key="d8">có mục tiêu án ngữ</data>
+    </edge>
+    <edge source="Tập đoàn cứ điểm Điện Biên Phủ" target="sông Nậm Rốm">
+      <data key="d6">1.0</data>
+      <data key="d7">Tập đoàn cứ điểm Điện Biên Phủ nằm dọc hai bên bờ sông Nậm Rốm</data>
+      <data key="d8">nằm dọc hai bên bờ</data>
+    </edge>
+    <edge source="tù binh" target="Việt Minh">
+      <data key="d6">1.0</data>
+      <data key="d7">Việt Minh dẫn tù binh đến các trại tù binh</data>
+      <data key="d8">dẫn</data>
+    </edge>
+    <edge source="tù binh" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">de Castries đã trở thành tù binh</data>
+      <data key="d8">đã trở thành</data>
+    </edge>
+    <edge source="đất đai của địa chủ" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Các chính quyền Xô viết trưng thu đất đai của địa chủ</data>
+      <data key="d8">trưng thu</data>
+    </edge>
+    <edge source="hơn 15.000 viên đạn pháo 105 mm" target="QĐNDVN">
+      <data key="d6">1.0</data>
+      <data key="d7">QĐNDVN dự trữ hơn 15.000 viên đạn pháo 105 mm</data>
+      <data key="d8">dự trữ</data>
+    </edge>
+    <edge source="pháo 155 ly" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">de Castries hứa yểm trợ pháo 155 ly</data>
+      <data key="d8">hứa yểm trợ</data>
+    </edge>
+    <edge source="Điện Biên Phủ" target="QĐNDVN">
+      <data key="d6">1.0&lt;SEP&gt;2.0</data>
+      <data key="d7">Chiến hào của QĐNDVN tiếp cận Điện Biên Phủ&lt;SEP&gt;QĐNDVN đánh nghi binh quanh Điện Biên Phủ&lt;SEP&gt;QĐNDVN mở rộng đường quanh Điện Biên Phủ</data>
+      <data key="d8">tiếp cận&lt;SEP&gt;đánh nghi binh quanh&lt;SEP&gt;mở rộng đường quanh</data>
+    </edge>
+    <edge source="Điện Biên Phủ" target="Thực dân Pháp">
+      <data key="d6">1.0</data>
+      <data key="d7">Thực dân Pháp bị đánh bại tại Điện Biên Phủ</data>
+      <data key="d8">bị đánh bại tại</data>
+    </edge>
+    <edge source="Điện Biên Phủ" target="Jean Pouget">
+      <data key="d6">1.0</data>
+      <data key="d7">Jean Pouget viết về Điện Biên Phủ</data>
+      <data key="d8">viết về</data>
+    </edge>
+    <edge source="Điện Biên Phủ" target="tướng Navarre">
+      <data key="d6">1.0</data>
+      <data key="d7">tướng Navarre quyết định chấp nhận chiến đấu tại Điện Biên Phủ</data>
+      <data key="d8">quyết định chấp nhận chiến đấu tại</data>
+    </edge>
+    <edge source="Điện Biên Phủ" target="vị trí có lợi thế chiến lược">
+      <data key="d6">1.0</data>
+      <data key="d7">Điện Biên Phủ là vị trí có lợi thế chiến lược</data>
+      <data key="d8">là</data>
+    </edge>
+    <edge source="chiến xa" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">de Castries hứa phản kích bằng chiến xa</data>
+      <data key="d8">hứa phản kích bằng</data>
+    </edge>
+    <edge source="bộ binh" target="QĐNDVN">
+      <data key="d6">1.0</data>
+      <data key="d7">QĐNDVN tiêu diệt và bắt làm tù binh tại Điện Biên Phủ 17 tiểu đoàn bộ binh và lính dù</data>
+      <data key="d8">tiêu diệt và bắt làm tù binh tại Điện Biên Phủ</data>
+    </edge>
+    <edge source="bộ binh" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">de Castries hứa phản kích bằng bộ binh</data>
+      <data key="d8">hứa phản kích bằng</data>
+    </edge>
+    <edge source="QĐNDVN" target="de Castries">
+      <data key="d6">1.0</data>
+      <data key="d7">QĐNDVN trao lại số hàng trong hòm cho de Castries</data>
+      <data key="d8">trao lại số hàng trong hòm cho</data>
+    </edge>
+    <edge source="Phan Kích Nam" target="Công an">
+      <data key="d6">1.0</data>
+      <data key="d7">Công an bắt giữ Phan Kích Nam</data>
+      <data key="d8">bắt giữ</data>
+    </edge>
+    <edge source="nhiều thôn xã tại Hà Tĩnh" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết thành lập nhiều thôn xã&lt;SEP&gt;Chính quyền Xô viết được thành lập ở nhiều thôn xã tại Hà Tĩnh</data>
+      <data key="d8">thành lập&lt;SEP&gt;được thành lập ở</data>
+    </edge>
+    <edge source="các xã thuộc Hưng Nguyên" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Hưng Nguyên</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="thóc gạo của địa chủ" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Các chính quyền Xô viết trưng thu thóc gạo của địa chủ</data>
+      <data key="d8">trưng thu</data>
+    </edge>
+    <edge source="nhiều thôn xã tại Nghệ An" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết được thành lập ở nhiều thôn xã tại Nghệ An</data>
+      <data key="d8">được thành lập ở</data>
+    </edge>
+    <edge source="tiền bạc của địa chủ" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Các chính quyền Xô viết trưng thu tiền bạc của địa chủ</data>
+      <data key="d8">trưng thu</data>
+    </edge>
+    <edge source="Thực dân Pháp" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền thực dân Pháp trấn áp chính quyền Xô viết</data>
+      <data key="d8">trấn áp</data>
+    </edge>
+    <edge source="chủ tàu" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Các chính quyền Xô viết đòi yêu sách với chủ tàu</data>
+      <data key="d8">đòi yêu sách với</data>
+    </edge>
+    <edge source="các xã thuộc Diễn Châu" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Diễn Châu</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="các xã thuộc Thanh Chương" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Thanh Chương</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="de Castries" target="René Cogny">
+      <data key="d6">1.0</data>
+      <data key="d7">René Cogny chỉ định Christian de Castries</data>
+      <data key="d8">chỉ định</data>
+    </edge>
+    <edge source="de Castries" target="tướng Navarre">
+      <data key="d6">1.0</data>
+      <data key="d7">tướng Navarre chỉ định Christian de Castries</data>
+      <data key="d8">chỉ định</data>
+    </edge>
+    <edge source="de Castries" target="một nửa lực lượng">
+      <data key="d6">1.0</data>
+      <data key="d7">de Castries huy động một nửa lực lượng</data>
+      <data key="d8">huy động</data>
+    </edge>
+    <edge source="các xã thuộc Nghi Xuân" target="Chính quyền Xô viết">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Nghi Xuân</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="Đông Dương" target="Chính phủ Pháp">
+      <data key="d6">2.0</data>
+      <data key="d7">Chính phủ Pháp duy trì quyền lợi tại Đông Dương&lt;SEP&gt;Chính phủ Pháp thị sát Đông Dương</data>
+      <data key="d8">duy trì quyền lợi tại&lt;SEP&gt;thị sát</data>
+    </edge>
+    <edge source="Chính quyền Xô viết" target="các xã thuộc Nghi Lộc">
+      <data key="d6">1.0</data>
+      <data key="d7">Chính quyền Xô viết hình thành tại các xã thuộc Can Lộc&lt;SEP&gt;Chính quyền Xô viết hình thành tại các xã thuộc Nghi Lộc</data>
+      <data key="d8">hình thành tại</data>
+    </edge>
+    <edge source="Chính quyền Xô viết" target="chính sách mới">
+      <data key="d6">1.0</data>
+      <data key="d7">Các chính quyền Xô viết thi hành chính sách mới</data>
+      <data key="d8">thi hành</data>
+    </edge>
+    <edge source="Chính quyền Xô viết" target="hệ thống chính quyền cũ">
+      <data key="d6">1.0</data>
+      <data key="d7">Các chính quyền Xô viết phá bỏ hệ thống chính quyền cũ</data>
+      <data key="d8">phá bỏ</data>
+    </edge>
+  </graph>
+</graphml>
