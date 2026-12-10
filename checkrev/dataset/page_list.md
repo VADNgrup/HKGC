@@ -1,0 +1,65 @@
+- Chiến dịch Nam Kỳ
+- Trận Nhựt Tảo
+- Trận Đà Nẵng (1858–1859)
+- Trận Cửa Cạn
+- Trận đồn Kiên Giang
+- Trận thành Gia Định, 1859
+- Trận Đại đồn Chí Hòa
+- Trận Định Tường (1861)
+- Trận Biên Hòa (1861–1862)
+- Trận Vĩnh Long
+- Trận Đà Nẵng (1859–1860)
+- Biến cố Bắc Kỳ (1873)
+- Trận thành Hà Nội (1873)
+- Trận Cầu Giấy (1873)
+- Chiến dịch Bắc Kỳ
+- Trận thành Hà Nội (1882)
+- Trận Nam Định (1883)
+- Trận Gia Quất – Gia Lâm
+- Trận Cầu Giấy (1883)
+- Trận Phủ Hoài (1883)
+- Trận Cửa Thuận An
+- Trận Sơn Tây (1883)
+- Trận Bắc Ninh (1884)
+- Trận Hưng Hóa (1884)
+- Trận Tuyên Quang (1884)
+- Trận Bắc Lệ
+- Trận Lạng Sơn (1885)
+- Trận Kinh thành Huế 1885
+- Trận Hà Nội 1946
+- Chiến dịch Việt Bắc
+- Chiến dịch Biên giới
+- Chiến dịch Trần Hưng Đạo
+- Chiến dịch Hoàng Hoa Thám
+- Chiến dịch Quang Trung
+- Chiến dịch Hòa Bình
+- Chiến dịch Tây Bắc
+- Chiến dịch Thượng Lào
+- Chiến dịch Điện Biên Phủ
+- Trận Ấp Bắc
+- Trận Ia Đrăng
+- Chiến dịch Ba Gia
+- Trận Vạn Tường
+- Trận Bình Giã
+- Trận Đồng Xoài
+- Chiến dịch Plei Me
+- Trận Đức Cơ
+- Trận Long Tân
+- Chiến dịch Đăk Tô – Tân Cảnh (1967)
+- Trận Ông Thành
+- Chiến dịch Đường 9 – Khe Sanh
+- Trận Mậu Thân tại Huế
+- Trận Đồi Thịt Băm
+- Chiến dịch Lam Sơn 719
+- Trận Bản Đông
+- Chiến dịch Đăk Tô (1972)
+- Trận Thành cổ Quảng Trị
+- Chiến dịch Linebacker II
+- Chiến dịch Xuân – Hè 1972
+- Chiến dịch Trị Thiên
+- Chiến dịch Bắc Tây Nguyên 1972
+- Chiến dịch Nguyễn Huệ
+- Chiến dịch Đường 14 – Phước Long
+- Chiến dịch Tây Nguyên
+- Chiến dịch Mùa Xuân 1975
+- Chiến dịch Hồ Chí Minh

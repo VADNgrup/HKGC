@@ -1,0 +1,30 @@
+[
+  {
+    "rev_id": "v1",
+    "mode": "conflict_loss",
+    "n_errors": 0,
+    "n_paraphrases": 0,
+    "n_eligible_paras": 1
+  },
+  {
+    "rev_id": "v2",
+    "mode": "paraphrase_only",
+    "n_errors": 0,
+    "n_paraphrases": 0,
+    "n_eligible_paras": 1
+  },
+  {
+    "rev_id": "v3",
+    "mode": "conflict_loss",
+    "n_errors": 0,
+    "n_paraphrases": 1,
+    "n_eligible_paras": 1
+  },
+  {
+    "rev_id": "v4",
+    "mode": "conflict_loss",
+    "n_errors": 1,
+    "n_paraphrases": 0,
+    "n_eligible_paras": 1
+  }
+]
