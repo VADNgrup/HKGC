@@ -1,0 +1,1656 @@
+Alignment Match:
+  Small Entity: PHAN KẾ TOẠI -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI SỨ NHẬT TẠI ĐÔNG DƯƠNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN TRỌNG KIM -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN LƯƠNG BẰNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN HUY LIỆU -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ TIÊN -> Core: HÀ TIÊN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ NỘI -> Core: HÀ NỘI
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN TRỌNG KIM -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VUA BẢO ĐẠI -> Core: XÔ-VIẾT NGHỆ TĨNH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TERAUCHI HISAICHI -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN HUY LIỆU -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN LƯƠNG BẰNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHẠM KHẮC HÒE -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯ LỆNH QUÂN ĐỘI NHẬT -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐÔNG DƯƠNG -> Core: ĐÔNG DƯƠNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN HUY LIỆU -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẢO ĐẠI -> Core: XÔ-VIẾT NGHỆ TĨNH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN VĂN GIÀU -> Core: TRẦN VĂN GIÀU
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHẠM NGỌC THẠCH -> Core: PHẠM NGỌC THẠCH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CÁCH MẠNG THÁNG TÁM -> Core: CÁCH MẠNG THÁNG TÁM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUẢNG TRƯỜNG BA ĐÌNH -> Core: QUẢNG TRƯỜNG BA ĐÌNH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HUẾ -> Core: HUẾ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: SÀI GÒN -> Core: SÀI GÒN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐÔNG DƯƠNG -> Core: ĐÔNG DƯƠNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: VIỆT MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THÁI NGUYÊN -> Core: THÁI NGUYÊN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGÂN HÀNG ĐÔNG DƯƠNG -> Core: QUỐC DÂN ĐẢNG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TỔNG HỘI CÔNG CHỨC -> Core: ĐẠI HỘI ĐẠI BIỂU TOÀN QUỐC
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC DÂN -> Core: TƯYÊN NGÔN NHÂN QUYỀN VÀ DÂN QUYỀN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CAO TRÀO KHÁNG NHẬT CỨU NƯỚC -> Core: HẠ LONG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: KHU GIẢI PHÓNG VIỆT BẮC -> Core: HÀ TIÊN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG -> Core: ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUẢNG NGÃI -> Core: BẮC NINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NAM KỲ -> Core: BẮC NINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC KỲ -> Core: BẮC KỲ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC TRUNG KỲ -> Core: BẮC NINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NGHỊ BAN THƯỜNG VỤ TRUNG ƯƠNG -> Core: HẠ LONG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÚ THỌ -> Core: BẮC NINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NHO QUAN -> Core: BẮC NINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: GIA VIỄN -> Core: BẮC NINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THÁI BÌNH -> Core: THÁI BÌNH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HẢI DƯƠNG -> Core: BẮC NINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ NỘI -> Core: HÀ NỘI
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: SÀI GÒN -> Core: SÀI GÒN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CÁCH MẠNG THÁNG TÁM -> Core: CÁCH MẠNG THÁNG TÁM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TỔNG KHỞI NGHĨA -> Core: HẠ LONG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHONG TRÀO VIỆT MINH -> Core: HẠ LONG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHONG TRÀO THANH NIÊN TIỀN PHONG -> Core: CUỘC KHỞI NGHĨA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MỸ THO -> Core: MỸ THO
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC NINH -> Core: BẮC NINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI TƯỚNG VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MỸ -> Core: MỸ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐÔNG DƯƠNG -> Core: ĐÔNG DƯƠNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỚNG GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐOÀN 316 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỚNG RENÉ COGNY -> Core: RENÉ COGNY
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LIÊN XÔ -> Core: LIÊN XÔ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG QUỐC -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ NỘI -> Core: HÀ NỘI
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁP -> Core: PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỚNG COGNY -> Core: VO NGUYEN GIAP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỚNG GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TẬP ĐOÀN CỨ ĐIỂM -> Core: TẬP ĐOÀN CỨ ĐIỂM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: QUÂN PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TỔNG CỤC CUNG CẤP -> Core: LIÊN XÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BỘ CHÍNH TRỊ -> Core: VIỆT MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN DỊCH ĐIỆN BIÊN PHỦ -> Core: CHIẾN DỊCH ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG QUỐC -> Core: HÀ TIÊN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁO BINH -> Core: PHÁO BINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁO CAO XẠ 37 MM -> Core: PHÁO CAO XẠ 37 MM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI TƯỚNG -> Core: BATTLE OF DIEN BIEN PHU
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁP -> Core: PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: SƯ ĐOÀN 308 -> Core: SƯ ĐOÀN 308
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: SƯ ĐOÀN 316 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẶC CÔNG VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI TÁ DE CASTRIES -> Core: ĐẠI TÁ CHRISTIAN DE CASTRIES
+  Decision: MERGED (Identity sim (0.80) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG TÁ ANDRÉ TRANCART -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CUỘC HÀNH QUÂN CASTOR -> Core: SÚNG MÁY 12,7 MM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LAI CHÂU -> Core: LAI CHÂU
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN DỊCH ĐIỆN BIÊN PHỦ -> Core: CHIẾN DỊCH ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BÉATRICE -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: RENÉ PLEVEN -> Core: RENÉ PLEVEN
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HIM LAM -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 165 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 88 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 36 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 57 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 141 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 209 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TIỂU ĐOÀN 3 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BÁN LỮ ĐOÀN LÊ DƯƠNG SỐ 13 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HIM LAM -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MƯỜNG THANH -> Core: MƯỜNG THANH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MƯỜNG THANH -> Core: MƯỜNG THANH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN DỊCH ĐIỆN BIÊN PHỦ -> Core: CHIẾN DỊCH ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁO BINH VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CỤM DOMINIQUE -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CỤM ELIANE -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG ỦY MẶT TRẬN -> Core: LIÊN XÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 36 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ÚY CLARCHAMBRE -> Core: ĐẠI ÚY CLARCHAMBRE
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁO 105 MM -> Core: PHÁO 105 MM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CÁC CAO ĐIỂM -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CÁC TRẬN ĐÁNH TẠI ĐIỆN BIÊN PHỦ -> Core: SÚNG MÁY 12,7 MM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ÚY GARANDEAU -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐOÀN 312 -> Core: ĐẠI ĐOÀN 312
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐỘI 35 -> Core: LIÊN XÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐỘI 273 -> Core: LIÊN XÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ÚY PICHELIN -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 209 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 141 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 102 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 174 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 98 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁO BINH PHÁP -> Core: PHÁO BINH PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN THUẬT VÂY LẤN -> Core: CHIẾN CUỘC ĐÔNG – XUÂN 1953–1954
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐOÀN 312 -> Core: ĐẠI ĐOÀN 312
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 88 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 165 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐOÀN 308 -> Core: ĐẠI ĐOÀN 308
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 57 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MÁY BAY F6F HELLCAT -> Core: BATTLE OF ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHÍNH PHỦ PHÁP -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁP -> Core: PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THÀNH LŨY CUỐI CÙNG -> Core: THÀNH LŨY CUỐI CÙNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒNG CÚM -> Core: HÀ NỘI
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: EISENHOWER -> Core: TỔNG THỐNG EISENHOWER
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN PHÚ XUYÊN KHUNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐỘI 3 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CUỘC HÀNH BINH CHIM KỀN KỀN -> Core: SÚNG MÁY 12,7 MM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 98 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐỘI 3 -> Core: LIÊN XÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CỘT CỜ -> Core: SÚNG TRƯỜNG MAS-36
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐỘI 811 -> Core: LIÊN XÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐỘI 1480 -> Core: LIÊN XÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 209 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 88 -> Core: TRUNG ĐOÀN 88
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐOÀN 308 -> Core: ĐẠI ĐOÀN 308
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG ĐOÀN 36 -> Core: TẬP ĐOÀN CỨ ĐIỂM ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MƯỜNG THANH -> Core: MƯỜNG THANH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỚNG DE CASTRIES -> Core: ĐẠI TÁ CHRISTIAN DE CASTRIES
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HUGUETTE 5 -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐỒI CHÁY -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LILI -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUYẾT CHIẾN QUYẾT THẮNG -> Core: QUYẾT CHIẾN QUYẾT THẮNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: KẾ HOẠCH ALBATROSS -> Core: BATTLE OF DIEN BIEN PHU
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN HỮU AN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI NHÂN DÂN VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN TRANH ĐÔNG DƯƠNG -> Core: SÚNG MOSIN-NAGANT
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NGHỊ GENÈVE -> Core: HỘI NGHỊ GENÈVE
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MARCEL BIGEARD -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PIERRE LANGLAIS -> Core: PIERRE LANGLAIS
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỚNG DE CASTRIES -> Core: ĐẠI TÁ CHRISTIAN DE CASTRIES
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: QUÂN PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐỜ CÁT -> Core: VO NGUYEN GIAP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TIỂU ĐOÀN 130 -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI ĐOÀN 312 -> Core: ĐẠI ĐOÀN 312
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHỦ TỊCH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BEN YOUCEF BEN KHEDDA -> Core: MÁY BAY A-26 INVADER
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: FERHAT ABBAS -> Core: MÁY BAY A-26 INVADER
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ABDELAZIZ BOUTEFLIKA -> Core: XÔ-VIẾT NGHỆ TĨNH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI LIÊN HIỆP PHÁP -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN ĐỘI QUỐC GIA VIỆT NAM -> Core: QUÂN ĐỘI QUỐC GIA VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THÁNG 5 NĂM 1954 -> Core: THÁNG 5 NĂM 1954
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THÁNG 11 NĂM 1954 -> Core: THÁNG 11 NĂM 1954
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TÙ BINH -> Core: KẾ HOẠCH NAVARRE
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM DÂN CHỦ CỘNG HÒA -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHONG TRÀO BÌNH DÂN HỌC VỤ -> Core: HẠT ĐỘC LẬP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ NỘI -> Core: HÀ NỘI
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BỘ QUỐC GIA GIÁO DỤC -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM -> Core: VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: GIẶC DỐT -> Core: HẠT ĐỘC LẬP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: GIẶC ĐÓI -> Core: HẠT ĐỘC LẬP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁP -> Core: PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ TĨNH -> Core: HÀ TĨNH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGHỆ AN -> Core: NGHỆ AN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MÁY BAY -> Core: MÁY BAY
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: QUÂN PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHONG TRÀO -> Core: PHONG TRÀO
+  Decision: TEMPORAL MAP
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN SINH CUNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG CỘNG SẢN VIỆT NAM -> Core: ĐẢNG CỘNG SẢN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM DÂN CHỦ CỘNG HÒA -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CÁCH MẠNG THÁNG TÁM -> Core: CÁCH MẠNG THÁNG TÁM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TUYÊN NGÔN ĐỘC LẬP -> Core: TUYÊN NGÔN ĐỘC LẬP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THÀNH PHỐ HỒ CHÍ MINH -> Core: SÀI GÒN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGHỆ AN -> Core: NGHỆ AN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HUẾ -> Core: HUẾ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRƯỜNG QUỐC HỌC HUẾ -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN SINH SẮC -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HOÀNG THỊ LOAN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN SINH KHIÊM -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN SINH NHUẬN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG LAO ĐỘNG VIỆT NAM -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TỔNG BÍ THƯ BAN CHẤP HÀNH TRUNG ƯƠNG -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHỦ TỊCH NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHONG TRÀO ĐỘC LẬP VIỆT MINH -> Core: TUYÊN NGÔN ĐỘC LẬP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRƯỜNG DỤC THANH -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN TẤT THÀNH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI LIÊN THÀNH -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRƯỜNG DỤC THANH -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRƯỜNG BÁ NGHỆ -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẾN NHÀ RỒNG -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NGHỊ HÒA BÌNH VERSAILLES -> Core: TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG XÃ HỘI PHÁP -> Core: VIỆT MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN ÁI QUỐC -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG CỘNG SẢN PHÁP -> Core: ĐẢNG CỘNG SẢN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI LIÊN HIỆP THUỘC ĐỊA -> Core: TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BÁO LE PARIA -> Core: TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẢN ÁN CHẾ ĐỘ THỰC DÂN PHÁP -> Core: TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI HỘI LẦN THỨ 18 CỦA ĐẢNG XÃ HỘI PHÁP -> Core: TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI HỘI LẦN THỨ 5 ĐỆ TAM QUỐC TẾ -> Core: TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUẢNG CHÂU -> Core: QUẢNG TRƯỜNG PUGINIER
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC KỲ -> Core: BẮC KỲ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NAM KỲ -> Core: BẮC NINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM -> Core: VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN ÁI QUỐC -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM THANH NIÊN CÁCH MẠNG ĐỒNG CHÍ HỘI -> Core: VIỆT NAM THANH NIÊN CÁCH MẠNG ĐỒNG CHÍ HỘI
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG CỘNG SẢN VIỆT NAM -> Core: ĐẢNG CỘNG SẢN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI HỘI ĐỒNG LIÊN ĐOÀN CHỐNG ĐẾ QUỐC -> Core: ĐÔ ĐỐC LATOUCHE/TRÉVILLE
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI LIÊN HIỆP CÁC DÂN TỘC BỊ ÁP BỨC Ở Á ĐÔNG -> Core: ĐÔ ĐỐC LATOUCHE/TRÉVILLE
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỞNG GIỚI THẠCH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒNG KÔNG -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI HỘI LẦN THỨ 7 ĐỆ TAM QUỐC TẾ -> Core: TRƯỜNG TIỂU HỌC PHÁP – VIỆT ĐÔNG BA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: AN TOÀN KHU CAO BẰNG -> Core: NGHỆ AN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CỐC BÓ -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI PHỤ NỮ CỨU QUỐC -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI PHỤ LÃO CỨU QUỐC -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NÔNG DÂN CỨU QUỐC -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUẢNG CHÂU -> Core: QUẢNG TRƯỜNG PUGINIER
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THÁI LAN -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: XÔ VIẾT NGHỆ TĨNH -> Core: XÔ VIẾT NGHỆ TĨNH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ HUY TẬP -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN PHÚ -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: STALIN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LIÊU TRỌNG KHẢI -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THƯỢNG HẢI -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUẾ LÂM -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÝ DƯƠNG -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CÔN MINH -> Core: SÀI GÒN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: DIÊN AN -> Core: NGHỆ AN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN ÁI QUỐC -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM ĐỘC LẬP ĐỒNG MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI PHỤ NỮ CỨU QUỐC -> Core: VIỆT MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI PHỤ LÃO CỨU QUỐC -> Core: VIỆT MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NÔNG DÂN CỨU QUỐC -> Core: VIỆT MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NGHỊ LẦN THỨ 8 CỦA TRUNG ƯƠNG ĐẢNG -> Core: TUYÊN NGÔN ĐỘC LẬP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG HOA DÂN QUỐC -> Core: QUÂN ĐỘI NHÂN DÂN VIỆT NAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NHẬT KÝ TRONG TÙ -> Core: MÔSKVA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CÔN MINH -> Core: SÀI GÒN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI QUỐC TẾ PHẢN XÂM LƯỢC VIỆT NAM -> Core: VIỆT NAM THANH NIÊN CÁCH MẠNG ĐỒNG CHÍ HỘI
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NGHỊ TÂN TRÀO -> Core: CUỘC KHỞI NGHĨA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM DÂN CHỦ CỘNG HÒA -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHẠM VĂN ĐỒNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: OSS -> Core: VIỆT MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI VIỆT QUỐC DÂN ĐẢNG -> Core: ĐẠI VIỆT QUỐC DÂN ĐẢNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC DÂN ĐẢNG -> Core: QUỐC DÂN ĐẢNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TƯỞNG GIỚI THẠCH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HARRY TRUMAN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HARRY TRUMAN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC HỘI -> Core: ĐẠI VIỆT QUỐC DÂN ĐẢNG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG CỘNG SẢN ĐÔNG DƯƠNG -> Core: ĐẢNG CỘNG SẢN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC DÂN ĐẢNG -> Core: QUỐC DÂN ĐẢNG
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI VIỆT QUỐC DÂN ĐẢNG -> Core: ĐẠI VIỆT QUỐC DÂN ĐẢNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: SÀI GÒN -> Core: SÀI GÒN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TỔNG TUYỂN CỬ -> Core: TỔNG TUYỂN CỬ
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ NỘI -> Core: HÀ NỘI
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC HỘI KHÓA I -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TAĐÊÔ LÊ HỮU TỪ -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN VĂN GIÀU -> Core: TRẦN VĂN GIÀU
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHÍNH PHỦ LIÊN HIỆP KHÁNG CHIẾN -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHONG TRÀO TẨY CHAY BẦU CỬ -> Core: DAI VIET
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG CỘNG SẢN -> Core: ĐẠI VIỆT QUỐC DÂN ĐẢNG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGÔ ĐÌNH DIỆM -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁP -> Core: PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM DÂN CHỦ CỘNG HÒA -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỘI NGHỊ FONTAINEBLEAU -> Core: TRẬN ĐÁNH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM QUỐC DÂN ĐẢNG -> Core: ĐẠI VIỆT QUỐC DÂN ĐẢNG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT CÁCH -> Core: VIỆT CÁCH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT QUỐC -> Core: VIỆT QUỐC
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHẠM VĂN ĐỒNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NAM KỲ -> Core: BẮC NINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẠI VIỆT QUỐC DÂN ĐẢNG -> Core: ĐẠI VIỆT QUỐC DÂN ĐẢNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC HỘI -> Core: ĐẠI VIỆT QUỐC DÂN ĐẢNG
+  Decision: TEMPORAL MAP
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG LAO ĐỘNG VIỆT NAM -> Core: ĐẢNG CỘNG SẢN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN TRANH ĐÔNG DƯƠNG -> Core: SÚNG MOSIN-NAGANT
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐIỆN BIÊN PHỦ -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HIỆP ĐỊNH GENÈVE -> Core: HỘI NGHỊ GENÈVE
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MAO TRẠCH ĐÔNG -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: STALIN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC KINH -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LIÊN XÔ -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRẦN ĐĂNG NINH -> Core: TRẦN ĐĂNG NINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LÊ DUẨN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUẢNG TÂY -> Core: QUẢNG TRƯỜNG PUGINIER
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NAM NINH -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TÙNG HÓA -> Core: HUẾ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BÁO NHÂN DÂN -> Core: QUÂN ĐỘI LIÊN HIỆP PHÁP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC HỘI -> Core: QUỐC HỘI
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MẶT TRẬN DÂN TỘC GIẢI PHÓNG MIỀN NAM VIỆT NAM -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LÊ DUẨN -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TẾT MẬU THÂN -> Core: ĐƯỜNG KÁCH MẠNG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐẢNG CỘNG SẢN VIỆT NAM -> Core: ĐẢNG CỘNG SẢN VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HÀ NỘI -> Core: HÀ NỘI
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PARIS -> Core: PARIS
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BỘ CHÍNH TRỊ -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRUNG QUỐC -> Core: HÀ TIÊN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: DI CHÚC -> Core: TƯYÊN NGÔN NHÂN QUYỀN VÀ DÂN QUYỀN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CỘNG SẢN QUỐC TẾ -> Core: TƯYÊN NGÔN NHÂN QUYỀN VÀ DÂN QUYỀN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHONG TRÀO GIẢI PHÓNG DÂN TỘC -> Core: CUỘC KHỞI NGHĨA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: MOSKVA -> Core: HÀ TIÊN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ẤN ĐỘ -> Core: HÀ TIÊN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: URUGUAY -> Core: HÀ TIÊN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: LỄ TRUY ĐIỆU -> Core: VIETNAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM DÂN CHỦ CỘNG HÒA -> Core: VIỆT NAM DÂN CHỦ CỘNG HÒA
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HỒ CHÍ MINH -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NGUYÊN GIÁP -> Core: VÕ NGUYÊN GIÁP
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TÂN TRÀO -> Core: TÂN TRÀO
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC KẠN -> Core: BẮC KẠN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐÔNG DƯƠNG -> Core: ĐÔNG DƯƠNG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN TRANH ĐÔNG DƯƠNG -> Core: SÚNG MOSIN-NAGANT
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: AN TOÀN KHU -> Core: EMPIRE OF VIETNAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: QUÂN PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: NGUYỄN VĂN TỐ -> Core: VO NGUYEN GIAP
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC KẠN -> Core: BẮC KẠN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TUYÊN QUANG -> Core: TUYÊN QUANG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT MINH -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁP -> Core: PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN DỊCH VIỆT BẮC -> Core: CHIẾN DỊCH VIỆT BẮC
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TIỂU ĐOÀN 374 -> Core: MẶT TRẬN SÔNG LÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: BẮC KẠN -> Core: BẮC KẠN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TUYÊN QUANG -> Core: TUYÊN QUANG
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐỊNH HÓA -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VÕ NHAI -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THỦ DẦU MỘT -> Core: BẮC KẠN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIỀNG SAI -> Core: BẮC KẠN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUỐC LỘ 4 -> Core: BẮC KẠN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VŨ KHÍ -> Core: HÒA KÝ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TRƯƠNG ĐÌNH TRI -> Core: HỒ CHÍ MINH
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ĐỘC LẬP -> Core: MẶT TRẬN SÔNG LÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: DU KÍCH -> Core: MẶT TRẬN SÔNG LÔ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TÂY BẮC -> Core: BẮC KẠN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TỨ GIÁC TUYÊN QUANG -> Core: ĐIỆN BIÊN PHỦ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: QUÂN PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: VIỆT MINH
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN LƯỢC DA VÀNG HÓA -> Core: EMPIRE OF VIETNAM
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHÍNH PHỦ BÙ NHÌN -> Core: QUỐC DÂN ĐẢNG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN DỊCH VIỆT BẮC -> Core: CHIẾN DỊCH VIỆT BẮC
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VIỆT NAM -> Core: VIỆT NAM
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: THỰC DÂN PHÁP -> Core: ĐẠI TƯ
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CHIẾN TRANH TẠI VIỆT NAM -> Core: THÀNH PHỐ TUYÊN QUANG
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HUẾ -> Core: HUẾ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUÂN PHÁP -> Core: QUÂN PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: QUẢNG TRỊ -> Core: BẮC KẠN
+  Decision: MERGED (Neighbourhood sim (1.00))
+--------------------------------------------------
+Alignment Match:
+  Small Entity: HUẾ -> Core: HUẾ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: TÂN SỞ -> Core: TÂN SỞ
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: ẤU SƠN -> Core: ẤU SƠN
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CẦN VƯƠNG -> Core: CẦN VƯƠNG
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: VUA HÀM NGHI -> Core: VUA HÀM NGHI
+  Decision: MERGED (Identity sim (1.00) + Time overlap)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: PHÁP -> Core: PHÁP
+  Decision: MERGED (Identity sim (1.00) + No time info)
+--------------------------------------------------
+Alignment Match:
+  Small Entity: CUỘC KHỞI NGHĨA -> Core: CUỘC KHỞI NGHĨA
+  Decision: TEMPORAL MAP
+--------------------------------------------------

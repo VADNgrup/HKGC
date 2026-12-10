@@ -1,0 +1,13 @@
+\begin{table}[t]
+\centering
+\caption{Direct entity deduplication evaluation on the consensus-tuple subset.}
+\label{tab:entity-dedup-direct}
+\begin{tabular}{l|rrrrr|rrr|rrr|rrr}
+\toprule
+Method & Nodes & Edges & Gold coverage & Gold mentions & Gold positive pairs & Pair P & Pair R & Pair F1 & $B^3$ P & $B^3$ R & $B^3$ F1 & TP & FP & FN \\
+\midrule
+MiniRAG & 634 & 565 & 332/2250 & 1541 & 27879 & 1.0000 & 0.9698 & 0.9847 & 1.0000 & 0.9577 & 0.9784 & 27038 & 0 & 841 \\
+NDAKG (CRA, shared-neighbor min=2, ablation: no-temporal-guard) & 592 & 548 & 321/2250 & 1271 & 13364 & 0.9971 & 0.9850 & 0.9910 & 0.9915 & 0.9784 & 0.9849 & 13163 & 38 & 201 \\
+\bottomrule
+\end{tabular}
+\end{table}

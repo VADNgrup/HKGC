@@ -1,0 +1,18 @@
+2026-11-28 14:20:42,835 - minirag - INFO - Loaded document status storage with 0 records
+2026-11-28 14:20:42,839 - minirag - INFO - Stored 8 new unique documents
+2026-11-28 14:20:42,840 - minirag - INFO - Number of batches to process: 4
+2026-11-28 14:32:20,811 - minirag - INFO - Document processing pipeline completed
+2026-11-28 14:32:20,825 - minirag - INFO - Performing entity extraction on newly processed chunks
+2026-11-28 15:21:52,694 - minirag - INFO - Writing graph with 634 nodes, 565 edges
+2026-11-28 15:21:53,781 - minirag - INFO - Logger initialized for working directory: D:\KPPTMXH\movie-prj\HKGC\adnkg\output\entity-dedup\A-main-gpt4o-mini-t080-n2\ndakg
+2026-11-28 15:21:53,781 - minirag - INFO - LLM limits: max_async=4, max_token_size=16000; insert_parallel=2
+2026-11-28 15:21:53,783 - minirag - INFO - Load KV json_doc_status_storage with 0 data
+2026-11-28 15:21:53,783 - minirag - INFO - Load KV llm_response_cache with 0 data
+2026-11-28 15:21:53,783 - minirag - INFO - Load KV full_docs with 0 data
+2026-11-28 15:21:53,783 - minirag - INFO - Load KV text_chunks with 0 data
+2026-11-28 15:21:53,785 - minirag - INFO - Loaded document status storage with 0 records
+2026-11-28 15:21:53,791 - minirag - INFO - Stored 8 new unique documents
+2026-11-28 15:21:53,791 - minirag - INFO - Number of batches to process: 4
+2026-11-28 15:33:23,190 - minirag - INFO - Document processing pipeline completed
+2026-11-28 15:33:23,208 - minirag - INFO - Performing entity extraction on newly processed chunks
+2026-11-28 16:19:06,027 - minirag - INFO - Writing graph with 578 nodes, 557 edges
