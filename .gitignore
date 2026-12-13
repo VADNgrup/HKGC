@@ -55,3 +55,20 @@ Makefile
 
 *.pyc
 adnkg/src/.env
+__pycache__/
+
+# Local-only thesis, skills, visual demos, check logs & heavy caches
+kg-research-agent-skills.zip
+TAMA.zip
+Thesis2026_Ngo_Thi_Tam/
+adnkg/main-e.tex
+adnkg/TUPLE_EXTRACTION_LOG.md
+adnkg/output/visual-demo-20261201/
+adnkg/output/tuple-pool-eval/sensitivity-sweep/
+adnkg/output/qna-vnh3045/shared_embed_cache_nomic.pkl
+adnkg/output/qna-vnh3045/compare_minirag_cra_tama.html
+adnkg/output/qna-vnh3045/comparison_vnh3045_qna.md
+adnkg/output/qna-vnh3045/comparison_vnh3045_qna.tex
+adnkg/output/tuple-pool-eval/comparison_human_vs_llm.md
+adnkg/output/tuple-pool-eval/comparison_human_vs_llm.tex
+adnkg/output/tuple-pool-eval/*/table.md

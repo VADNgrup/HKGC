@@ -1,0 +1,226 @@
+{
+  "human": {
+    "pool_label": "Human Tuple Pool",
+    "nenm_metrics": {
+      "nodes": 2372,
+      "edges": 2327,
+      "gold_entities_total": 2250,
+      "gold_entities_represented": 2250,
+      "gold_surface_forms_represented": 2375,
+      "gold_mentions_represented": 4928,
+      "gold_surface_forms_ambiguous": 0,
+      "evaluated_mention_pairs": 12140128,
+      "gold_positive_pairs_evaluated": 93475,
+      "predicted_positive_pairs": 51762,
+      "tp": 51757,
+      "fp_false_merge": 5,
+      "fn_missed_merge": 41718,
+      "pairwise_precision": 0.9999034040415749,
+      "pairwise_recall": 0.5536988499598823,
+      "pairwise_f1": 0.7127247189077164,
+      "b3_precision": 0.9993912337662337,
+      "b3_recall": 0.8815960948353079,
+      "b3_f1": 0.9368052570093531
+    },
+    "merged_node_groups": [
+      [
+        "XÔ VIẾT NGHỆ TĨNH",
+        "XÔ-VIẾT NGHỆ TĨNH"
+      ],
+      [
+        "PHƯƠNG ÁN \"ĐÁNH NHANH THẮNG NHANH\"",
+        "PHƯƠNG ÁN “ĐÁNH NHANH THẮNG NHANH”"
+      ],
+      [
+        "CỜ QUYẾT CHIẾN QUYẾT THẮNG",
+        "CỜ “QUYẾT CHIẾN QUYẾT THẮNG”"
+      ]
+    ],
+    "false_merge_pairs_sample": [
+      {
+        "left_surface": "cờ Quyết chiến Quyết thắng",
+        "right_surface": "cờ “Quyết chiến Quyết thắng”",
+        "predicted_node": "CỜ “QUYẾT CHIẾN QUYẾT THẮNG”"
+      },
+      {
+        "left_surface": "phương án \"đánh nhanh thắng nhanh\"",
+        "right_surface": "phương án “đánh nhanh thắng nhanh”",
+        "predicted_node": "PHƯƠNG ÁN \"ĐÁNH NHANH THẮNG NHANH\""
+      },
+      {
+        "left_surface": "phương án \"đánh nhanh thắng nhanh\"",
+        "right_surface": "phương án “đánh nhanh thắng nhanh”",
+        "predicted_node": "PHƯƠNG ÁN \"ĐÁNH NHANH THẮNG NHANH\""
+      },
+      {
+        "left_surface": "phương án \"đánh nhanh thắng nhanh\"",
+        "right_surface": "phương án “đánh nhanh thắng nhanh”",
+        "predicted_node": "PHƯƠNG ÁN \"ĐÁNH NHANH THẮNG NHANH\""
+      },
+      {
+        "left_surface": "phương án \"đánh nhanh thắng nhanh\"",
+        "right_surface": "phương án “đánh nhanh thắng nhanh”",
+        "predicted_node": "PHƯƠNG ÁN \"ĐÁNH NHANH THẮNG NHANH\""
+      }
+    ],
+    "common_4way": {
+      "common_mentions_count": 3554,
+      "common_entities_count": 2178,
+      "methods": {
+        "minirag": {
+          "evaluated_mention_pairs": 6313681,
+          "gold_positive_pairs_evaluated": 7191,
+          "predicted_positive_pairs": 4165,
+          "tp": 4165,
+          "fp_false_merge": 0,
+          "fn_missed_merge": 3026,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.5791962174940898,
+          "pairwise_f1": 0.7335329341317365,
+          "b3_precision": 1.0,
+          "b3_recall": 0.93566575918187,
+          "b3_f1": 0.9667637656382776
+        },
+        "nenm": {
+          "evaluated_mention_pairs": 6313681,
+          "gold_positive_pairs_evaluated": 7191,
+          "predicted_positive_pairs": 4170,
+          "tp": 4165,
+          "fp_false_merge": 5,
+          "fn_missed_merge": 3026,
+          "pairwise_precision": 0.9988009592326139,
+          "pairwise_recall": 0.5791962174940898,
+          "pairwise_f1": 0.7332101047443007,
+          "b3_precision": 0.9991558806978053,
+          "b3_recall": 0.93566575918187,
+          "b3_f1": 0.9663691230084452
+        },
+        "cra": {
+          "evaluated_mention_pairs": 6313681,
+          "gold_positive_pairs_evaluated": 7191,
+          "predicted_positive_pairs": 8212,
+          "tp": 4486,
+          "fp_false_merge": 3726,
+          "fn_missed_merge": 2705,
+          "pairwise_precision": 0.5462737457379445,
+          "pairwise_recall": 0.623835349742734,
+          "pairwise_f1": 0.5824839317016166,
+          "b3_precision": 0.7579093991463406,
+          "b3_recall": 0.957157203084682,
+          "b3_f1": 0.8459594977067665
+        },
+        "tama": {
+          "evaluated_mention_pairs": 6313681,
+          "gold_positive_pairs_evaluated": 7191,
+          "predicted_positive_pairs": 4503,
+          "tp": 4258,
+          "fp_false_merge": 245,
+          "fn_missed_merge": 2933,
+          "pairwise_precision": 0.9455918276704419,
+          "pairwise_recall": 0.592129050201641,
+          "pairwise_f1": 0.7282367025825209,
+          "b3_precision": 0.9796145188519984,
+          "b3_recall": 0.9426001647375484,
+          "b3_f1": 0.960750965781676
+        }
+      }
+    }
+  },
+  "llm": {
+    "pool_label": "LLM Tuple Pool",
+    "nenm_metrics": {
+      "nodes": 2481,
+      "edges": 2507,
+      "gold_entities_total": 2250,
+      "gold_entities_represented": 1216,
+      "gold_surface_forms_represented": 1301,
+      "gold_mentions_represented": 3472,
+      "gold_surface_forms_ambiguous": 0,
+      "evaluated_mention_pairs": 6025656,
+      "gold_positive_pairs_evaluated": 84650,
+      "predicted_positive_pairs": 47929,
+      "tp": 47929,
+      "fp_false_merge": 0,
+      "fn_missed_merge": 36721,
+      "pairwise_precision": 1.0,
+      "pairwise_recall": 0.5662020082693444,
+      "pairwise_f1": 0.7230255168616447,
+      "b3_precision": 1.0,
+      "b3_recall": 0.8687052951789594,
+      "b3_f1": 0.9297402832004782
+    },
+    "merged_node_groups": [
+      [
+        "NHẬT - PHÁP BẮN NHAU VÀ HÀNH ĐỘNG CỦA CHÚNG TA",
+        "NHẬT/PHÁP BẮN NHAU VÀ HÀNH ĐỘNG CỦA CHÚNG TA"
+      ],
+      [
+        "XÔ VIẾT NGHỆ TĨNH",
+        "XÔ-VIẾT NGHỆ TĨNH"
+      ]
+    ],
+    "false_merge_pairs_sample": [],
+    "common_4way": {
+      "common_mentions_count": 2162,
+      "common_entities_count": 1150,
+      "methods": {
+        "minirag": {
+          "evaluated_mention_pairs": 2336041,
+          "gold_positive_pairs_evaluated": 4959,
+          "predicted_positive_pairs": 3220,
+          "tp": 3220,
+          "fp_false_merge": 0,
+          "fn_missed_merge": 1739,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.6493244605767292,
+          "pairwise_f1": 0.7873823205770877,
+          "b3_precision": 1.0,
+          "b3_recall": 0.933987922089217,
+          "b3_f1": 0.9658673784066486
+        },
+        "nenm": {
+          "evaluated_mention_pairs": 2336041,
+          "gold_positive_pairs_evaluated": 4959,
+          "predicted_positive_pairs": 3229,
+          "tp": 3229,
+          "fp_false_merge": 0,
+          "fn_missed_merge": 1730,
+          "pairwise_precision": 1.0,
+          "pairwise_recall": 0.6511393426093971,
+          "pairwise_f1": 0.7887151929653151,
+          "b3_precision": 1.0,
+          "b3_recall": 0.9348204845313998,
+          "b3_f1": 0.9663123705844028
+        },
+        "cra": {
+          "evaluated_mention_pairs": 2336041,
+          "gold_positive_pairs_evaluated": 4959,
+          "predicted_positive_pairs": 4560,
+          "tp": 3400,
+          "fp_false_merge": 1160,
+          "fn_missed_merge": 1559,
+          "pairwise_precision": 0.7456140350877193,
+          "pairwise_recall": 0.6856221012300867,
+          "pairwise_f1": 0.7143607521798508,
+          "b3_precision": 0.8523295596376071,
+          "b3_recall": 0.9540116528553155,
+          "b3_f1": 0.9003086751756241
+        },
+        "tama": {
+          "evaluated_mention_pairs": 2336041,
+          "gold_positive_pairs_evaluated": 4959,
+          "predicted_positive_pairs": 3363,
+          "tp": 3272,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 1687,
+          "pairwise_precision": 0.9729408266428784,
+          "pairwise_recall": 0.6598104456543658,
+          "pairwise_f1": 0.7863494352319154,
+          "b3_precision": 0.9850865600634333,
+          "b3_recall": 0.9410062352592408,
+          "b3_f1": 0.9625419891926585
+        }
+      }
+    }
+  }
+}

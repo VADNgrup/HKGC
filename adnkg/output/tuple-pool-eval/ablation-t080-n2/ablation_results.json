@@ -1,0 +1,2456 @@
+{
+  "human": {
+    "pool_key": "human",
+    "pool_name": "Human Tuple Pool",
+    "metadata": {
+      "paragraph_count": 320,
+      "tuple_count": 2464,
+      "raw_edge_count": 2464,
+      "threshold": 0.8,
+      "min_shared_neighbors": 2,
+      "neighborhood_prior": 0.2
+    },
+    "variants": {
+      "full": {
+        "label": "Full TAMA",
+        "metrics": {
+          "nodes": 2304,
+          "edges": 2315,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2249,
+          "gold_surface_forms_represented": 2373,
+          "gold_mentions_represented": 4729,
+          "gold_surface_forms_ambiguous": 2,
+          "ambiguous_surface_forms": [
+            "Hồ Chí Minh",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124,
+          "graph_nodes_with_gold_match": 2304,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 729,
+          "temporal_map": 179
+        },
+        "elapsed_sec": 130.79
+      },
+      "no_title_strip": {
+        "label": "w/o Title stripping",
+        "metrics": {
+          "nodes": 2324,
+          "edges": 2313,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2249,
+          "gold_surface_forms_represented": 2374,
+          "gold_mentions_represented": 4909,
+          "gold_surface_forms_ambiguous": 1,
+          "ambiguous_surface_forms": [
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 12046686,
+          "gold_positive_pairs_evaluated": 93304,
+          "predicted_positive_pairs": 51867,
+          "tp": 51605,
+          "fp_false_merge": 262,
+          "fn_missed_merge": 41699,
+          "pairwise_precision": 0.9949486185821428,
+          "pairwise_recall": 0.5530845408556975,
+          "pairwise_f1": 0.7109546672544792,
+          "b3_precision": 0.9845895294357304,
+          "b3_recall": 0.8827248564145775,
+          "b3_f1": 0.9308787610530669,
+          "graph_nodes_with_gold_match": 2324,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 708,
+          "temporal_map": 183
+        },
+        "elapsed_sec": 251.79
+      },
+      "containment_sim": {
+        "label": "Jaccard -> Containment",
+        "metrics": {
+          "nodes": 1205,
+          "edges": 1912,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2159,
+          "gold_surface_forms_represented": 2255,
+          "gold_mentions_represented": 3460,
+          "gold_surface_forms_ambiguous": 120,
+          "ambiguous_surface_forms": [
+            "1 phi đội máy bay",
+            "1 đại đội xe tăng M24 Chaffee",
+            "2 đại đội súng cối 120 mm",
+            "Anh",
+            "binh lính",
+            "báo",
+            "Bắc Kỳ",
+            "Bộ Chỉ huy chiến dịch",
+            "Bộ đội",
+            "Bộ đội Việt Minh",
+            "Bộ đội Việt Nam",
+            "C1",
+            "Cao điểm A1",
+            "Chiến thắng Điện Biên Phủ",
+            "Chiến tranh Đông Dương",
+            "Chính phủ",
+            "Chính phủ lâm thời",
+            "Chính phủ Pháp",
+            "Chính phủ Đế quốc Việt Nam",
+            "Chợ Đồn",
+            "Các chiến sĩ",
+            "Các đơn vị",
+            "Các đơn vị QĐNDVN",
+            "cán bộ",
+            "cánh đồng Mường Thanh",
+            "căn cứ địa",
+            "căn cứ địa Việt Bắc",
+            "Cầu hàng không",
+            "Cột Cờ",
+            "Cứ điểm C1",
+            "D1",
+            "Dân chúng",
+            "Dân công",
+            "dân nghèo",
+            "Giáo viên",
+            "gần 100 lính Pháp",
+            "Hoa Kỳ",
+            "Huế",
+            "Hà Nội",
+            "Hà Tĩnh",
+            "Hồ Chí Minh",
+            "Hội nghị Genève",
+            "kinh thành Huế",
+            "Kế hoạch Navarre",
+            "Lai Châu",
+            "Liên Xô",
+            "Lào",
+            "lực lượng",
+            "Lực lượng Pháp",
+            "Lực lượng Pháp tại Điện Biên Phủ",
+            "Lực lượng Việt Minh",
+            "miền Nam",
+            "Máy bay Mỹ",
+            "Máy bay Pháp",
+            "Mường Thanh",
+            "Mỹ",
+            "Nam Kỳ",
+            "Nghệ An",
+            "Nguyễn Ái Quốc",
+            "Ngân hàng Đông Dương",
+            "Người Pháp",
+            "Nhật",
+            "Nhật Bản",
+            "OSS",
+            "Phong trào Việt Minh",
+            "pháo",
+            "pháo binh",
+            "Pháo binh Pháp",
+            "Pháo binh QĐNDVN",
+            "Pháo binh Việt Minh",
+            "Pháp",
+            "Quân Nhật",
+            "Quân Pháp",
+            "quân số",
+            "Quân Việt Minh",
+            "Quân đội Nhân dân Việt Nam",
+            "Quân đội Nhật",
+            "Quân đội Pháp",
+            "Quân đội Việt Nam",
+            "Quốc hội",
+            "QĐNDVN",
+            "Sài Gòn",
+            "sân bay",
+            "Sân bay Hồng Cúm",
+            "Sân bay Mường Thanh",
+            "súng",
+            "súng cối",
+            "Sơn pháo",
+            "Thanh niên xung phong",
+            "Thực dân Pháp",
+            "Trung Hoa Quốc dân Đảng",
+            "Trung Quốc",
+            "Trung đoàn 98",
+            "Trung ương Đảng",
+            "Tuyên Quang",
+            "Tập đoàn cứ điểm Điện Biên Phủ",
+            "Việt Bắc",
+            "Việt Minh",
+            "Việt Nam",
+            "Việt Nam Cách mệnh Đồng minh Hội",
+            "Việt Nam Dân chủ Cộng hòa",
+            "Việt Nam Quốc dân Đảng",
+            "Việt Nam Tuyên truyền Giải phóng quân",
+            "Vua Hàm Nghi",
+            "Võ Nguyên Giáp",
+            "vũ khí",
+            "vị trí quân Pháp",
+            "xe tăng",
+            "Điện Biên Phủ",
+            "Đông Dương",
+            "Đại tướng Võ Nguyên Giáp",
+            "đạn",
+            "Đảng Cộng sản Việt Nam",
+            "Đảng Cộng sản Đông Dương",
+            "Đảng Lao động Việt Nam",
+            "Đế quốc Nhật Bản",
+            "Đệ Tam Quốc tế",
+            "đồi Độc Lập",
+            "độc lập",
+            "Đức"
+          ],
+          "evaluated_mention_pairs": 5984070,
+          "gold_positive_pairs_evaluated": 6786,
+          "predicted_positive_pairs": 51579,
+          "tp": 4294,
+          "fp_false_merge": 47285,
+          "fn_missed_merge": 2492,
+          "pairwise_precision": 0.08325093545822912,
+          "pairwise_recall": 0.632773356911288,
+          "pairwise_f1": 0.1471429795254005,
+          "b3_precision": 0.5800329949380021,
+          "b3_recall": 0.9649337850064041,
+          "b3_f1": 0.7245378224304172,
+          "graph_nodes_with_gold_match": 1205,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 1567,
+          "temporal_map": 274
+        },
+        "elapsed_sec": 163.61
+      },
+      "single_linkage": {
+        "label": "Complete-link -> Single-link",
+        "metrics": {
+          "nodes": 2304,
+          "edges": 2315,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2249,
+          "gold_surface_forms_represented": 2373,
+          "gold_mentions_represented": 4729,
+          "gold_surface_forms_ambiguous": 2,
+          "ambiguous_surface_forms": [
+            "Hồ Chí Minh",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124,
+          "graph_nodes_with_gold_match": 2304,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 729,
+          "temporal_map": 179
+        },
+        "elapsed_sec": 257.92
+      },
+      "unweighted_neigh": {
+        "label": "Adamic-Adar -> Unweighted",
+        "metrics": {
+          "nodes": 2297,
+          "edges": 2298,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2249,
+          "gold_surface_forms_represented": 2373,
+          "gold_mentions_represented": 4729,
+          "gold_surface_forms_ambiguous": 2,
+          "ambiguous_surface_forms": [
+            "Hồ Chí Minh",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36368,
+          "tp": 35664,
+          "fp_false_merge": 704,
+          "fn_missed_merge": 15790,
+          "pairwise_precision": 0.9806423229212494,
+          "pairwise_recall": 0.6931239553776188,
+          "pairwise_f1": 0.8121882899501264,
+          "b3_precision": 0.9779061852915866,
+          "b3_recall": 0.9047716504817493,
+          "b3_f1": 0.9399184252032625,
+          "graph_nodes_with_gold_match": 2297,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 736,
+          "temporal_map": 179
+        },
+        "elapsed_sec": 238.52
+      },
+      "greedy_first_match": {
+        "label": "Best-Match -> Greedy first",
+        "metrics": {
+          "nodes": 2304,
+          "edges": 2318,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2249,
+          "gold_surface_forms_represented": 2373,
+          "gold_mentions_represented": 4743,
+          "gold_surface_forms_ambiguous": 2,
+          "ambiguous_surface_forms": [
+            "Hồ Chí Minh",
+            "nước Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 11245653,
+          "gold_positive_pairs_evaluated": 51615,
+          "predicted_positive_pairs": 36225,
+          "tp": 35817,
+          "fp_false_merge": 408,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9887370600414078,
+          "pairwise_recall": 0.6939261842487648,
+          "pairwise_f1": 0.8155054644808744,
+          "b3_precision": 0.9829194740959478,
+          "b3_recall": 0.9047153985090013,
+          "b3_f1": 0.9421974520758722,
+          "graph_nodes_with_gold_match": 2304,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 729,
+          "temporal_map": 179
+        },
+        "elapsed_sec": 228.5
+      },
+      "no_temporal_guard": {
+        "label": "w/o Temporal guard",
+        "metrics": {
+          "nodes": 2300,
+          "edges": 2304,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2250,
+          "gold_surface_forms_represented": 2375,
+          "gold_mentions_represented": 4928,
+          "gold_surface_forms_ambiguous": 0,
+          "ambiguous_surface_forms": [],
+          "evaluated_mention_pairs": 12140128,
+          "gold_positive_pairs_evaluated": 93475,
+          "predicted_positive_pairs": 54973,
+          "tp": 54457,
+          "fp_false_merge": 516,
+          "fn_missed_merge": 39018,
+          "pairwise_precision": 0.990613573936296,
+          "pairwise_recall": 0.5825835784969243,
+          "pairwise_f1": 0.7336845225264066,
+          "b3_precision": 0.9816608011920549,
+          "b3_recall": 0.8906482472567017,
+          "b3_f1": 0.9339424735533903,
+          "graph_nodes_with_gold_match": 2300,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 907,
+          "temporal_map": 0
+        },
+        "elapsed_sec": 76.53
+      },
+      "no_type_guard": {
+        "label": "w/o Type guard",
+        "metrics": {
+          "nodes": 2304,
+          "edges": 2315,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 2249,
+          "gold_surface_forms_represented": 2373,
+          "gold_mentions_represented": 4729,
+          "gold_surface_forms_ambiguous": 2,
+          "ambiguous_surface_forms": [
+            "Hồ Chí Minh",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124,
+          "graph_nodes_with_gold_match": 2304,
+          "graph_nodes_outside_gold_inventory": 0
+        },
+        "decision_log": {
+          "merged": 729,
+          "temporal_map": 179
+        },
+        "elapsed_sec": 97.25
+      }
+    },
+    "common_8way": {
+      "common_mentions_count": 3455,
+      "common_entities_count": 2158,
+      "methods": {
+        "full": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 4078,
+          "tp": 3845,
+          "fp_false_merge": 233,
+          "fn_missed_merge": 2931,
+          "pairwise_precision": 0.9428641490926924,
+          "pairwise_recall": 0.567443919716647,
+          "pairwise_f1": 0.7084945642159572,
+          "b3_precision": 0.9795734270553379,
+          "b3_recall": 0.9418996723101984,
+          "b3_f1": 0.9603672205995075
+        },
+        "no_title_strip": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 3997,
+          "tp": 3767,
+          "fp_false_merge": 230,
+          "fn_missed_merge": 3009,
+          "pairwise_precision": 0.9424568426319739,
+          "pairwise_recall": 0.5559327036599764,
+          "pairwise_f1": 0.69934094495498,
+          "b3_precision": 0.9802487767900219,
+          "b3_recall": 0.9372224945611939,
+          "b3_f1": 0.9582529006823659
+        },
+        "containment_sim": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 51559,
+          "tp": 4284,
+          "fp_false_merge": 47275,
+          "fn_missed_merge": 2492,
+          "pairwise_precision": 0.0830892763630016,
+          "pairwise_recall": 0.6322314049586777,
+          "pairwise_f1": 0.14687580354847005,
+          "b3_precision": 0.5800454470704325,
+          "b3_recall": 0.9648830379514207,
+          "b3_f1": 0.7245332305608854
+        },
+        "single_linkage": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 4078,
+          "tp": 3845,
+          "fp_false_merge": 233,
+          "fn_missed_merge": 2931,
+          "pairwise_precision": 0.9428641490926924,
+          "pairwise_recall": 0.567443919716647,
+          "pairwise_f1": 0.7084945642159572,
+          "b3_precision": 0.9795734270553379,
+          "b3_recall": 0.9418996723101984,
+          "b3_f1": 0.9603672205995075
+        },
+        "unweighted_neigh": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 4188,
+          "tp": 3853,
+          "fp_false_merge": 335,
+          "fn_missed_merge": 2923,
+          "pairwise_precision": 0.9200095510983763,
+          "pairwise_recall": 0.5686245572609209,
+          "pairwise_f1": 0.7028456767603064,
+          "b3_precision": 0.9767514299496936,
+          "b3_recall": 0.9423627692711245,
+          "b3_f1": 0.9592489939271345
+        },
+        "greedy_first_match": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 4078,
+          "tp": 3845,
+          "fp_false_merge": 233,
+          "fn_missed_merge": 2931,
+          "pairwise_precision": 0.9428641490926924,
+          "pairwise_recall": 0.567443919716647,
+          "pairwise_f1": 0.7084945642159572,
+          "b3_precision": 0.9795734270553379,
+          "b3_recall": 0.9418996723101984,
+          "b3_f1": 0.9603672205995075
+        },
+        "no_temporal_guard": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 4081,
+          "tp": 3845,
+          "fp_false_merge": 236,
+          "fn_missed_merge": 2931,
+          "pairwise_precision": 0.9421710365106591,
+          "pairwise_recall": 0.567443919716647,
+          "pairwise_f1": 0.7082987934051764,
+          "b3_precision": 0.9789945558541802,
+          "b3_recall": 0.9418996723101984,
+          "b3_f1": 0.9600889396535909
+        },
+        "no_type_guard": {
+          "evaluated_mention_pairs": 5966785,
+          "gold_positive_pairs_evaluated": 6776,
+          "predicted_positive_pairs": 4078,
+          "tp": 3845,
+          "fp_false_merge": 233,
+          "fn_missed_merge": 2931,
+          "pairwise_precision": 0.9428641490926924,
+          "pairwise_recall": 0.567443919716647,
+          "pairwise_f1": 0.7084945642159572,
+          "b3_precision": 0.9795734270553379,
+          "b3_recall": 0.9418996723101984,
+          "b3_f1": 0.9603672205995075
+        }
+      }
+    },
+    "common_vs_full": {
+      "no_title_strip": {
+        "common_mentions_count": 4729,
+        "common_entities_count": 2249,
+        "full": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124
+        },
+        "variant": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 35757,
+          "tp": 35495,
+          "fp_false_merge": 262,
+          "fn_missed_merge": 15959,
+          "pairwise_precision": 0.9926727633750035,
+          "pairwise_recall": 0.6898394682629144,
+          "pairwise_f1": 0.8140028207450895,
+          "b3_precision": 0.9840029604567563,
+          "b3_recall": 0.8999472632600135,
+          "b3_f1": 0.9400999667132834
+        }
+      },
+      "containment_sim": {
+        "common_mentions_count": 3460,
+        "common_entities_count": 2159,
+        "full": {
+          "evaluated_mention_pairs": 5984070,
+          "gold_positive_pairs_evaluated": 6786,
+          "predicted_positive_pairs": 4098,
+          "tp": 3855,
+          "fp_false_merge": 243,
+          "fn_missed_merge": 2931,
+          "pairwise_precision": 0.9407027818448024,
+          "pairwise_recall": 0.5680813439434129,
+          "pairwise_f1": 0.7083792723263506,
+          "b3_precision": 0.978983622350675,
+          "b3_recall": 0.9419836323213109,
+          "b3_f1": 0.9601272966232118
+        },
+        "variant": {
+          "evaluated_mention_pairs": 5984070,
+          "gold_positive_pairs_evaluated": 6786,
+          "predicted_positive_pairs": 51579,
+          "tp": 4294,
+          "fp_false_merge": 47285,
+          "fn_missed_merge": 2492,
+          "pairwise_precision": 0.08325093545822912,
+          "pairwise_recall": 0.632773356911288,
+          "pairwise_f1": 0.1471429795254005,
+          "b3_precision": 0.5800329949380021,
+          "b3_recall": 0.9649337850064041,
+          "b3_f1": 0.7245378224304172
+        }
+      },
+      "single_linkage": {
+        "common_mentions_count": 4729,
+        "common_entities_count": 2249,
+        "full": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124
+        },
+        "variant": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124
+        }
+      },
+      "unweighted_neigh": {
+        "common_mentions_count": 4729,
+        "common_entities_count": 2249,
+        "full": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124
+        },
+        "variant": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36368,
+          "tp": 35664,
+          "fp_false_merge": 704,
+          "fn_missed_merge": 15790,
+          "pairwise_precision": 0.9806423229212494,
+          "pairwise_recall": 0.6931239553776188,
+          "pairwise_f1": 0.8121882899501264,
+          "b3_precision": 0.9779061852915866,
+          "b3_recall": 0.9047716504817493,
+          "b3_f1": 0.9399184252032625
+        }
+      },
+      "greedy_first_match": {
+        "common_mentions_count": 4724,
+        "common_entities_count": 2248,
+        "full": {
+          "evaluated_mention_pairs": 11155726,
+          "gold_positive_pairs_evaluated": 51444,
+          "predicted_positive_pairs": 36016,
+          "tp": 35646,
+          "fp_false_merge": 370,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9897267880941804,
+          "pairwise_recall": 0.6929087940284582,
+          "pairwise_f1": 0.8151383489595243,
+          "b3_precision": 0.9834253495663347,
+          "b3_recall": 0.9043321623895413,
+          "b3_f1": 0.9422218344140815
+        },
+        "variant": {
+          "evaluated_mention_pairs": 11155726,
+          "gold_positive_pairs_evaluated": 51444,
+          "predicted_positive_pairs": 36016,
+          "tp": 35646,
+          "fp_false_merge": 370,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9897267880941804,
+          "pairwise_recall": 0.6929087940284582,
+          "pairwise_f1": 0.8151383489595243,
+          "b3_precision": 0.9834253495663347,
+          "b3_recall": 0.9043321623895413,
+          "b3_f1": 0.9422218344140815
+        }
+      },
+      "no_temporal_guard": {
+        "common_mentions_count": 4729,
+        "common_entities_count": 2249,
+        "full": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124
+        },
+        "variant": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36039,
+          "tp": 35656,
+          "fp_false_merge": 383,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9893726241016676,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150594904735236,
+          "b3_precision": 0.9825668205135352,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9418824606489095
+        }
+      },
+      "no_type_guard": {
+        "common_mentions_count": 4729,
+        "common_entities_count": 2249,
+        "full": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124
+        },
+        "variant": {
+          "evaluated_mention_pairs": 11179356,
+          "gold_positive_pairs_evaluated": 51454,
+          "predicted_positive_pairs": 36036,
+          "tp": 35656,
+          "fp_false_merge": 380,
+          "fn_missed_merge": 15798,
+          "pairwise_precision": 0.9894549894549894,
+          "pairwise_recall": 0.6929684766976328,
+          "pairwise_f1": 0.8150874385644074,
+          "b3_precision": 0.9829897429072759,
+          "b3_recall": 0.9044333125667569,
+          "b3_f1": 0.9420767292402124
+        }
+      }
+    },
+    "fp_diffs_vs_full": {
+      "no_title_strip": {
+        "added_fp_top": [],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Pháp",
+              "Tổng thống Pháp"
+            ],
+            "predicted_node": "PHÁP",
+            "count": 110
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Chủ tịch Hội đồng Tham mưu trưởng Liên quân",
+              "Hội đồng Tham mưu trưởng Liên quân"
+            ],
+            "predicted_node": "HỘI ĐỒNG THAM MƯU TRƯỞNG LIÊN QUÂN",
+            "count": 2
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          }
+        ]
+      },
+      "containment_sim": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Bộ Tổng Tham mưu Quân đội Nhân dân Việt Nam",
+              "Chính phủ Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 60
+          },
+          {
+            "surfaces": [
+              "Chính phủ Việt Nam Dân chủ Cộng hòa",
+              "Chính quyền thực dân Pháp"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 60
+          },
+          {
+            "surfaces": [
+              "Chính phủ Việt Nam Dân chủ Cộng hòa",
+              "Khu trung tâm Tập đoàn cứ điểm Điện Biên Phủ"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 50
+          },
+          {
+            "surfaces": [
+              "Chính phủ Việt Nam Dân chủ Cộng hòa",
+              "Phong trào Cần Vương"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 50
+          },
+          {
+            "surfaces": [
+              "Quân Trung Hoa Dân quốc",
+              "Tướng Giáp"
+            ],
+            "predicted_node": "MỘT SỐ KHU VỰC TẠI BIÊN GIỚI GIÁP TRUNG QUỐC",
+            "count": 44
+          },
+          {
+            "surfaces": [
+              "Chính phủ Việt Nam Dân chủ Cộng hòa",
+              "Các đại đội độc lập Việt Minh"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 40
+          },
+          {
+            "surfaces": [
+              "Chính phủ Việt Nam Dân chủ Cộng hòa",
+              "Lực lượng Việt Minh tại địa bàn chiến dịch"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 40
+          },
+          {
+            "surfaces": [
+              "Chính phủ Việt Nam Dân chủ Cộng hòa",
+              "Quân Pháp tại Điện Biên Phủ"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 40
+          },
+          {
+            "surfaces": [
+              "Bộ Tổng Tham mưu Quân đội Nhân dân Việt Nam",
+              "Chính quyền thực dân Pháp"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 36
+          },
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "cán bộ Việt Minh"
+            ],
+            "predicted_node": "CÁC CHIẾN KHU CỦA VIỆT MINH",
+            "count": 35
+          }
+        ],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Pháp",
+              "Tổng thống Pháp"
+            ],
+            "predicted_node": "PHÁP",
+            "count": 110
+          },
+          {
+            "surfaces": [
+              "Chính quyền Xô viết",
+              "Các chính quyền Xô viết"
+            ],
+            "predicted_node": "CHÍNH QUYỀN XÔ VIẾT",
+            "count": 84
+          },
+          {
+            "surfaces": [
+              "Quân Trung Hoa Dân quốc",
+              "Trung Hoa Quốc dân Đảng"
+            ],
+            "predicted_node": "TRUNG HOA DÂN QUỐC",
+            "count": 12
+          },
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "Đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "CÁC ĐƠN VỊ GIẢI PHÓNG QUÂN CỦA VIỆT MINH",
+            "count": 10
+          },
+          {
+            "surfaces": [
+              "Quân Trung Hoa Dân quốc",
+              "Trung Hoa Dân quốc"
+            ],
+            "predicted_node": "TRUNG HOA DÂN QUỐC",
+            "count": 8
+          },
+          {
+            "surfaces": [
+              "Các chính quyền Xô viết",
+              "chính quyền Xô viết"
+            ],
+            "predicted_node": "CHÍNH QUYỀN XÔ VIẾT",
+            "count": 7
+          },
+          {
+            "surfaces": [
+              "Quân Tưởng Giới Thạch",
+              "quân đội Tưởng Giới Thạch"
+            ],
+            "predicted_node": "QUÂN ĐỘI TƯỞNG GIỚI THẠCH",
+            "count": 7
+          },
+          {
+            "surfaces": [
+              "Các lớp học bình dân",
+              "các lớp bình dân học vụ"
+            ],
+            "predicted_node": "CÁC LỚP BÌNH DÂN HỌC VỤ",
+            "count": 6
+          },
+          {
+            "surfaces": [
+              "Các lớp Bình dân học vụ",
+              "Các lớp học bình dân"
+            ],
+            "predicted_node": "CÁC LỚP BÌNH DÂN HỌC VỤ",
+            "count": 6
+          },
+          {
+            "surfaces": [
+              "Bộ đội Việt Nam",
+              "Mỗi bộ đội Việt Nam"
+            ],
+            "predicted_node": "MỖI BỘ ĐỘI VIỆT NAM",
+            "count": 6
+          }
+        ]
+      },
+      "single_linkage": {
+        "added_fp_top": [],
+        "removed_fp_top": []
+      },
+      "unweighted_neigh": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "một nửa đồi A1",
+              "Điện Biên Phủ"
+            ],
+            "predicted_node": "ĐIỆN BIÊN PHỦ",
+            "count": 82
+          },
+          {
+            "surfaces": [
+              "Cầu hàng không của Mỹ",
+              "Quân đội Nhân dân Việt Nam"
+            ],
+            "predicted_node": "QUÂN ĐỘI NHÂN DÂN VIỆT NAM",
+            "count": 78
+          },
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "Khu Giải phóng Việt Bắc"
+            ],
+            "predicted_node": "KHU GIẢI PHÓNG VIỆT BẮC",
+            "count": 60
+          },
+          {
+            "surfaces": [
+              "Khu Giải phóng Việt Bắc",
+              "Đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "KHU GIẢI PHÓNG VIỆT BẮC",
+            "count": 24
+          },
+          {
+            "surfaces": [
+              "Trung Quốc",
+              "hệ thống chiến hào"
+            ],
+            "predicted_node": "TRUNG QUỐC",
+            "count": 22
+          },
+          {
+            "surfaces": [
+              "Hệ thống chiến hào",
+              "Trung Quốc"
+            ],
+            "predicted_node": "TRUNG QUỐC",
+            "count": 22
+          },
+          {
+            "surfaces": [
+              "Khu Giải phóng Việt Bắc",
+              "đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "KHU GIẢI PHÓNG VIỆT BẮC",
+            "count": 12
+          },
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "Đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "KHU GIẢI PHÓNG VIỆT BẮC",
+            "count": 10
+          },
+          {
+            "surfaces": [
+              "trung tâm đề kháng đồi Độc lập",
+              "đồi Độc Lập"
+            ],
+            "predicted_node": "TRUNG TÂM ĐỀ KHÁNG ĐỒI ĐỘC LẬP",
+            "count": 8
+          },
+          {
+            "surfaces": [
+              "Vương Thừa Vũ",
+              "đồi Độc Lập"
+            ],
+            "predicted_node": "TRUNG TÂM ĐỀ KHÁNG ĐỒI ĐỘC LẬP",
+            "count": 8
+          }
+        ],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "Đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "CÁC ĐƠN VỊ GIẢI PHÓNG QUÂN CỦA VIỆT MINH",
+            "count": 10
+          },
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "CÁC ĐƠN VỊ GIẢI PHÓNG QUÂN CỦA VIỆT MINH",
+            "count": 5
+          }
+        ]
+      },
+      "greedy_first_match": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          }
+        ],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          }
+        ]
+      },
+      "no_temporal_guard": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 95
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          },
+          {
+            "surfaces": [
+              "cờ Quyết chiến Quyết thắng",
+              "cờ “Quyết chiến Quyết thắng”"
+            ],
+            "predicted_node": "CỜ “QUYẾT CHIẾN QUYẾT THẮNG”",
+            "count": 1
+          },
+          {
+            "surfaces": [
+              "Lá cờ Quyết chiến Quyết thắng",
+              "cờ Quyết chiến Quyết thắng"
+            ],
+            "predicted_node": "CỜ “QUYẾT CHIẾN QUYẾT THẮNG”",
+            "count": 1
+          },
+          {
+            "surfaces": [
+              "Lá cờ Quyết chiến Quyết thắng",
+              "cờ “Quyết chiến Quyết thắng”"
+            ],
+            "predicted_node": "CỜ “QUYẾT CHIẾN QUYẾT THẮNG”",
+            "count": 1
+          },
+          {
+            "surfaces": [
+              "Giai đoạn thứ hai của phong trào Cần Vương",
+              "Giai đoạn thứ nhất của phong trào Cần Vương"
+            ],
+            "predicted_node": "GIAI ĐOẠN THỨ NHẤT CỦA PHONG TRÀO CẦN VƯƠNG",
+            "count": 1
+          }
+        ],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          },
+          {
+            "surfaces": [
+              "Lá cờ Quyết chiến Quyết thắng",
+              "cờ Quyết chiến Quyết thắng"
+            ],
+            "predicted_node": "CỜ QUYẾT CHIẾN QUYẾT THẮNG",
+            "count": 1
+          }
+        ]
+      },
+      "no_type_guard": {
+        "added_fp_top": [],
+        "removed_fp_top": []
+      }
+    }
+  },
+  "llm": {
+    "pool_key": "llm",
+    "pool_name": "LLM Tuple Pool",
+    "metadata": {
+      "paragraph_count": 320,
+      "tuple_count": 2694,
+      "raw_edge_count": 2691,
+      "threshold": 0.8,
+      "min_shared_neighbors": 2,
+      "neighborhood_prior": 0.2
+    },
+    "variants": {
+      "full": {
+        "label": "Full TAMA",
+        "metrics": {
+          "nodes": 2398,
+          "edges": 2489,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1214,
+          "gold_surface_forms_represented": 1296,
+          "gold_mentions_represented": 3147,
+          "gold_surface_forms_ambiguous": 5,
+          "ambiguous_surface_forms": [
+            "Bộ đội Việt Nam",
+            "Chủ tịch Hồ Chí Minh",
+            "Hồ Chí Minh",
+            "Pháp",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168,
+          "graph_nodes_with_gold_match": 1269,
+          "graph_nodes_outside_gold_inventory": 1129
+        },
+        "decision_log": {
+          "merged": 688,
+          "temporal_map": 226
+        },
+        "elapsed_sec": 213.8
+      },
+      "no_title_strip": {
+        "label": "w/o Title stripping",
+        "metrics": {
+          "nodes": 2411,
+          "edges": 2489,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1215,
+          "gold_surface_forms_represented": 1299,
+          "gold_mentions_represented": 3451,
+          "gold_surface_forms_ambiguous": 2,
+          "ambiguous_surface_forms": [
+            "Bộ đội Việt Nam",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 5952975,
+          "gold_positive_pairs_evaluated": 84392,
+          "predicted_positive_pairs": 47853,
+          "tp": 47768,
+          "fp_false_merge": 85,
+          "fn_missed_merge": 36624,
+          "pairwise_precision": 0.9982237268300838,
+          "pairwise_recall": 0.5660252156602521,
+          "pairwise_f1": 0.7224167265303036,
+          "b3_precision": 0.9910847097459673,
+          "b3_recall": 0.8700229219931104,
+          "b3_f1": 0.9266163873715904,
+          "graph_nodes_with_gold_match": 1280,
+          "graph_nodes_outside_gold_inventory": 1131
+        },
+        "decision_log": {
+          "merged": 673,
+          "temporal_map": 230
+        },
+        "elapsed_sec": 274.38
+      },
+      "containment_sim": {
+        "label": "Jaccard -> Containment",
+        "metrics": {
+          "nodes": 1193,
+          "edges": 1925,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1122,
+          "gold_surface_forms_represented": 1181,
+          "gold_mentions_represented": 2114,
+          "gold_surface_forms_ambiguous": 120,
+          "ambiguous_surface_forms": [
+            "4 khẩu pháo 155 mm",
+            "A1",
+            "Anh",
+            "Bác Hồ",
+            "Bắc Kỳ",
+            "Bộ Chính trị",
+            "Bộ đội pháo binh",
+            "Bộ đội Việt Minh",
+            "Bộ đội Việt Nam",
+            "C1",
+            "Cao trào kháng Nhật",
+            "Cao điểm C1",
+            "Chiêm Hóa",
+            "Chiến dịch Điện Biên Phủ",
+            "chiến khu",
+            "Chiến thắng Điện Biên Phủ",
+            "Chiến tranh Đông Dương",
+            "Chính phủ",
+            "Chính phủ lâm thời",
+            "Chính phủ Pháp",
+            "Chính phủ Việt Nam Dân chủ Cộng hòa",
+            "Chủ tịch Hồ Chí Minh",
+            "các cứ điểm",
+            "Các lớp Bình dân học vụ",
+            "Các thành viên Chính phủ lâm thời",
+            "Các đại đoàn",
+            "cán bộ",
+            "cánh đồng Mường Thanh",
+            "Cột Cờ",
+            "cứ điểm",
+            "Giáo viên",
+            "gạo",
+            "gần 100 lính Pháp",
+            "Huế",
+            "Hà Tĩnh",
+            "Hậu phương",
+            "học sinh",
+            "Hồ Chí Minh",
+            "kho thóc",
+            "Lai Châu",
+            "Liên Xô",
+            "Lào",
+            "Lê Duẩn",
+            "Lực lượng Pháp",
+            "Lực lượng Pháp ở Điện Biên Phủ",
+            "Lực lượng Việt Minh",
+            "miền Nam",
+            "Máy bay Mỹ",
+            "Máy bay Pháp",
+            "Mường Thanh",
+            "Mặt trận",
+            "Mỹ",
+            "Nam Kỳ",
+            "Nghệ An",
+            "Nguyễn Lương Bằng",
+            "Nguyễn Ái Quốc",
+            "Nhân dân",
+            "Nhật",
+            "Nhật Bản",
+            "nước Việt Nam Dân chủ Cộng hòa",
+            "Nạn đói",
+            "OSS",
+            "Pháo binh Pháp",
+            "Pháo binh Việt Minh",
+            "Pháp",
+            "phân khu Trung tâm",
+            "Quân Nhật",
+            "Quân Pháp",
+            "Quân Việt Minh",
+            "Quân đội Nhân dân Việt Nam",
+            "Quân đội Pháp",
+            "Quân đội Quốc gia Việt Nam",
+            "Quân đội Việt Nam",
+            "Quốc hội",
+            "Sài Gòn",
+            "sân bay",
+            "súng cối",
+            "súng máy",
+            "súng phóng lựu",
+            "Sơn pháo",
+            "Thanh niên xung phong",
+            "Thượng Lào",
+            "Thực dân Pháp",
+            "Tiểu đoàn 16 thuộc Trung đoàn 141",
+            "Tiểu đoàn 428 thuộc Trung đoàn 141",
+            "Tiểu đoàn 5e BPVN",
+            "Trung Quốc",
+            "Trung đoàn 165",
+            "Trung đoàn 209",
+            "Trung đoàn 36",
+            "Trung đoàn 57",
+            "Trung đoàn 88",
+            "Trung ương Đảng",
+            "Trung ương Đảng Lao động Việt Nam",
+            "Tướng Cogny",
+            "Tướng Giáp",
+            "Tập đoàn cứ điểm Điện Biên Phủ",
+            "Tổng tiến công Tết Mậu Thân",
+            "Việt Bắc",
+            "Việt Minh",
+            "Việt Nam",
+            "Việt Nam Cách mệnh Đồng minh Hội",
+            "Việt Nam Dân chủ Cộng hòa",
+            "Việt Nam Quốc dân Đảng",
+            "Việt Nam Tuyên truyền Giải phóng quân",
+            "Vua Hàm Nghi",
+            "Võ Nguyên Giáp",
+            "vũ khí",
+            "xe tăng",
+            "Điện Biên Phủ",
+            "Đông Dương",
+            "Đại tướng Võ Nguyên Giáp",
+            "Đại đoàn 308",
+            "Đảng Cộng sản",
+            "Đảng Cộng sản Việt Nam",
+            "Đảng Cộng sản Đông Dương",
+            "Đảng Lao động Việt Nam",
+            "Đế quốc Nhật Bản",
+            "đồng bào",
+            "đội hình quân Pháp"
+          ],
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 21972,
+          "tp": 3721,
+          "fp_false_merge": 18251,
+          "fn_missed_merge": 1504,
+          "pairwise_precision": 0.16935190242126344,
+          "pairwise_recall": 0.7121531100478469,
+          "pairwise_f1": 0.2736331213001434,
+          "b3_precision": 0.6511088162551758,
+          "b3_recall": 0.9544937609300188,
+          "b3_f1": 0.7741383971762424,
+          "graph_nodes_with_gold_match": 779,
+          "graph_nodes_outside_gold_inventory": 414
+        },
+        "decision_log": {
+          "merged": 1678,
+          "temporal_map": 307
+        },
+        "elapsed_sec": 175.71
+      },
+      "single_linkage": {
+        "label": "Complete-link -> Single-link",
+        "metrics": {
+          "nodes": 2396,
+          "edges": 2488,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1214,
+          "gold_surface_forms_represented": 1296,
+          "gold_mentions_represented": 3147,
+          "gold_surface_forms_ambiguous": 5,
+          "ambiguous_surface_forms": [
+            "Bộ đội Việt Nam",
+            "Chủ tịch Hồ Chí Minh",
+            "Hồ Chí Minh",
+            "Pháp",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168,
+          "graph_nodes_with_gold_match": 1269,
+          "graph_nodes_outside_gold_inventory": 1127
+        },
+        "decision_log": {
+          "merged": 687,
+          "temporal_map": 226
+        },
+        "elapsed_sec": 284.75
+      },
+      "unweighted_neigh": {
+        "label": "Adamic-Adar -> Unweighted",
+        "metrics": {
+          "nodes": 2370,
+          "edges": 2426,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1214,
+          "gold_surface_forms_represented": 1296,
+          "gold_mentions_represented": 3147,
+          "gold_surface_forms_ambiguous": 5,
+          "ambiguous_surface_forms": [
+            "Bộ đội Việt Nam",
+            "Chủ tịch Hồ Chí Minh",
+            "Hồ Chí Minh",
+            "Pháp",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 26052,
+          "tp": 25756,
+          "fp_false_merge": 296,
+          "fn_missed_merge": 8894,
+          "pairwise_precision": 0.9886381083985875,
+          "pairwise_recall": 0.7433189033189033,
+          "pairwise_f1": 0.8486046588250798,
+          "b3_precision": 0.9865821150056989,
+          "b3_recall": 0.9014916440107595,
+          "b3_f1": 0.9421194787129573,
+          "graph_nodes_with_gold_match": 1261,
+          "graph_nodes_outside_gold_inventory": 1109
+        },
+        "decision_log": {
+          "merged": 716,
+          "temporal_map": 226
+        },
+        "elapsed_sec": 262.92
+      },
+      "greedy_first_match": {
+        "label": "Best-Match -> Greedy first",
+        "metrics": {
+          "nodes": 2398,
+          "edges": 2495,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1214,
+          "gold_surface_forms_represented": 1296,
+          "gold_mentions_represented": 3161,
+          "gold_surface_forms_ambiguous": 5,
+          "ambiguous_surface_forms": [
+            "Bộ đội Việt Nam",
+            "Chủ tịch Hồ Chí Minh",
+            "Hồ Chí Minh",
+            "nước Việt Nam Dân chủ Cộng hòa",
+            "Pháp"
+          ],
+          "evaluated_mention_pairs": 4994380,
+          "gold_positive_pairs_evaluated": 34811,
+          "predicted_positive_pairs": 25995,
+          "tp": 25876,
+          "fp_false_merge": 119,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9954221965762646,
+          "pairwise_recall": 0.7433282583091552,
+          "pairwise_f1": 0.8511002203729895,
+          "b3_precision": 0.9896190174899447,
+          "b3_recall": 0.9014728273364835,
+          "b3_f1": 0.9434916195352692,
+          "graph_nodes_with_gold_match": 1269,
+          "graph_nodes_outside_gold_inventory": 1129
+        },
+        "decision_log": {
+          "merged": 688,
+          "temporal_map": 226
+        },
+        "elapsed_sec": 258.39
+      },
+      "no_temporal_guard": {
+        "label": "w/o Temporal guard",
+        "metrics": {
+          "nodes": 2387,
+          "edges": 2473,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1216,
+          "gold_surface_forms_represented": 1301,
+          "gold_mentions_represented": 3472,
+          "gold_surface_forms_ambiguous": 0,
+          "ambiguous_surface_forms": [],
+          "evaluated_mention_pairs": 6025656,
+          "gold_positive_pairs_evaluated": 84650,
+          "predicted_positive_pairs": 50972,
+          "tp": 50603,
+          "fp_false_merge": 369,
+          "fn_missed_merge": 34047,
+          "pairwise_precision": 0.9927607313819352,
+          "pairwise_recall": 0.5977909037212049,
+          "pairwise_f1": 0.7462358614384097,
+          "b3_precision": 0.9853036947794972,
+          "b3_recall": 0.8793483888463799,
+          "b3_f1": 0.9293156875077134,
+          "graph_nodes_with_gold_match": 1262,
+          "graph_nodes_outside_gold_inventory": 1125
+        },
+        "decision_log": {
+          "merged": 914,
+          "temporal_map": 0
+        },
+        "elapsed_sec": 228.71
+      },
+      "no_type_guard": {
+        "label": "w/o Type guard",
+        "metrics": {
+          "nodes": 2397,
+          "edges": 2487,
+          "gold_entities_total": 2250,
+          "gold_entities_represented": 1214,
+          "gold_surface_forms_represented": 1296,
+          "gold_mentions_represented": 3147,
+          "gold_surface_forms_ambiguous": 5,
+          "ambiguous_surface_forms": [
+            "Bộ đội Việt Nam",
+            "Chủ tịch Hồ Chí Minh",
+            "Hồ Chí Minh",
+            "Pháp",
+            "Việt Nam Dân chủ Cộng hòa"
+          ],
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25812,
+          "tp": 25715,
+          "fp_false_merge": 97,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9962420579575392,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8506169164103073,
+          "b3_precision": 0.9889917835580375,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9429664876376264,
+          "graph_nodes_with_gold_match": 1268,
+          "graph_nodes_outside_gold_inventory": 1129
+        },
+        "decision_log": {
+          "merged": 689,
+          "temporal_map": 226
+        },
+        "elapsed_sec": 277.36
+      }
+    },
+    "common_8way": {
+      "common_mentions_count": 2114,
+      "common_entities_count": 1122,
+      "methods": {
+        "full": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3617,
+          "tp": 3540,
+          "fp_false_merge": 77,
+          "fn_missed_merge": 1685,
+          "pairwise_precision": 0.9787116394802322,
+          "pairwise_recall": 0.6775119617224881,
+          "pairwise_f1": 0.8007238181406922,
+          "b3_precision": 0.9865184484389784,
+          "b3_recall": 0.9378706436919537,
+          "b3_f1": 0.9615796473123028
+        },
+        "no_title_strip": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3556,
+          "tp": 3480,
+          "fp_false_merge": 76,
+          "fn_missed_merge": 1745,
+          "pairwise_precision": 0.9786276715410573,
+          "pairwise_recall": 0.6660287081339713,
+          "pairwise_f1": 0.792620430474889,
+          "b3_precision": 0.9869914853358565,
+          "b3_recall": 0.931927375355119,
+          "b3_f1": 0.9586693875067617
+        },
+        "containment_sim": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 21972,
+          "tp": 3721,
+          "fp_false_merge": 18251,
+          "fn_missed_merge": 1504,
+          "pairwise_precision": 0.16935190242126344,
+          "pairwise_recall": 0.7121531100478469,
+          "pairwise_f1": 0.2736331213001434,
+          "b3_precision": 0.6511088162551758,
+          "b3_recall": 0.9544937609300188,
+          "b3_f1": 0.7741383971762424
+        },
+        "single_linkage": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3617,
+          "tp": 3540,
+          "fp_false_merge": 77,
+          "fn_missed_merge": 1685,
+          "pairwise_precision": 0.9787116394802322,
+          "pairwise_recall": 0.6775119617224881,
+          "pairwise_f1": 0.8007238181406922,
+          "b3_precision": 0.9865184484389784,
+          "b3_recall": 0.9378706436919537,
+          "b3_f1": 0.9615796473123028
+        },
+        "unweighted_neigh": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3632,
+          "tp": 3540,
+          "fp_false_merge": 92,
+          "fn_missed_merge": 1685,
+          "pairwise_precision": 0.974669603524229,
+          "pairwise_recall": 0.6775119617224881,
+          "pairwise_f1": 0.7993677317376087,
+          "b3_precision": 0.9840691685062547,
+          "b3_recall": 0.9378706436919537,
+          "b3_f1": 0.9604146588219857
+        },
+        "greedy_first_match": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3617,
+          "tp": 3540,
+          "fp_false_merge": 77,
+          "fn_missed_merge": 1685,
+          "pairwise_precision": 0.9787116394802322,
+          "pairwise_recall": 0.6775119617224881,
+          "pairwise_f1": 0.8007238181406922,
+          "b3_precision": 0.9865184484389784,
+          "b3_recall": 0.9378706436919537,
+          "b3_f1": 0.9615796473123028
+        },
+        "no_temporal_guard": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3646,
+          "tp": 3540,
+          "fp_false_merge": 106,
+          "fn_missed_merge": 1685,
+          "pairwise_precision": 0.9709270433351618,
+          "pairwise_recall": 0.6775119617224881,
+          "pairwise_f1": 0.7981061887047683,
+          "b3_precision": 0.9834594765058343,
+          "b3_recall": 0.9378706436919537,
+          "b3_f1": 0.9601241999792604
+        },
+        "no_type_guard": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3623,
+          "tp": 3540,
+          "fp_false_merge": 83,
+          "fn_missed_merge": 1685,
+          "pairwise_precision": 0.9770908087220536,
+          "pairwise_recall": 0.6775119617224881,
+          "pairwise_f1": 0.8001808318264014,
+          "b3_precision": 0.9853831598864713,
+          "b3_recall": 0.9378706436919537,
+          "b3_f1": 0.9610400215784639
+        }
+      }
+    },
+    "common_vs_full": {
+      "no_title_strip": {
+        "common_mentions_count": 3147,
+        "common_entities_count": 1214,
+        "full": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168
+        },
+        "variant": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25657,
+          "tp": 25572,
+          "fp_false_merge": 85,
+          "fn_missed_merge": 9078,
+          "pairwise_precision": 0.9966870639591534,
+          "pairwise_recall": 0.738008658008658,
+          "pairwise_f1": 0.8480607557994926,
+          "b3_precision": 0.9902234932740177,
+          "b3_recall": 0.8954358626939234,
+          "b3_f1": 0.9404473031179713
+        }
+      },
+      "containment_sim": {
+        "common_mentions_count": 2114,
+        "common_entities_count": 1122,
+        "full": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 3617,
+          "tp": 3540,
+          "fp_false_merge": 77,
+          "fn_missed_merge": 1685,
+          "pairwise_precision": 0.9787116394802322,
+          "pairwise_recall": 0.6775119617224881,
+          "pairwise_f1": 0.8007238181406922,
+          "b3_precision": 0.9865184484389784,
+          "b3_recall": 0.9378706436919537,
+          "b3_f1": 0.9615796473123028
+        },
+        "variant": {
+          "evaluated_mention_pairs": 2233441,
+          "gold_positive_pairs_evaluated": 5225,
+          "predicted_positive_pairs": 21972,
+          "tp": 3721,
+          "fp_false_merge": 18251,
+          "fn_missed_merge": 1504,
+          "pairwise_precision": 0.16935190242126344,
+          "pairwise_recall": 0.7121531100478469,
+          "pairwise_f1": 0.2736331213001434,
+          "b3_precision": 0.6511088162551758,
+          "b3_recall": 0.9544937609300188,
+          "b3_f1": 0.7741383971762424
+        }
+      },
+      "single_linkage": {
+        "common_mentions_count": 3147,
+        "common_entities_count": 1214,
+        "full": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168
+        },
+        "variant": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168
+        }
+      },
+      "unweighted_neigh": {
+        "common_mentions_count": 3147,
+        "common_entities_count": 1214,
+        "full": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168
+        },
+        "variant": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 26052,
+          "tp": 25756,
+          "fp_false_merge": 296,
+          "fn_missed_merge": 8894,
+          "pairwise_precision": 0.9886381083985875,
+          "pairwise_recall": 0.7433189033189033,
+          "pairwise_f1": 0.8486046588250798,
+          "b3_precision": 0.9865821150056989,
+          "b3_recall": 0.9014916440107595,
+          "b3_f1": 0.9421194787129573
+        }
+      },
+      "greedy_first_match": {
+        "common_mentions_count": 3142,
+        "common_entities_count": 1213,
+        "full": {
+          "evaluated_mention_pairs": 4934511,
+          "gold_positive_pairs_evaluated": 34640,
+          "predicted_positive_pairs": 25786,
+          "tp": 25705,
+          "fp_false_merge": 81,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9968587605677499,
+          "pairwise_recall": 0.7420612009237876,
+          "pairwise_f1": 0.8507927051269322,
+          "b3_precision": 0.9904201145767031,
+          "b3_recall": 0.9008770233006442,
+          "b3_f1": 0.9435288689098693
+        },
+        "variant": {
+          "evaluated_mention_pairs": 4934511,
+          "gold_positive_pairs_evaluated": 34640,
+          "predicted_positive_pairs": 25786,
+          "tp": 25705,
+          "fp_false_merge": 81,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9968587605677499,
+          "pairwise_recall": 0.7420612009237876,
+          "pairwise_f1": 0.8507927051269322,
+          "b3_precision": 0.9904201145767031,
+          "b3_recall": 0.9008770233006442,
+          "b3_f1": 0.9435288689098693
+        }
+      },
+      "no_temporal_guard": {
+        "common_mentions_count": 3147,
+        "common_entities_count": 1214,
+        "full": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168
+        },
+        "variant": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25835,
+          "tp": 25715,
+          "fp_false_merge": 120,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9953551383781691,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8502934611887245,
+          "b3_precision": 0.9876995475660875,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9423787059902645
+        }
+      },
+      "no_type_guard": {
+        "common_mentions_count": 3147,
+        "common_entities_count": 1214,
+        "full": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25806,
+          "tp": 25715,
+          "fp_false_merge": 91,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9964736882895451,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8507013365091968,
+          "b3_precision": 0.9897544146352539,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9433129981776168
+        },
+        "variant": {
+          "evaluated_mention_pairs": 4950231,
+          "gold_positive_pairs_evaluated": 34650,
+          "predicted_positive_pairs": 25812,
+          "tp": 25715,
+          "fp_false_merge": 97,
+          "fn_missed_merge": 8935,
+          "pairwise_precision": 0.9962420579575392,
+          "pairwise_recall": 0.7421356421356421,
+          "pairwise_f1": 0.8506169164103073,
+          "b3_precision": 0.9889917835580375,
+          "b3_recall": 0.9010345113475132,
+          "b3_f1": 0.9429664876376264
+        }
+      }
+    },
+    "fp_diffs_vs_full": {
+      "no_title_strip": {
+        "added_fp_top": [],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          }
+        ]
+      },
+      "containment_sim": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Công nhân Hà Nội",
+              "Hà Nội"
+            ],
+            "predicted_node": "HÀ NỘI",
+            "count": 95
+          },
+          {
+            "surfaces": [
+              "Hà Nội",
+              "Người dân ngoại thành Hà Nội"
+            ],
+            "predicted_node": "HÀ NỘI",
+            "count": 76
+          },
+          {
+            "surfaces": [
+              "Hà Nội",
+              "Quảng trường Nhà hát Lớn Hà Nội"
+            ],
+            "predicted_node": "HÀ NỘI",
+            "count": 57
+          },
+          {
+            "surfaces": [
+              "Khu Giải phóng Việt Bắc",
+              "cuộc hành quân đại quy mô vào vùng Việt Bắc"
+            ],
+            "predicted_node": "KHU GIẢI PHÓNG VIỆT BẮC",
+            "count": 48
+          },
+          {
+            "surfaces": [
+              "Bộ Chỉ huy chiến dịch",
+              "Bộ Tổng Tham mưu Quân đội Nhân dân Việt Nam"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 42
+          },
+          {
+            "surfaces": [
+              "Bộ Chỉ huy chiến dịch",
+              "Chính quyền thực dân Pháp"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 42
+          },
+          {
+            "surfaces": [
+              "Tuyên ngôn Độc lập",
+              "độc lập"
+            ],
+            "predicted_node": "ĐỘC LẬP",
+            "count": 42
+          },
+          {
+            "surfaces": [
+              "Hà Nội",
+              "Học sinh Hà Nội"
+            ],
+            "predicted_node": "HÀ NỘI",
+            "count": 38
+          },
+          {
+            "surfaces": [
+              "Hà Nội",
+              "thanh niên Hà Nội"
+            ],
+            "predicted_node": "HÀ NỘI",
+            "count": 38
+          },
+          {
+            "surfaces": [
+              "Bộ Tổng Tham mưu Quân đội Nhân dân Việt Nam",
+              "Chính quyền thực dân Pháp"
+            ],
+            "predicted_node": "CHÍNH PHỦ LÂM THỜI NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 36
+          }
+        ],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "Đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "CÁC ĐƠN VỊ GIẢI PHÓNG QUÂN CỦA VIỆT MINH",
+            "count": 10
+          },
+          {
+            "surfaces": [
+              "kho thóc của Nhật",
+              "kho thóc gạo của Nhật"
+            ],
+            "predicted_node": "KHO THÓC CỦA NHẬT",
+            "count": 8
+          },
+          {
+            "surfaces": [
+              "Vương Thừa Vũ",
+              "đồi Độc Lập"
+            ],
+            "predicted_node": "ĐỒI ĐỘC LẬP",
+            "count": 8
+          },
+          {
+            "surfaces": [
+              "Quân Tưởng Giới Thạch",
+              "quân đội Tưởng Giới Thạch"
+            ],
+            "predicted_node": "QUÂN ĐỘI TƯỞNG GIỚI THẠCH",
+            "count": 7
+          },
+          {
+            "surfaces": [
+              "Trung Hoa Dân quốc",
+              "Trung Hoa Quốc dân Đảng"
+            ],
+            "predicted_node": "TRUNG HOA DÂN QUỐC",
+            "count": 6
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Các đơn vị Giải phóng quân của Việt Minh",
+              "đơn vị Giải phóng quân của Việt Minh"
+            ],
+            "predicted_node": "CÁC ĐƠN VỊ GIẢI PHÓNG QUÂN CỦA VIỆT MINH",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "các kho thóc của Nhật",
+              "kho thóc gạo của Nhật"
+            ],
+            "predicted_node": "KHO THÓC CỦA NHẬT",
+            "count": 4
+          },
+          {
+            "surfaces": [
+              "Henri Roussel de Courcy",
+              "quân đội"
+            ],
+            "predicted_node": "QUÂN ĐỘI",
+            "count": 4
+          }
+        ]
+      },
+      "single_linkage": {
+        "added_fp_top": [],
+        "removed_fp_top": []
+      },
+      "unweighted_neigh": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Quân Pháp",
+              "gần 11.000 quân Pháp còn lại"
+            ],
+            "predicted_node": "QUÂN PHÁP",
+            "count": 109
+          },
+          {
+            "surfaces": [
+              "Điện Biên Phủ",
+              "đồi A1"
+            ],
+            "predicted_node": "ĐIỆN BIÊN PHỦ",
+            "count": 41
+          },
+          {
+            "surfaces": [
+              "gần 11.000 quân Pháp còn lại",
+              "quân Pháp"
+            ],
+            "predicted_node": "QUÂN PHÁP",
+            "count": 26
+          },
+          {
+            "surfaces": [
+              "Chợ Rã (Ngân Sơn)",
+              "Tuyên Quang"
+            ],
+            "predicted_node": "TUYÊN QUANG",
+            "count": 8
+          },
+          {
+            "surfaces": [
+              "Lực lượng Pháp",
+              "Lực lượng Pháp ở Điện Biên Phủ"
+            ],
+            "predicted_node": "LỰC LƯỢNG PHÁP Ở ĐIỆN BIÊN PHỦ",
+            "count": 8
+          },
+          {
+            "surfaces": [
+              "Hải Ninh",
+              "Trần Quốc Hoàn"
+            ],
+            "predicted_node": "HẢI NINH",
+            "count": 6
+          },
+          {
+            "surfaces": [
+              "Lực lượng Pháp ở Điện Biên Phủ",
+              "lực lượng Pháp"
+            ],
+            "predicted_node": "LỰC LƯỢNG PHÁP Ở ĐIỆN BIÊN PHỦ",
+            "count": 6
+          },
+          {
+            "surfaces": [
+              "lòng chảo Điện Biên",
+              "đồi A1"
+            ],
+            "predicted_node": "ĐIỆN BIÊN PHỦ",
+            "count": 1
+          }
+        ],
+        "removed_fp_top": []
+      },
+      "greedy_first_match": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          }
+        ],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          }
+        ]
+      },
+      "no_temporal_guard": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Pháp",
+              "Tổng thống Pháp"
+            ],
+            "predicted_node": "PHÁP",
+            "count": 110
+          },
+          {
+            "surfaces": [
+              "Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 95
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 19
+          },
+          {
+            "surfaces": [
+              "Quân Trung Hoa Dân quốc",
+              "Trung Hoa Quốc dân Đảng"
+            ],
+            "predicted_node": "TRUNG HOA DÂN QUỐC",
+            "count": 12
+          },
+          {
+            "surfaces": [
+              "Quân Trung Hoa Dân quốc",
+              "Trung Hoa Dân quốc"
+            ],
+            "predicted_node": "TRUNG HOA DÂN QUỐC",
+            "count": 8
+          },
+          {
+            "surfaces": [
+              "Bộ đội Việt Nam",
+              "Mỗi bộ đội Việt Nam"
+            ],
+            "predicted_node": "MỖI BỘ ĐỘI VIỆT NAM",
+            "count": 6
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Trung Hoa Quốc dân Đảng",
+              "quân Trung Hoa Dân quốc"
+            ],
+            "predicted_node": "TRUNG HOA DÂN QUỐC",
+            "count": 3
+          }
+        ],
+        "removed_fp_top": [
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa",
+              "nước Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 5
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Việt Nam Dân chủ Cộng hòa",
+              "Thủ tướng Việt Nam Dân chủ Cộng hòa"
+            ],
+            "predicted_node": "NƯỚC VIỆT NAM DÂN CHỦ CỘNG HÒA",
+            "count": 1
+          }
+        ]
+      },
+      "no_type_guard": {
+        "added_fp_top": [
+          {
+            "surfaces": [
+              "Chủ tịch nước Tôn Đức Thắng",
+              "phong trào Việt Minh"
+            ],
+            "predicted_node": "CHỦ TỊCH NƯỚC TÔN ĐỨC THẮNG",
+            "count": 4
+          },
+          {
+            "surfaces": [
+              "Chủ tịch nước Tôn Đức Thắng",
+              "Phong trào Việt Minh"
+            ],
+            "predicted_node": "CHỦ TỊCH NƯỚC TÔN ĐỨC THẮNG",
+            "count": 2
+          }
+        ],
+        "removed_fp_top": []
+      }
+    }
+  }
+}

@@ -1,0 +1,571 @@
+{
+  "config": {
+    "llm_model": "gpt-4.1-mini",
+    "embed_model": "nomic-embed-text:latest",
+    "embed_dim": 768,
+    "query_mode": "simrag",
+    "alignment_thresholds": {
+      "thres_sim": 0.8,
+      "thres_map": 0.8,
+      "min_shared_neighbors": 2,
+      "prior": 0.2
+    },
+    "corpus_docs": 11,
+    "full_questions": 176,
+    "audited_questions": 109,
+    "excluded_by_reason": {
+      "duplicate_stem_conflicting_gold_without_options": 24,
+      "explicit_date_after_1945": 41,
+      "manual_gold_key_error": 2
+    },
+    "judge": {
+      "judge_model": "gpt-4.1-mini",
+      "judge_temperature": 0,
+      "full_count": 176,
+      "audited_count": 109,
+      "new_api_calls": 176,
+      "judge_wall_seconds": 212.96
+    }
+  },
+  "kg_stats": {
+    "minirag": {
+      "method": "minirag",
+      "label": "MiniRAG (CRA OFF)",
+      "nodes": 2336,
+      "edges": 2231,
+      "avg_degree": 1.9101,
+      "connected_components": 532,
+      "isolated_nodes": 402,
+      "alias_total": 2173,
+      "renamed_to_edges": 0,
+      "chunk_count": 80,
+      "doc_count": 11,
+      "index_wall_seconds": 529.07,
+      "documents": [
+        "Overview/Vietnam_History_Summary_Wiki.txt",
+        "VN_1930_1945/1945_Famine.txt",
+        "VN_1930_1945/August_Revolution_General_Uprising.txt",
+        "VN_1930_1945/Ba_To_Uprising.txt",
+        "VN_1930_1945/Bac_Son_Uprising.txt",
+        "VN_1930_1945/Battle_of_Phai_Khat_and_Na_Ngan.txt",
+        "VN_1930_1945/Nam_Ky_Uprising.txt",
+        "VN_1930_1945/Phu_Rieng_Do.txt",
+        "VN_1930_1945/Viet_Minh.txt",
+        "VN_1930_1945/Xo_Viet_Nghe_Tinh.txt",
+        "VN_1930_1945/Yen_Bai_Uprising.txt"
+      ]
+    },
+    "cra": {
+      "method": "cra",
+      "label": "CRA v1 (Strict-AA OFF)",
+      "nodes": 2166,
+      "edges": 2200,
+      "avg_degree": 2.0314,
+      "connected_components": 448,
+      "isolated_nodes": 351,
+      "alias_total": 2312,
+      "renamed_to_edges": 47,
+      "chunk_count": 80,
+      "doc_count": 11,
+      "index_wall_seconds": 85.73,
+      "documents": [
+        "Overview/Vietnam_History_Summary_Wiki.txt",
+        "VN_1930_1945/1945_Famine.txt",
+        "VN_1930_1945/August_Revolution_General_Uprising.txt",
+        "VN_1930_1945/Ba_To_Uprising.txt",
+        "VN_1930_1945/Bac_Son_Uprising.txt",
+        "VN_1930_1945/Battle_of_Phai_Khat_and_Na_Ngan.txt",
+        "VN_1930_1945/Nam_Ky_Uprising.txt",
+        "VN_1930_1945/Phu_Rieng_Do.txt",
+        "VN_1930_1945/Viet_Minh.txt",
+        "VN_1930_1945/Xo_Viet_Nghe_Tinh.txt",
+        "VN_1930_1945/Yen_Bai_Uprising.txt"
+      ]
+    },
+    "tama": {
+      "method": "tama",
+      "label": "TAMA (Smoothed AA)",
+      "nodes": 2264,
+      "edges": 2217,
+      "avg_degree": 1.9585,
+      "connected_components": 500,
+      "isolated_nodes": 380,
+      "alias_total": 1033,
+      "renamed_to_edges": 19,
+      "chunk_count": 80,
+      "doc_count": 11,
+      "index_wall_seconds": 328.63,
+      "documents": [
+        "Overview/Vietnam_History_Summary_Wiki.txt",
+        "VN_1930_1945/1945_Famine.txt",
+        "VN_1930_1945/August_Revolution_General_Uprising.txt",
+        "VN_1930_1945/Ba_To_Uprising.txt",
+        "VN_1930_1945/Bac_Son_Uprising.txt",
+        "VN_1930_1945/Battle_of_Phai_Khat_and_Na_Ngan.txt",
+        "VN_1930_1945/Nam_Ky_Uprising.txt",
+        "VN_1930_1945/Phu_Rieng_Do.txt",
+        "VN_1930_1945/Viet_Minh.txt",
+        "VN_1930_1945/Xo_Viet_Nghe_Tinh.txt",
+        "VN_1930_1945/Yen_Bai_Uprising.txt"
+      ]
+    }
+  },
+  "audited_109": {
+    "methods": {
+      "minirag": {
+        "label": "MiniRAG (CRA OFF)",
+        "nodes": 2336,
+        "edges": 2231,
+        "n": 109,
+        "correct": 70,
+        "errors": 32,
+        "abstains": 7,
+        "accuracy": 0.6422018348623854,
+        "error_rate": 0.29357798165137616,
+        "abstain_rate": 0.06422018348623854,
+        "mean_latency_s": 9.940979816513762,
+        "median_latency_s": 9.9326,
+        "failed_answers": 0
+      },
+      "cra": {
+        "label": "CRA v1 (Strict-AA OFF)",
+        "nodes": 2166,
+        "edges": 2200,
+        "n": 109,
+        "correct": 71,
+        "errors": 30,
+        "abstains": 8,
+        "accuracy": 0.6513761467889908,
+        "error_rate": 0.27522935779816515,
+        "abstain_rate": 0.07339449541284404,
+        "mean_latency_s": 8.097030275229358,
+        "median_latency_s": 7.5445,
+        "failed_answers": 0
+      },
+      "tama": {
+        "label": "TAMA (Smoothed AA)",
+        "nodes": 2264,
+        "edges": 2217,
+        "n": 109,
+        "correct": 71,
+        "errors": 33,
+        "abstains": 5,
+        "accuracy": 0.6513761467889908,
+        "error_rate": 0.30275229357798167,
+        "abstain_rate": 0.045871559633027525,
+        "mean_latency_s": 6.847810091743119,
+        "median_latency_s": 6.5709,
+        "failed_answers": 0
+      }
+    },
+    "paired_tests": {
+      "cra_vs_minirag": {
+        "label": "CRA v1 vs MiniRAG",
+        "delta_acc_pp": 0.9174311926605505,
+        "ci95_pp": [
+          -3.669724770642202,
+          5.5045871559633035
+        ],
+        "delta_err_pp": -1.834862385321101,
+        "improved": 4,
+        "regressed": 3,
+        "ties": 102,
+        "mcnemar_p": 1.0
+      },
+      "tama_vs_minirag": {
+        "label": "TAMA vs MiniRAG",
+        "delta_acc_pp": 0.9174311926605505,
+        "ci95_pp": [
+          -3.669724770642202,
+          5.5045871559633035
+        ],
+        "delta_err_pp": 0.9174311926605505,
+        "improved": 4,
+        "regressed": 3,
+        "ties": 102,
+        "mcnemar_p": 1.0
+      },
+      "tama_vs_cra": {
+        "label": "TAMA vs CRA v1",
+        "delta_acc_pp": 0.0,
+        "ci95_pp": [
+          -5.5045871559633035,
+          5.5045871559633035
+        ],
+        "delta_err_pp": 2.7522935779816518,
+        "improved": 5,
+        "regressed": 5,
+        "ties": 99,
+        "mcnemar_p": 1.0
+      }
+    }
+  },
+  "full_176": {
+    "methods": {
+      "minirag": {
+        "label": "MiniRAG (CRA OFF)",
+        "nodes": 2336,
+        "edges": 2231,
+        "n": 176,
+        "correct": 100,
+        "errors": 53,
+        "abstains": 23,
+        "accuracy": 0.5681818181818182,
+        "error_rate": 0.30113636363636365,
+        "abstain_rate": 0.13068181818181818,
+        "mean_latency_s": 10.075518181818182,
+        "median_latency_s": 10.0168,
+        "failed_answers": 0
+      },
+      "cra": {
+        "label": "CRA v1 (Strict-AA OFF)",
+        "nodes": 2166,
+        "edges": 2200,
+        "n": 176,
+        "correct": 99,
+        "errors": 52,
+        "abstains": 25,
+        "accuracy": 0.5625,
+        "error_rate": 0.29545454545454547,
+        "abstain_rate": 0.14204545454545456,
+        "mean_latency_s": 8.325920454545454,
+        "median_latency_s": 7.8727,
+        "failed_answers": 0
+      },
+      "tama": {
+        "label": "TAMA (Smoothed AA)",
+        "nodes": 2264,
+        "edges": 2217,
+        "n": 176,
+        "correct": 102,
+        "errors": 49,
+        "abstains": 25,
+        "accuracy": 0.5795454545454546,
+        "error_rate": 0.2784090909090909,
+        "abstain_rate": 0.14204545454545456,
+        "mean_latency_s": 7.163057386363636,
+        "median_latency_s": 6.8363,
+        "failed_answers": 0
+      }
+    },
+    "paired_tests": {
+      "cra_vs_minirag": {
+        "label": "CRA v1 vs MiniRAG",
+        "delta_acc_pp": -0.5681818181818182,
+        "ci95_pp": [
+          -4.545454545454546,
+          2.840909090909091
+        ],
+        "delta_err_pp": -0.5681818181818182,
+        "improved": 5,
+        "regressed": 6,
+        "ties": 165,
+        "mcnemar_p": 1.0
+      },
+      "tama_vs_minirag": {
+        "label": "TAMA vs MiniRAG",
+        "delta_acc_pp": 1.1363636363636365,
+        "ci95_pp": [
+          -2.840909090909091,
+          5.113636363636364
+        ],
+        "delta_err_pp": -2.272727272727273,
+        "improved": 7,
+        "regressed": 5,
+        "ties": 164,
+        "mcnemar_p": 0.7744140625
+      },
+      "tama_vs_cra": {
+        "label": "TAMA vs CRA v1",
+        "delta_acc_pp": 1.7045454545454544,
+        "ci95_pp": [
+          -2.840909090909091,
+          5.681818181818182
+        ],
+        "delta_err_pp": -1.7045454545454544,
+        "improved": 9,
+        "regressed": 6,
+        "ties": 161,
+        "mcnemar_p": 0.60723876953125
+      }
+    }
+  },
+  "case_studies_audited": {
+    "tama_wins_both": [
+      {
+        "row_id": 67,
+        "question": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là",
+        "gold": "Đảng Cộng sản Việt Nam.",
+        "minirag_ans": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Đông Dương.",
+        "cra_ans": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Đông Dương.",
+        "tama_ans": "Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Việt Nam.",
+        "minirag_acc": false,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": true,
+        "cra_err": true,
+        "tama_err": false
+      },
+      {
+        "row_id": 154,
+        "question": "Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định",
+        "gold": "thành lập Mặt trận Việt Nam độc lập đồng minh.",
+        "minirag_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Mặt trận dân tộc thống nhất riêng cho mỗi nước Việt Nam, Lào, Campuchia, trong đó thành lập Việt Nam Độc lập Đồng minh (Việt Minh) nhằm tập hợp các tầng lớp nhân dân, các đảng phái cách mạng và đoàn thể dân chúng yêu nước để đánh đuổi thực dân Pháp và phát xít Nhật, giành độc lập cho Việt Nam.",
+        "cra_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Việt Nam Độc lập Đồng minh (Việt Minh) như một mặt trận dân tộc thống nhất riêng cho mỗi nước Việt Nam, Lào, Campuchia nhằm tập trung vào nhiệm vụ giải phóng dân tộc.",
+        "tama_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Việt Nam Độc lập Đồng minh (Việt Minh) như một mặt trận dân tộc thống nhất riêng cho Việt Nam nhằm tập trung vào nhiệm vụ giải phóng dân tộc.",
+        "minirag_acc": false,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": true,
+        "cra_err": true,
+        "tama_err": false
+      }
+    ],
+    "tama_wins_minirag": [
+      {
+        "row_id": 67,
+        "question": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là",
+        "gold": "Đảng Cộng sản Việt Nam.",
+        "minirag_ans": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Đông Dương.",
+        "cra_ans": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Đông Dương.",
+        "tama_ans": "Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Việt Nam.",
+        "minirag_acc": false,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": true,
+        "cra_err": true,
+        "tama_err": false
+      },
+      {
+        "row_id": 142,
+        "question": "Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8-1945), Nhân dân Việt Nam đã thực hiện phong trào nào sau đây",
+        "gold": "Phá kho thóc, giải quyết nạn đói.",
+        "minirag_ans": "Trong khởi nghĩa từng phần từ tháng 3 đến giữa tháng 8-1945, nhân dân Việt Nam đã thực hiện phong trào xuống đường biểu tình, rải truyền đơn, bãi khóa, đình công, bãi thị đến việc phát động chiến tranh du kích, phá đường, cầu cống để ngăn quân Pháp đàn áp. Không có thông tin cụ thể về các phong trào A, B, C, D trong giai đoạn này.",
+        "cra_ans": "Trong khởi nghĩa từng phần từ tháng 3 đến giữa tháng 8-1945, Nhân dân Việt Nam đã thực hiện phong trào phá kho thóc, giải quyết nạn đói. (Đáp án A)",
+        "tama_ans": "Trong khởi nghĩa từng phần từ tháng 3 đến giữa tháng 8-1945, nhân dân Việt Nam đã thực hiện phong trào A. Phá kho thóc, giải quyết nạn đói.",
+        "minirag_acc": false,
+        "cra_acc": true,
+        "tama_acc": true,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": false
+      },
+      {
+        "row_id": 154,
+        "question": "Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định",
+        "gold": "thành lập Mặt trận Việt Nam độc lập đồng minh.",
+        "minirag_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Mặt trận dân tộc thống nhất riêng cho mỗi nước Việt Nam, Lào, Campuchia, trong đó thành lập Việt Nam Độc lập Đồng minh (Việt Minh) nhằm tập hợp các tầng lớp nhân dân, các đảng phái cách mạng và đoàn thể dân chúng yêu nước để đánh đuổi thực dân Pháp và phát xít Nhật, giành độc lập cho Việt Nam.",
+        "cra_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Việt Nam Độc lập Đồng minh (Việt Minh) như một mặt trận dân tộc thống nhất riêng cho mỗi nước Việt Nam, Lào, Campuchia nhằm tập trung vào nhiệm vụ giải phóng dân tộc.",
+        "tama_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Việt Nam Độc lập Đồng minh (Việt Minh) như một mặt trận dân tộc thống nhất riêng cho Việt Nam nhằm tập trung vào nhiệm vụ giải phóng dân tộc.",
+        "minirag_acc": false,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": true,
+        "cra_err": true,
+        "tama_err": false
+      },
+      {
+        "row_id": 172,
+        "question": "Theo quyết định của Hội nghị Ianta (tháng 2 - 1945), Liên Xô không được phân chia phạm vi ảnh hưởng ở địa bàn nào sau đây",
+        "gold": "Tây Á.",
+        "minirag_ans": "Theo dữ liệu cung cấp, không có thông tin cụ thể về quyết định của Hội nghị Ianta (tháng 2 - 1945) liên quan đến việc phân chia phạm vi ảnh hưởng của Liên Xô ở các địa bàn Tây Á, Đông Âu, Đông Đức hay Đông Béclin. Vì vậy, không thể xác định đáp án đúng dựa trên dữ liệu hiện có.",
+        "cra_ans": "Theo quyết định của Hội nghị Ianta (tháng 2 - 1945), Liên Xô không được phân chia phạm vi ảnh hưởng ở địa bàn Tây Á.",
+        "tama_ans": "Theo quyết định của Hội nghị Ianta (tháng 2 - 1945), Liên Xô không được phân chia phạm vi ảnh hưởng ở địa bàn Tây Á.",
+        "minirag_acc": false,
+        "cra_acc": true,
+        "tama_acc": true,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": false
+      }
+    ],
+    "tama_wins_cra": [
+      {
+        "row_id": 5,
+        "question": "Ở Việt Nam, trong phong trào cách mạng 1930 - 1931, nhân dân Nghệ An và Hà Tĩnh đã thành lập",
+        "gold": "Chính quyền Xô viết.",
+        "minirag_ans": "Nhân dân Nghệ An và Hà Tĩnh đã thành lập các chính quyền Xô viết (Xô viết Nghệ Tĩnh) trong phong trào cách mạng 1930 - 1931.",
+        "cra_ans": "Trong phong trào cách mạng 1930 - 1931, nhân dân Nghệ An và Hà Tĩnh đã thành lập phong trào Xô Viết Nghệ Tĩnh, một phong trào cách mạng kiểu soviet của công nhân và nông dân chống lại chính quyền thực dân Pháp.",
+        "tama_ans": "Trong phong trào cách mạng 1930 - 1931, nhân dân Nghệ An và Hà Tĩnh đã thành lập phong trào Xô Viết Nghệ Tĩnh, một phong trào cách mạng kiểu soviet của công nhân và nông dân, thiết lập các chính quyền địa phương theo mô hình soviet chống lại thực dân Pháp.",
+        "minirag_acc": true,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": false
+      },
+      {
+        "row_id": 67,
+        "question": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là",
+        "gold": "Đảng Cộng sản Việt Nam.",
+        "minirag_ans": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Đông Dương.",
+        "cra_ans": "Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Đông Dương.",
+        "tama_ans": "Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là Đảng Cộng sản Việt Nam.",
+        "minirag_acc": false,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": true,
+        "cra_err": true,
+        "tama_err": false
+      },
+      {
+        "row_id": 95,
+        "question": "Cuộc vận động dân chủ 1936-1939 ở Việt Nam là phong trào cách mạng vì một trong những lí do nào sau đây",
+        "gold": "Là một bước thắng lợi để tiến lên hoàn thành giải phóng dân tộc.",
+        "minirag_ans": "Cuộc vận động dân chủ 1936-1939 ở Việt Nam là phong trào cách mạng vì: A. Là một bước thắng lợi để tiến lên hoàn thành giải phóng dân tộc.",
+        "cra_ans": "Cuộc vận động dân chủ 1936-1939 ở Việt Nam là phong trào cách mạng vì một trong những lí do sau đây: C. Bước đầu thành lập được các hội Cứu quốc ở một số địa phương.",
+        "tama_ans": "Cuộc vận động dân chủ 1936-1939 ở Việt Nam là phong trào cách mạng vì: A. Là một bước thắng lợi để tiến lên hoàn thành giải phóng dân tộc.",
+        "minirag_acc": true,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": false,
+        "cra_err": true,
+        "tama_err": false
+      },
+      {
+        "row_id": 116,
+        "question": "Ở Việt Nam, phong trào cách mạng 1930-1931 là bước phát triển mới về chất so với các phong trào đấu tranh trước đó vì một trong những lí do nào sau đây",
+        "gold": "Xuất hiện liên minh của các lực lượng cách mạng chủ lực.",
+        "minirag_ans": "A. Xuất hiện liên minh của các lực lượng cách mạng chủ lực.",
+        "cra_ans": "C. Dùng phương pháp bạo lực để đánh đổ kẻ thù của dân tộc.",
+        "tama_ans": "Phong trào cách mạng 1930-1931 ở Việt Nam là bước phát triển mới về chất so với các phong trào đấu tranh trước đó vì: A. Xuất hiện liên minh của các lực lượng cách mạng chủ lực.",
+        "minirag_acc": true,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": false,
+        "cra_err": true,
+        "tama_err": false
+      },
+      {
+        "row_id": 154,
+        "question": "Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định",
+        "gold": "thành lập Mặt trận Việt Nam độc lập đồng minh.",
+        "minirag_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Mặt trận dân tộc thống nhất riêng cho mỗi nước Việt Nam, Lào, Campuchia, trong đó thành lập Việt Nam Độc lập Đồng minh (Việt Minh) nhằm tập hợp các tầng lớp nhân dân, các đảng phái cách mạng và đoàn thể dân chúng yêu nước để đánh đuổi thực dân Pháp và phát xít Nhật, giành độc lập cho Việt Nam.",
+        "cra_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Việt Nam Độc lập Đồng minh (Việt Minh) như một mặt trận dân tộc thống nhất riêng cho mỗi nước Việt Nam, Lào, Campuchia nhằm tập trung vào nhiệm vụ giải phóng dân tộc.",
+        "tama_ans": "Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định thành lập Việt Nam Độc lập Đồng minh (Việt Minh) như một mặt trận dân tộc thống nhất riêng cho Việt Nam nhằm tập trung vào nhiệm vụ giải phóng dân tộc.",
+        "minirag_acc": false,
+        "cra_acc": false,
+        "tama_acc": true,
+        "minirag_err": true,
+        "cra_err": true,
+        "tama_err": false
+      }
+    ],
+    "tama_regresses_minirag": [
+      {
+        "row_id": 27,
+        "question": "Ở Việt Nam, Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3-1945) chưa phát động toàn dân tổng khởi nghĩa giành chính quyền vì một trong những lí do nào sau đây",
+        "gold": "Đối tượng chính của cách mạng chưa suy yếu cực độ.",
+        "minirag_ans": "Lý do Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3-1945) chưa phát động tổng khởi nghĩa là vì đối tượng chính của cách mạng chưa suy yếu cực độ. Đáp án đúng là B.",
+        "cra_ans": "Lí do Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3-1945) chưa phát động tổng khởi nghĩa giành chính quyền là vì đối tượng chính của cách mạng chưa suy yếu cực độ. Đáp án đúng là B.",
+        "tama_ans": "C. Phe Đồng minh chưa giành được thắng lợi lớn trên chiến trường.",
+        "minirag_acc": true,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": true
+      },
+      {
+        "row_id": 68,
+        "question": "Năm 1945 ở Việt Nam, khởi nghĩa từng phần có đóng góp nào sau đây đối với cuộc Tổng khởi nghĩa tháng Tám",
+        "gold": "Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.",
+        "minirag_ans": "Đáp án đúng là A. Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.",
+        "cra_ans": "Năm 1945 ở Việt Nam, khởi nghĩa từng phần đã có đóng góp là: A. Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.",
+        "tama_ans": "Năm 1945 ở Việt Nam, khởi nghĩa từng phần có đóng góp là: A. Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng. B. Giành được chính quyền ở một số thành phố lớn, mở rộng căn cứ địa cách mạng.",
+        "minirag_acc": true,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": true
+      },
+      {
+        "row_id": 158,
+        "question": "Trong phong trào giải phóng dân tộc 1939-1945, Nhân dân Việt Nam đã:",
+        "gold": "xây dựng Mặt trận Việt Minh.",
+        "minirag_ans": "Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã nổi dậy chống lại thực dân Pháp và đế quốc Nhật, tham gia các cuộc khởi nghĩa như Khởi nghĩa Bắc Sơn (1940), thành lập Việt Minh (1941) dưới sự lãnh đạo của Đảng Cộng sản Đông Dương nhằm giành độc lập dân tộc, tổ chức các lực lượng vũ trang và phong trào cách mạng để đấu tranh giải phóng đất nước khỏi ách đô hộ và chiếm đóng.",
+        "cra_ans": "Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã tham gia các hoạt động chống thực dân Pháp và phát xít Nhật, ủng hộ và tham gia Việt Minh, tổ chức các cuộc khởi nghĩa như Khởi nghĩa Ba Tơ, Khởi nghĩa Bắc Sơn, và Cách mạng Tháng Tám năm 1945 để giành độc lập, đồng thời đấu tranh chống lại chính quyền bù nhìn và các lực lượng chiếm đóng, góp phần thành lập nước Việt Nam Dân chủ Cộng hòa.",
+        "tama_ans": "Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã tham gia vào Việt Minh, một liên minh độc lập dân tộc do Đảng Cộng sản Đông Dương lãnh đạo, đấu tranh chống lại thực dân Pháp và phát xít Nhật, tổ chức các cuộc khởi nghĩa, mít-tinh, và các hoạt động kháng chiến nhằm giành độc lập cho đất nước. Việt Minh đã huy động các tầng lớp nhân dân, bao gồm công nhân, nông dân, trí thức, thanh niên, và các tổ chức quần chúng để đấu tranh chính trị và quân sự, đồng thời thực hiện các chính sách xã hội như xóa bỏ thuế thân, cải cách ruộng đất, và bảo vệ quyền lợi người dân. Phong trào culminated với Cách mạng Tháng Tám năm 1945, giành chính quyền và tuyên bố độc lập thành lập nước Việt Nam Dân chủ Cộng hòa.",
+        "minirag_acc": true,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": false
+      }
+    ],
+    "tama_regresses_cra": [
+      {
+        "row_id": 27,
+        "question": "Ở Việt Nam, Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3-1945) chưa phát động toàn dân tổng khởi nghĩa giành chính quyền vì một trong những lí do nào sau đây",
+        "gold": "Đối tượng chính của cách mạng chưa suy yếu cực độ.",
+        "minirag_ans": "Lý do Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3-1945) chưa phát động tổng khởi nghĩa là vì đối tượng chính của cách mạng chưa suy yếu cực độ. Đáp án đúng là B.",
+        "cra_ans": "Lí do Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3-1945) chưa phát động tổng khởi nghĩa giành chính quyền là vì đối tượng chính của cách mạng chưa suy yếu cực độ. Đáp án đúng là B.",
+        "tama_ans": "C. Phe Đồng minh chưa giành được thắng lợi lớn trên chiến trường.",
+        "minirag_acc": true,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": true
+      },
+      {
+        "row_id": 68,
+        "question": "Năm 1945 ở Việt Nam, khởi nghĩa từng phần có đóng góp nào sau đây đối với cuộc Tổng khởi nghĩa tháng Tám",
+        "gold": "Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.",
+        "minirag_ans": "Đáp án đúng là A. Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.",
+        "cra_ans": "Năm 1945 ở Việt Nam, khởi nghĩa từng phần đã có đóng góp là: A. Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.",
+        "tama_ans": "Năm 1945 ở Việt Nam, khởi nghĩa từng phần có đóng góp là: A. Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng. B. Giành được chính quyền ở một số thành phố lớn, mở rộng căn cứ địa cách mạng.",
+        "minirag_acc": true,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": true
+      },
+      {
+        "row_id": 104,
+        "question": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10-1930) xác định nhiệm vụ chiến lược của cách mạng Việt Nam là",
+        "gold": "đánh đổ phong kiến, đế quốc.",
+        "minirag_ans": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10-1930) xác định nhiệm vụ chiến lược của cách mạng Việt Nam là đấu tranh giành độc lập dân tộc và tiến hành cách mạng vô sản.",
+        "cra_ans": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10-1930) xác định nhiệm vụ chiến lược của cách mạng Việt Nam là cách mạng dân tộc dân chủ nhân dân, nhằm đánh đổ thực dân Pháp và phong kiến, giành độc lập dân tộc và tiến tới xây dựng chủ nghĩa xã hội.",
+        "tama_ans": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10-1930) xác định nhiệm vụ chiến lược của cách mạng Việt Nam là đấu tranh giành độc lập dân tộc và tiến hành cách mạng vô sản để giải phóng giai cấp công nhân và nhân dân lao động khỏi ách thống trị của thực dân và phong kiến.",
+        "minirag_acc": false,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": true,
+        "cra_err": false,
+        "tama_err": true
+      },
+      {
+        "row_id": 121,
+        "question": "Ở Việt Nam, phong trào cách mạng 1930-1931 là bước phát triển mới về chất so với các phong trào đấu tranh trước đó là ở một trong những điểm nào sau đây",
+        "gold": "Có tổ chức lãnh đạo thống nhất trên cả nước.",
+        "minirag_ans": "Phong trào cách mạng 1930-1931 ở Việt Nam là bước phát triển mới về chất so với các phong trào đấu tranh trước đó ở điểm: C. Dùng phương pháp bạo lực để đánh đổ kẻ thù.",
+        "cra_ans": "Phong trào cách mạng 1930-1931 ở Việt Nam là bước phát triển mới về chất so với các phong trào đấu tranh trước đó ở điểm: A. Có tổ chức lãnh đạo thống nhất trên cả nước.",
+        "tama_ans": "Phong trào cách mạng 1930-1931 ở Việt Nam là bước phát triển mới về chất ở điểm: B. Thành lập được chính quyền của toàn dân tộc.",
+        "minirag_acc": false,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": true,
+        "cra_err": false,
+        "tama_err": true
+      },
+      {
+        "row_id": 158,
+        "question": "Trong phong trào giải phóng dân tộc 1939-1945, Nhân dân Việt Nam đã:",
+        "gold": "xây dựng Mặt trận Việt Minh.",
+        "minirag_ans": "Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã nổi dậy chống lại thực dân Pháp và đế quốc Nhật, tham gia các cuộc khởi nghĩa như Khởi nghĩa Bắc Sơn (1940), thành lập Việt Minh (1941) dưới sự lãnh đạo của Đảng Cộng sản Đông Dương nhằm giành độc lập dân tộc, tổ chức các lực lượng vũ trang và phong trào cách mạng để đấu tranh giải phóng đất nước khỏi ách đô hộ và chiếm đóng.",
+        "cra_ans": "Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã tham gia các hoạt động chống thực dân Pháp và phát xít Nhật, ủng hộ và tham gia Việt Minh, tổ chức các cuộc khởi nghĩa như Khởi nghĩa Ba Tơ, Khởi nghĩa Bắc Sơn, và Cách mạng Tháng Tám năm 1945 để giành độc lập, đồng thời đấu tranh chống lại chính quyền bù nhìn và các lực lượng chiếm đóng, góp phần thành lập nước Việt Nam Dân chủ Cộng hòa.",
+        "tama_ans": "Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã tham gia vào Việt Minh, một liên minh độc lập dân tộc do Đảng Cộng sản Đông Dương lãnh đạo, đấu tranh chống lại thực dân Pháp và phát xít Nhật, tổ chức các cuộc khởi nghĩa, mít-tinh, và các hoạt động kháng chiến nhằm giành độc lập cho đất nước. Việt Minh đã huy động các tầng lớp nhân dân, bao gồm công nhân, nông dân, trí thức, thanh niên, và các tổ chức quần chúng để đấu tranh chính trị và quân sự, đồng thời thực hiện các chính sách xã hội như xóa bỏ thuế thân, cải cách ruộng đất, và bảo vệ quyền lợi người dân. Phong trào culminated với Cách mạng Tháng Tám năm 1945, giành chính quyền và tuyên bố độc lập thành lập nước Việt Nam Dân chủ Cộng hòa.",
+        "minirag_acc": true,
+        "cra_acc": true,
+        "tama_acc": false,
+        "minirag_err": false,
+        "cra_err": false,
+        "tama_err": false
+      }
+    ]
+  }
+}

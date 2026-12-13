@@ -1,0 +1,2466 @@
+{
+  "b573702e66412d7167399dc9d208bb5c1315aa5f1231da6bc31ba6da403f9861": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "7f16ba8771fb43a80276b45189caf6f0135bdf1b3e9235d6c3f08dae1938ddc0": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "e437cf43ea37248104c8b786d6b962235c1f82a5c73014b8bf9b22754cab4db7": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "7ed6a93bdcffb5b88481e8d952603e576c4b5befc95d878b81a49072bcdfc932": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "fcb3d068ba9f4ec9cec63f91e6010bcface4c2e31f604b46036d82f11e8c441e": {
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "2c26d404765aad6b222dda85f369b62fa82ee2854692c475ea1535a87452257a": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "ced65a723cabb85632cb3a53c160eb1b26f60ffbf9628ed48ccee6eef7dffb49": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "f6feaa484bf34e321941d2148d3c3c1e9044c996f49afb253ae1b3aed71e3dc3": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "f0c9c6b66a35cac5b3e560fe9932cee445ce7eb5fe6672ca521b587706960f47": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "612c3bd19e6df6fc5e8fac6c487b8d5ba514c4f02c10fc613c07114ab8f78529": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "7206ba60c71c94b6d59a3aff5b8621d0e2e9d0a4a9746e41d57c93aa4b1f34ac": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "a7c8eb1c27a1209b1f49a020c8fcc5dad0f31d271b484ca49bb396d20044efe5": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "eaaff7084afdd877edf8525ffbecdc8d2959ea4be1b9c3217e34cbd72a8295c4": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "be48e5a4307ed6ede413c93ce0ab0bf02257fa097f333aabe7d6fe3fb7ffef20": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "f88290c7de3bb890af3670e2374d9ceac02f9b4241d39da955c6eb3b30925b03": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "f01434cc5816dde6ade699ca354485fc9cba6c2f55e6a8e9bf99d796c83ce5d2": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "7aee7b5ffc4df810c88c46d811b006d9fc22933b5547460b1b4b4b952164d276": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "22b208d5e2610655ea3a3672da4edce5690fdf65ec60e2b47d0685d0ae9d7431": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "b674ba68b9712551929543f30907305de820096ffe14e8b250b84641f4e544ec": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "0c49bc932c55c7a29bd0b10b0b3b8a35f53f61dff38f43700e72848ea5b7d802": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "c53540d04d16ad8d8b5b8fc28c7267a2b7bb6a38756b483ede4b176aa04ee19f": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "1ad302f3a982758799bec67132e0e4eef4757ecdd6b12669e53b27fa803ad1e1": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "98ca56b9ef945c50083977374335b1387af192f64affd5a6f803f7d695f6ad20": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "0e6772d3c8fffe8d386897009967c6befc1fdfe8af980de5ace7fa881d7aa669": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "b1cfa855ed6b00e27b76d4403f9d520693702b137b42da43e228e145e39cc4af": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "4fa39bce898241b250bd0d4620c21bf76fae8f4d68ddd941d82048a07725b22b": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "c641bdfb88e1ddc477812196750ad273884957c0f12025a31056b9c03c67b714": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "f0caa5a9d69a1247735194c26e3cb13c6295ee86fcc6351faf0bb674c9a7f35a": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "ff44b627fd5cda23e6feed05e8372db11393485ee5c878477139bea6cd9bb119": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "878d33307b5ca90bc2d6ddb023ab486231ed3a1bf18f89664073760767b496a5": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "df880bccd66a63c88ee70b3de62a50f55b63133b30f8bc032dbe34d9135a885e": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "a16b1ec751e29dc2de62007cd3b1a5fdd418d87debf3da128ca154a84a8f740f": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "39873a96fc0456f2336ffdeda1a6407174598f31c9bc68c9dd98177dd344a553": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "c011cdd6443b98d0a5155072a65a4053df10fd84ea7a1231959c7ecdbd3a6d3e": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "f88a59883b3f517141593b962253c58bb9e0c8239bbebf06d8070b2decea339a": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "07a614cbf9344c23a3aa5c6ecfe621bc4b8c12a2c4ba87ce666d19032f486f3a": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "43221f1b2442eca4eed9aff01095ef6e69f30f7f06bf707434ec220f6143756b": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "bce2749174a46200c0daa39e0cef1fda264ecb9b8f548d1bb9cc1f6b06c464f2": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "1e99096d7296c0c62ccfd92430901111e53809ee4520e81a10d2f0347d7aacaa": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "e0c0c8d10366f3a6ed75762ff9c7753c8bd577c30254c83b3b2f3587dd36a718": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "04335d7fe559680406e3df72a900f8f3e561840c81e9628d22ec5c2a001b8f25": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0f7d0729fefcc31f747dcc0392b27725985f4ed35a5e62ca3ddd170b9fb554a7": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "9b2e4ef26f9b244781fd08e18e442d872a008a30f56cd8f0997e25618c142929": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "562859134151facdf72e1015e104a2df042ec36d93fba0f82ac48ab87865111c": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "0a55be305e2dc28cecde0ea95bef81f5324719f84966f183fbadc704c4680ac8": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "1b1e8365be5fb8675794ed599bf3c2dd9b6d054b0bb6cbf93f8f66ced5f6a4cf": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "776387c3aeb87b5e6368b63da92567854070c59b1b2fe875e1a83589af251af2": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "f9fa12406f3f090c64906267891404c4c625c1ab1801e537680df15644653fed": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "5d0e2426b487d8dc04bbb8d5efe385e30d5b882431bcf856f6fd307c2b309464": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "22e2380b8d95de45cb8e373c11d956dd9120731e1536e3fdd453ccda9fb1be75": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "d469e8a7d8890f4cb93e76e9f90fbcbe4d7a30f164c94ff240cf41c1249799ca": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "56ceb2685198d86d32d7aa3e1af3b37106f4fecbcfd11c06985fbcff313b0521": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "101e0c39a3163d0fbc82b4000383cb26041465f1743aad23e4d672bce05d572b": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "5b1252df763839e45e1fea25489f8d894abbb23f78e9d7eb3475e8fb759c8019": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "12df5645d7cd0b597a16be5185f28f892916ffe944ae3bf0ccdcf806fffc34cb": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "6d5092dbf0091d3c4a1d9ca8a00e816cdd8990074d9864549693be6885fc2d52": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "b14d0d31b89ccc49ec009f03f6f06a1c1c3ffde2a030b02e6234bf89162b4084": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "1e36706b4aae2fb4c6fc730b988ea4ab79e48aeab86e743c439c1c9c77269d3d": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "357837075c59e7b7df144300012edd1d5fda2a24cc627387c9548d9f2e394c10": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "89a152c038c93c3d5b7352009dd4bb00d8c046c26a573fdf330b62a3fab23014": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "274a7f529db41a2839bc7c50d7e2f5fb93935d8e986a5dcd5847d18ba100a49a": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0bbc579e99f1062da52dd41d8efcb14be7c9dd9a8369d8029d6648a90a7f6753": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "d55b7e3ff0373ee678f871c9eb9ebb1934342ff4b941eacbc06f37e5686c4798": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "115cd903684fb24d291c89ef7c85255e8b0f85ac684583ac9d593dc3a8508ef6": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "398ba0d6eebf96390b4b34f91fd99bbb246e88ed720639863e0cbc701387e4aa": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "acd124c9beabc35334639e54b34e3e806c7a9cfc8edc9bddf4a5c4d2e35b5b5d": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "96e8cb6ffe0acc4c0d994b59615c69a267f99706f2490f63e109237ed9d97389": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "5db1b89043688fa0764a8bd8f865b95600cf49f783014b9607cc064544598337": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "46cfe823385cf222756bf863165442935b86fbf1e3a148438cfb82e8dc3169e8": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "394d7589fd722a7570ceeeb70244db2711ad56f36f8a891cfff4e717bfec5650": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "e1bedbdfae36789a18b58c1b37179ec5a557c379b1b25407852bc4cf97f8c476": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "7ccaba1baa6af0ef55b4bfd2b55589a319c58ad84a90f2a1721a4390e2a80bb0": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "ad60eed7ae9ac92e26e20ab4f406d07a98483276dbf7adb45db1c939acf6a5e4": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "41130baa5e9a67333361fcb6c1f270c089f10bdf293909eabe3f5a515afcfbf3": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "2ff909927f7a36c867fee679f5237710f2cd1bb546eecdcb9217c4a3b02969c0": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "2b28b59e5dfb41f46d75a0eab3186735bcf6247cd5c8f7994c7e9edc246bd486": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0340b141bcc9de167531293df66f4f176d87867987c44670f25425eec68bdca6": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "80e6724cdd6cdbc7ba53fd9e0f194ec364e74c633b710669e6e679acc399dd4a": {
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "8d6974614538165ec5f44af55ee9d70b89ce74585a7c692458000c9b0623f68c": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "a8e2fa6eed7979208d39045c4c107f4acfb6fb6e0282150ba81af789c82dfd06": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0c1b8d407fa837cedf6ea4a94adf88e37a0fd0c211f162c66f8aa22ddcb00bff": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "0fcaf8051ac598b44b73d07a26f3561aaef9bc193646ffa5026ea0a9bffc841f": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "5159a4ef44e61925f054e5bb0fa5841654fc00fb8ea163c06b3488baf460f508": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "14591261dc3c6be9498b266c11e3c0e3260b141310510f0888258fa686f14683": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "f93e10493e6dc3c747f7ba72764b9fef1b3b16ea26b7ccae19828661e5611935": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "f3046e5185916145f89599231c083f618ac98a9594249c9d084dad7922367dcb": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "a524a3d8266dcc8c01a67ec4e008efc91d876b758974fa6cf3b1ea8b7f04ff46": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "9d70c00c08b0b171c23ebf3fcda15b056969a34e14851f3255252bbf03f3fb9a": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "7c10e0bdadfafb5a78bc891fe3ef3a9fff03b06d8349e4c6b856fe49999374da": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "aa2906d6402992baf4207bcb216e453c992c8cd55645d356bea29083cd9d128d": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "3e437c5d780fe4aa9c42266a8aff55b4d4edd6b362de9ebb204a89ec1092e2a4": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "89d61cf064019b996abf3b22b039cb57c4edd7f45cbc14dda03ca5815b24a41e": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "530244a3d98754327f12ba1379e2f4a1bc2d51fa615adcd9349521aebdc35db4": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "79000ea02cac180456532783f7aa3187d7f3bf8000bc9b14c6a7a5ff14899c95": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "8353692acaded61aa288aa2f358704920cd556b4870b27cb2641ad4555e6cf58": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "807f11c9ce9e5a152227177609bb12237f4f7f035fec78ededf6283a875740aa": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "bd63c4669f09c4e335df74e64696af764cdec2ec6d603e9bd9a3c2cfde257513": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "38834e4242d75593eab885fae6d1db57dba6ae9e9e6a5978b36d910be086c766": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "7b511c61e129514b86fd7471665038cb805c8dd27b694386b5b0b5aa340ce47b": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "90f36030617431d46469d9670e0af86cc8147a8c3f9b3bc4132a8301a47e43fa": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "cb49544584605acd55bbcd8ab7e9cb2ad5ca8bc2e69c0630ce9d8f620092700e": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "f1d498591c2e3564b47d9d196b8983089983a2cdd6e5b74814c8123c63a5933f": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "ed15cfbfdff6e8dd262439364285baacf1131ae80e8b6fd5c0a3fd1e6e478876": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "c0ee4477dd88028b712fe40907bc037d81efebd7b9d2c0f48b4018042225f5e9": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "9ed380934a76ee891db9cc137b0616bb62409db841c2afab3deb88d29c5eb2ee": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "34cdda45af34f4a05f61836cc9ed529552468ed960a3503f5c9a10bfc878d519": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "3da04db221e761e05a472ec5d4cc66c02e902336baabf514a9bc0e28d190a677": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "c32b18688155f936a2c99ffc418cd58a3b55be8c6590b3dbba3d8f3c239c2fe2": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "8da6d39d13980f04c4a2719697e44125e53c244cbe7834e55fd42371e8d760a9": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "24a83bc40d34b3fdf4f0af79df5400c60e0185eaf4e597771b6125ab6d2c689b": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "007b4221f0efc0b4a12622b7f67d905a84b0b30e69c8ebb499459affe9ff38b5": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "c9e6a2042e5a789f6e65e97f71f1a3cdecb2a0417b7e8fe849ad2f6eca70447d": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "520125af94acc77f511184b15082430d67e31a45acc448642d3776ce374d4c00": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0f1e2eb5609883ee74a08bec011e81b080330c1cc62b80fd658168d308d173de": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0e4f296f14403b6463056d77dbcf27772d0af3a3369387addbe64b113cfe240d": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "5a56766e67ed0489e5ad3885471da44385786cebd54af36a7429415a4f747095": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "7fe3381066822fdc72e3b21598ae08f9b5a0aa274b7f475e0b8fe3513b5011c9": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "07793823e61df1db1d805fd1bf3c0dc27d7b2f19dea6bb2a3eaf9e4e0cfe4d3c": {
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "aaa119f30a04c418b4268097047c431b0a65c4d901169c4feed90163b1f593b8": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "795986f9f8586e2dd5ad06b41cc8807b0880f986de380abbf1cfe561e70f034e": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "1ce77e7c4a420390f612512070870041443d90c7308b5b002ed4a3bdde768548": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "31bcfb0494ab4771b142de5c9aab7b39dbbfd31d1038023ed2d071d830a09f8c": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "20557062bbab1300fa0196c9b53394461a7bd5d34fa53f706d1056df6eea783a": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "f125e7b439ab37aa73f4818cd69d01c26552dfa26b184dc2caf5e1cbbc770bfb": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "a0cd3fb8d801e38902a43afe1d09badbc837f60703bd883de88fe1711a5ecd68": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "422b48441bcf8d08216ec7a79c3fb0325b3fba5dfe7cdfcedb60d0de449c220b": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "cba45a9922c71979ec54fbb51769de52b32ddc4296c4a54d2f182f20f472faae": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "fae5071c6d30ca85a0e5db6df97b9fb62a7bcc9203be3907403a93b647773b8e": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "d8ed4ae29e320c0debcefd70e3d6d4d38533853e61adbf613e1854a489eac8d2": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "86e89ae7e77157b52680c6a1af1c5755e968cc06737544c1e43821eb88c0fe85": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "1860f81dc66a0811eadecce7ef0d6e8956313dc4a3d68e96f6b3c11d8161c6b8": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "1010e84b60c84de3b814d6ff0e0b37937682aff175dab05296034931198bb9ff": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "ab17ef164b4c329c8206824ba60bc69c65b06d55dcd0fe6369449d716eaedb20": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "a33d689605b5a37d8466d6c31ff7f453c4da030f3164b7856c56fb38b9df6e18": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "271d261629500115fb24be3e80821704e7656146e6e166e169c5fd49d75c7797": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "659e527aa407af920ddc526ec182714506bcaf297d81d3947df4663b804c7bd4": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "6864fffefbcfe39e6923a3030647c56b95c6081dfb0717967bbcb2c086486d4b": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "f263f476ad23ca658265d002baea57d3f1c74f821c50994c65260c0da6958614": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "8a82fd409668de1316c265b7250d1b28abbb1fd0ad302803655eceb3197aede8": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "213e3e7d5ade99b832bd2d8f447164d87e5ec072d36b8982bbd1c115338ba6dd": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "212a73fc3f98c11e13cfd3e058561ddc243ff0eed1e96df6443892d572d28103": {
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "b5b0d3340751a514ebbe3a2feef2bd819a913d7ff808b2fed6ec07e47fc61052": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "de36bfcf73c1dbe355cc4bc20b5ed8a1470505a449f0094bbcf76e7ef60888d4": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "3ed95d71fc759231469bc88e2b6528d3785892d0d81f3d7c2c3158b78aee4dd1": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "d2611e8a5c3735df1c6694c179d42b65ce94dde59537c8fa4c19dd0b2fa9e816": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "365eae216b4b63d5bca2a2aed8831d308fa225513419873272392718e6003e0f": {
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "328d954963492bd561d37674d12354500f44e1b2951e5efd57fc18b290254957": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "928833fa19fae723a3dc1df8087a6742b489b524b48713763ccab46769898350": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "e0a0fc860e4403fe08fdf4ae33be30690ad874043e9a9a875b4824f374b5c9b3": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "55c456a1d7caea31d0db35757717383d6f01ab12ad45628d8817fdae58086110": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "6edaaea7c45d2c191918d65874b33f8953066a8fc7bb617638ce9fecf793331f": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "46128e96dacbc68bb301e9f3bba29332c87b05d7daceb073e71aa0e28f31ddf5": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "cb7ea0676bba332a3d8219bb03cbce6d743ac5d18cdc8a56a507e9bfe2a18a60": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "2c71aa9a908eaabc8d54e5c27ea2ddc7c3ee6ab2d62ca4f7316c549035b56a06": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "a9503a49d7558672548224fecafeed5f83a8ad38740fc2b74fe79941a2f61341": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "ea8c270dedd4b1db279b31f757b26b8e510976ab00d1a0ad8fe3e449d578cfd4": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "4475c22f102bf69b9c1a102cd7d126bb1facf3c1431a081f442f06bc0a06937a": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "84c9690c28c82e7d83c54b17d417eb475a1c17952fc9db0e9031aa581916b14d": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "12fb036b68f62a14d4a16fd1e82a5cf7779aa85680178dc9932dd529ab0ab63b": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "5767e14889ac91ed9a09281e6dc6bd21aada7761cf19add9ec2ceeb8896b94bb": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "bfda17229f9792360e32d6685058c0fa9aecf91a6953849e1825c886334388af": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "ac396d9fc46e3726d2037f42ab34253599ce65e02415ceb140b562402b6edb46": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "42c25ab91595fbfddef66d62449c1e914c0eff5d0d06fdfdb87f6a272965a1d3": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "4b268b7b5738cca4da4219da39d9609fe2f14895e049685facba5afd7d343ca2": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0acde013ff0a1af2761360cd954da3193aee9764bce8e2f7fc4c02d8b2a11a2d": {
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "e42ab6572f1b7fb1a040a3f1ebdb85cf7d550cb84c65f1e094ec2ecca4604e15": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "1d2425ba76442e768dc3e5598be94d5d313692f98f628b075e5ecdf10d5215b0": {
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "8a60966fefa426f349a4cef08756b5b1d86b34fefadf10e85c70ae52e299e025": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0e9505bfa42f16353f1bf276ad665d9c36b8d48932f8c12a3f771c51758ed713": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "df4bc7f3f569e2dfffb21ba0ec9553df88887c6243fcf920c2978fc60a17ef67": {
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  },
+  "fc78e4f5e4e3c96919a43efc0f35351c4c056596e7c075a9730413ea38e90a87": {
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "cra": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "7dbfdf072b048e851784723525626640db22849ec5f4cb5af8c6efacf9db71e0": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": false,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "0927b760011ceb30b8dd1746b7e715eb8b105d5776ae14ab7cde07a9055db76c": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "6d4253440a8f231800c6014e625d6d6dc56273ec8fd08bbac21106479f66d6ea": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": false,
+      "err": true
+    }
+  },
+  "fdc02d55f393d86092e1bab6ce8b96ef92363c86b7a92e4a26ffa1e250eb975b": {
+    "cra": {
+      "acc": true,
+      "err": false
+    },
+    "minirag": {
+      "acc": true,
+      "err": false
+    },
+    "tama": {
+      "acc": true,
+      "err": false
+    }
+  },
+  "6fcd58d3548b41b8da16d2432b4233641975cfa4b58338ea0930eef00f4ea62b": {
+    "cra": {
+      "acc": false,
+      "err": true
+    },
+    "minirag": {
+      "acc": false,
+      "err": true
+    },
+    "tama": {
+      "acc": false,
+      "err": false
+    }
+  }
+}

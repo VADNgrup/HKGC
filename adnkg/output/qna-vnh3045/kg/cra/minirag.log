@@ -1,0 +1,12 @@
+2026-12-04 16:13:14,243 - minirag - INFO - Loaded document status storage with 0 records
+2026-12-04 16:13:36,151 - minirag - INFO - Writing graph with 2166 nodes, 2200 edges
+2026-12-04 16:14:40,208 - minirag - INFO - Writing graph with 2166 nodes, 2200 edges
+2026-12-04 16:14:40,522 - minirag - INFO - Logger initialized for working directory: D:\KPPTMXH\movie-prj\HKGC\adnkg\output\qna-vnh3045\kg\crav2
+2026-12-04 16:14:40,522 - minirag - INFO - LLM limits: max_async=8, max_token_size=16000; insert_parallel=2
+2026-12-04 16:14:40,522 - minirag - INFO - Load KV json_doc_status_storage with 0 data
+2026-12-04 16:14:40,522 - minirag - INFO - Load KV llm_response_cache with 0 data
+2026-12-04 16:14:40,523 - minirag - INFO - Load KV full_docs with 0 data
+2026-12-04 16:14:40,525 - minirag - INFO - Load KV text_chunks with 0 data
+2026-12-04 16:14:40,526 - minirag - INFO - Loaded document status storage with 0 records
+2026-12-04 16:15:19,772 - minirag - INFO - Writing graph with 2264 nodes, 2217 edges
+2026-12-04 16:20:08,974 - minirag - INFO - Writing graph with 2264 nodes, 2217 edges

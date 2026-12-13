@@ -250,7 +250,9 @@ class MiniRAG:
     fl_enable_neighborhood: bool = True
     fl_enable_temporal_guard: bool = True
     fl_enable_event_desc_guard: bool = True
-    fl_cra_v2: bool = False
+    fl_tama: bool = False
+    fl_weighted_neighborhood: bool = True
+    fl_neighborhood_prior: float = 0.20
 
     def __post_init__(self):
         log_file = os.path.join(self.working_dir, "minirag.log")

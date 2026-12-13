@@ -1,0 +1,83 @@
+{
+  "minirag": {
+    "method": "minirag",
+    "label": "MiniRAG (CRA OFF)",
+    "nodes": 2336,
+    "edges": 2231,
+    "avg_degree": 1.9101,
+    "connected_components": 532,
+    "isolated_nodes": 402,
+    "alias_total": 2173,
+    "renamed_to_edges": 0,
+    "chunk_count": 80,
+    "doc_count": 11,
+    "index_wall_seconds": 529.07,
+    "documents": [
+      "Overview/Vietnam_History_Summary_Wiki.txt",
+      "VN_1930_1945/1945_Famine.txt",
+      "VN_1930_1945/August_Revolution_General_Uprising.txt",
+      "VN_1930_1945/Ba_To_Uprising.txt",
+      "VN_1930_1945/Bac_Son_Uprising.txt",
+      "VN_1930_1945/Battle_of_Phai_Khat_and_Na_Ngan.txt",
+      "VN_1930_1945/Nam_Ky_Uprising.txt",
+      "VN_1930_1945/Phu_Rieng_Do.txt",
+      "VN_1930_1945/Viet_Minh.txt",
+      "VN_1930_1945/Xo_Viet_Nghe_Tinh.txt",
+      "VN_1930_1945/Yen_Bai_Uprising.txt"
+    ]
+  },
+  "cra": {
+    "method": "cra",
+    "label": "CRA v1 (Strict-AA OFF)",
+    "nodes": 2166,
+    "edges": 2200,
+    "avg_degree": 2.0314,
+    "connected_components": 448,
+    "isolated_nodes": 351,
+    "alias_total": 2312,
+    "renamed_to_edges": 47,
+    "chunk_count": 80,
+    "doc_count": 11,
+    "index_wall_seconds": 85.73,
+    "documents": [
+      "Overview/Vietnam_History_Summary_Wiki.txt",
+      "VN_1930_1945/1945_Famine.txt",
+      "VN_1930_1945/August_Revolution_General_Uprising.txt",
+      "VN_1930_1945/Ba_To_Uprising.txt",
+      "VN_1930_1945/Bac_Son_Uprising.txt",
+      "VN_1930_1945/Battle_of_Phai_Khat_and_Na_Ngan.txt",
+      "VN_1930_1945/Nam_Ky_Uprising.txt",
+      "VN_1930_1945/Phu_Rieng_Do.txt",
+      "VN_1930_1945/Viet_Minh.txt",
+      "VN_1930_1945/Xo_Viet_Nghe_Tinh.txt",
+      "VN_1930_1945/Yen_Bai_Uprising.txt"
+    ]
+  },
+  "tama": {
+    "method": "tama",
+    "label": "TAMA (Smoothed AA)",
+    "nodes": 2264,
+    "edges": 2217,
+    "avg_degree": 1.9585,
+    "connected_components": 500,
+    "isolated_nodes": 380,
+    "alias_total": 1033,
+    "renamed_to_edges": 19,
+    "chunk_count": 80,
+    "doc_count": 11,
+    "index_wall_seconds": 328.63,
+    "documents": [
+      "Overview/Vietnam_History_Summary_Wiki.txt",
+      "VN_1930_1945/1945_Famine.txt",
+      "VN_1930_1945/August_Revolution_General_Uprising.txt",
+      "VN_1930_1945/Ba_To_Uprising.txt",
+      "VN_1930_1945/Bac_Son_Uprising.txt",
+      "VN_1930_1945/Battle_of_Phai_Khat_and_Na_Ngan.txt",
+      "VN_1930_1945/Nam_Ky_Uprising.txt",
+      "VN_1930_1945/Phu_Rieng_Do.txt",
+      "VN_1930_1945/Viet_Minh.txt",
+      "VN_1930_1945/Xo_Viet_Nghe_Tinh.txt",
+      "VN_1930_1945/Yen_Bai_Uprising.txt"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "judge_model": "gpt-4.1-mini",
+  "judge_temperature": 0,
+  "full_count": 176,
+  "audited_count": 109,
+  "new_api_calls": 176,
+  "judge_wall_seconds": 212.96
+}

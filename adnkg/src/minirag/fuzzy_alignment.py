@@ -1,4 +1,3 @@
-import json
 import os
 import re
 from collections import defaultdict
@@ -8,144 +7,6 @@ from .schema import parse_time_range
 
 MIN_EVENT_DESCRIPTION_SHARED_TOKENS = 3
 MIN_EVENT_DESCRIPTION_COVERAGE = 0.5
-INVALID_ALIAS_VALUES = frozenset(
-    {"NONE", "UNKNOWN", "NULL", "N/A", "NA", "KHÔNG RÕ", "KHONG RO", "-"}
-)
-PERSON_TITLE_PREFIXES = (
-    "CHỦ TỊCH",
-    "TỔNG THỐNG",
-    "THỦ TƯỚNG",
-    "ĐẠI TƯỚNG",
-    "TRUNG TƯỚNG",
-    "THIẾU TƯỚNG",
-    "TƯỚNG",
-    "ĐẠI TÁ",
-    "TRUNG TÁ",
-    "THIẾU TÁ",
-    "HOÀNG ĐẾ",
-    "VUA",
-    "ĐỒNG CHÍ",
-    "BÁC",
-    "ÔNG",
-    "BÀ",
-    "CỤ",
-)
-
-
-def _clean_alternate_names(alternate_names: Optional[object]) -> List[str]:
-    """Normalizes and removes placeholder alias tokens such as NONE or UNKNOWN."""
-    if not alternate_names:
-        return []
-    raw_items: List[str] = []
-    if isinstance(alternate_names, list):
-        raw_items = [str(item) for item in alternate_names]
-    elif isinstance(alternate_names, str):
-        stripped = alternate_names.strip()
-        if stripped.startswith("["):
-            try:
-                parsed = json.loads(stripped)
-                if isinstance(parsed, list):
-                    raw_items = [str(item) for item in parsed]
-                else:
-                    raw_items = [stripped]
-            except Exception:
-                raw_items = [a for a in stripped.split(",")]
-        else:
-            raw_items = [a for a in stripped.split(",")]
-    else:
-        raw_items = [str(alternate_names)]
-
-    cleaned: List[str] = []
-    seen = set()
-    for item in raw_items:
-        val = str(item).strip().strip("\"'")
-        if not val or val.upper() in INVALID_ALIAS_VALUES or val in seen:
-            continue
-        seen.add(val)
-        cleaned.append(val)
-    return cleaned
-
-
-def _strip_person_title(surface: str) -> str:
-    normalized = " ".join(str(surface).upper().split())
-    for _ in range(2):
-        stripped = False
-        for prefix in PERSON_TITLE_PREFIXES:
-            token_prefix = prefix + " "
-            if normalized.startswith(token_prefix):
-                remainder = normalized[len(token_prefix) :].strip()
-                if remainder:
-                    normalized = remainder
-                    stripped = True
-                    break
-        if not stripped:
-            break
-    return normalized
-
-
-def _surface_variants(
-    name: str,
-    alternate_names: Optional[object],
-    allow_person_title_strip: bool = False,
-) -> List[Set[str]]:
-    surfaces: List[str] = []
-    main_name = str(name or "").strip().strip("\"'")
-    if main_name and main_name.upper() not in INVALID_ALIAS_VALUES:
-        surfaces.append(main_name)
-    surfaces.extend(_clean_alternate_names(alternate_names))
-
-    variants: List[Set[str]] = []
-    seen_sets = set()
-    for surface in surfaces:
-        tokens = set(re.findall(r"\w+", surface.upper()))
-        if tokens:
-            key = frozenset(tokens)
-            if key not in seen_sets:
-                seen_sets.add(key)
-                variants.append(tokens)
-        if allow_person_title_strip:
-            stripped_surface = _strip_person_title(surface)
-            stripped_tokens = set(re.findall(r"\w+", stripped_surface))
-            if stripped_tokens:
-                key = frozenset(stripped_tokens)
-                if key not in seen_sets:
-                    seen_sets.add(key)
-                    variants.append(stripped_tokens)
-    return variants
-
-
-def _identity_similarity_v2(
-    name_a: str,
-    alts_a: Optional[object],
-    name_b: str,
-    alts_b: Optional[object],
-    type_a: str = "",
-    type_b: str = "",
-) -> float:
-    """
-    Computes symmetric per-surface Jaccard similarity with placeholder filtering
-    and optional historical title stripping for PERSON entities.
-    """
-    norm_type_a = (type_a or "").strip().upper()
-    norm_type_b = (type_b or "").strip().upper()
-    allow_title_strip = (
-        (norm_type_a == "PERSON" and norm_type_b in {"PERSON", "", "UNKNOWN"})
-        or (norm_type_b == "PERSON" and norm_type_a in {"PERSON", "", "UNKNOWN"})
-    )
-    variants_a = _surface_variants(name_a, alts_a, allow_person_title_strip=allow_title_strip)
-    variants_b = _surface_variants(name_b, alts_b, allow_person_title_strip=allow_title_strip)
-    if not variants_a or not variants_b:
-        return 0.0
-
-    best = 0.0
-    for ta in variants_a:
-        for tb in variants_b:
-            union_size = len(ta | tb)
-            if union_size > 0:
-                score = len(ta & tb) / union_size
-                if score > best:
-                    best = score
-    return best
 
 
 def parse_entity_tokens(name: str, alternate_names: Optional[List[str]]) -> Set[str]:
@@ -276,7 +137,7 @@ def _temporal_status(time_a: Optional[str], time_b: Optional[str]) -> str:
 
 class FloraEntityAligner:
     """
-    Simplified Knowledge Graph Entity Alignment.
+    Simplified Knowledge Graph Entity Alignment (CRA v1).
 
     Decision Logic for nodes A & B:
       - identity_similarity: token overlap of (name + alternate_names)
@@ -312,7 +173,6 @@ class FloraEntityAligner:
         self.enable_event_desc_guard = bool(
             global_config.get("fl_enable_event_desc_guard", True)
         )
-        self.cra_v2 = bool(global_config.get("fl_cra_v2", False))
 
         # Load threshold settings
         self.thres_sim = (
@@ -343,7 +203,7 @@ class FloraEntityAligner:
             entities_set.add(src)
             entities_set.add(tgt)
 
-        entities = sorted(entities_set) if self.cra_v2 else list(entities_set)
+        entities = list(entities_set)
         if not entities:
             return m_nodes, m_edges
 
@@ -357,72 +217,12 @@ class FloraEntityAligner:
             )
             for entity in entities
         }
-        cluster_members = {entity: [entity] for entity in entities}
-
-        local_meta = {}
-        local_neighbors: Dict[str, Set[str]] = defaultdict(set)
-        if self.cra_v2:
-            for (src, tgt) in m_edges.keys():
-                if src != tgt:
-                    local_neighbors[src].add(tgt)
-                    local_neighbors[tgt].add(src)
-            for entity in entities:
-                nd = m_nodes[entity][0] if entity in m_nodes and m_nodes[entity] else {}
-                local_meta[entity] = {
-                    "type": str(nd.get("entity_type", "UNKNOWN") or "UNKNOWN").strip().upper(),
-                    "alts": _clean_alternate_names(nd.get("alternate_names", [])),
-                    "time_range": nd.get("time_range"),
-                    "description": nd.get("description", ""),
-                }
 
         def find(n):
             if parent[n] == n:
                 return n
             parent[n] = find(parent[n])
             return parent[n]
-
-        def _v2_clusters_compatible(r1: str, r2: str) -> bool:
-            for u in cluster_members[r1]:
-                mu = local_meta[u]
-                for v in cluster_members[r2]:
-                    mv = local_meta[v]
-                    if (
-                        self.enable_type_check
-                        and mu["type"] not in {"", "UNKNOWN"}
-                        and mv["type"] not in {"", "UNKNOWN"}
-                        and mu["type"] != mv["type"]
-                    ):
-                        return False
-                    pair_sim = _identity_similarity_v2(
-                        u, mu["alts"], v, mv["alts"], mu["type"], mv["type"]
-                    )
-                    if pair_sim < self.thres_sim:
-                        return False
-                    if self.enable_temporal_guard:
-                        t_status = _temporal_status(mu["time_range"], mv["time_range"])
-                        if not _temporal_merge_supported(
-                            mu["type"],
-                            mv["type"],
-                            t_status,
-                            mu["description"],
-                            mv["description"],
-                            pair_sim,
-                            self.thres_sim,
-                            enable_event_desc_guard=self.enable_event_desc_guard,
-                        ):
-                            return False
-                    if self.enable_neighborhood:
-                        shared_count = len(local_neighbors[u] & local_neighbors[v])
-                        if not _identity_context_sufficient(
-                            u,
-                            mu["type"],
-                            v,
-                            mv["type"],
-                            shared_count,
-                            self.min_shared_neighbors,
-                        ):
-                            return False
-            return True
 
         def union(n1, n2):
             r1 = find(n1)
@@ -435,49 +235,28 @@ class FloraEntityAligner:
                     and cluster_types[r1] != cluster_types[r2]
                 ):
                     return
-                if self.cra_v2:
-                    if not _v2_clusters_compatible(r1, r2):
-                        return
-                    keep_r1 = len(r1) > len(r2) or (len(r1) == len(r2) and r1 < r2)
-                else:
-                    keep_r1 = len(r1) >= len(r2)
-
-                if keep_r1:
+                if len(r1) >= len(r2):
                     parent[r2] = r1
                     cluster_types[r1].update(cluster_types.pop(r2))
-                    cluster_members[r1].extend(cluster_members.pop(r2))
                 else:
                     parent[r1] = r2
                     cluster_types[r2].update(cluster_types.pop(r1))
-                    cluster_members[r2].extend(cluster_members.pop(r1))
 
         # Cluster similar nodes within chunk
         for i in range(len(entities)):
             for j in range(i + 1, len(entities)):
                 ent1, ent2 = entities[i], entities[j]
-                if self.cra_v2:
-                    m1, m2 = local_meta[ent1], local_meta[ent2]
-                    if _identity_similarity_v2(
-                        ent1, m1["alts"], ent2, m2["alts"], m1["type"], m2["type"]
-                    ) >= self.thres_sim:
-                        union(ent1, ent2)
-                else:
-                    alts1 = m_nodes.get(ent1, [{}])[0].get("alternate_names", []) if ent1 in m_nodes else []
-                    alts2 = m_nodes.get(ent2, [{}])[0].get("alternate_names", []) if ent2 in m_nodes else []
-                    if _identity_similarity(ent1, alts1, ent2, alts2) >= self.thres_sim:
-                        union(ent1, ent2)
+                alts1 = m_nodes.get(ent1, [{}])[0].get("alternate_names", []) if ent1 in m_nodes else []
+                alts2 = m_nodes.get(ent2, [{}])[0].get("alternate_names", []) if ent2 in m_nodes else []
+                if _identity_similarity(ent1, alts1, ent2, alts2) >= self.thres_sim:
+                    union(ent1, ent2)
 
         # Merge node definitions
         clustered_nodes = defaultdict(list)
         for ent, val_list in m_nodes.items():
             root = find(ent)
-            for nd in val_list:
-                if self.cra_v2:
-                    alts = _clean_alternate_names(nd.get("alternate_names", []))
-                    if ent != root and ent.strip().upper() not in INVALID_ALIAS_VALUES and ent not in alts:
-                        alts.append(ent)
-                    nd["alternate_names"] = alts
-                elif ent != root:
+            if ent != root:
+                for nd in val_list:
                     alts = nd.get("alternate_names", [])
                     if isinstance(alts, list):
                         if ent not in alts:
@@ -600,8 +379,7 @@ Answer with ONLY "YES" or "NO"."""
 
             best_match = None
             best_decision = ""
-            best_score: Optional[Tuple[float, float]] = None
-            best_temporal_match = None
+            is_temporal = False
 
             for c_ent in core_entities:
                 c_node = await self._get_core_node_data(knowledge_graph_inst, c_ent)
@@ -621,10 +399,7 @@ Answer with ONLY "YES" or "NO"."""
                 c_alts = c_node.get("alternate_names", [])
                 c_time = c_node.get("time_range")
 
-                if self.cra_v2:
-                    id_sim = _identity_similarity_v2(s_ent, s_alts, c_ent, c_alts, s_type, c_type)
-                else:
-                    id_sim = _identity_similarity(s_ent, s_alts, c_ent, c_alts)
+                id_sim = _identity_similarity(s_ent, s_alts, c_ent, c_alts)
                 if self.enable_temporal_guard:
                     t_status = _temporal_status(s_time, c_time)
                 else:
@@ -666,7 +441,6 @@ Answer with ONLY "YES" or "NO"."""
                 # Decision Rules
                 should_merge = False
                 decision_reason = ""
-                is_temporal = False
 
                 if self.use_llm_fuzzy and (id_sim >= self.thres_sim or neigh_sim >= self.thres_sim):
                     should_merge = await self._llm_decide_merge(s_ent, c_ent, s_node, c_node)
@@ -709,26 +483,13 @@ Answer with ONLY "YES" or "NO"."""
                     should_merge = False
 
                 if should_merge:
-                    if self.cra_v2:
-                        score = (round(id_sim, 12), round(neigh_sim, 12))
-                        if best_score is None or score > best_score:
-                            best_score = score
-                            best_match = c_ent
-                            best_decision = f"MERGED ({decision_reason})"
-                    else:
-                        best_match = c_ent
-                        best_decision = f"MERGED ({decision_reason})"
-                        break
+                    best_match = c_ent
+                    best_decision = f"MERGED ({decision_reason})"
+                    break
                 elif is_temporal:
-                    if self.cra_v2:
-                        best_temporal_match = c_ent
-                    else:
-                        best_match = c_ent
-                        best_decision = "TEMPORAL MAP"
-
-            if self.cra_v2 and best_match is None and best_temporal_match is not None:
-                best_match = best_temporal_match
-                best_decision = "TEMPORAL MAP"
+                    best_match = c_ent
+                    best_decision = "TEMPORAL MAP"
+                    is_temporal = False
 
             if best_match:
                 if best_decision.startswith("MERGED"):
@@ -754,12 +515,7 @@ Answer with ONLY "YES" or "NO"."""
             target_name = name_mapping.get(s_ent, s_ent)
             for node in node_list:
                 node["entity_name"] = target_name
-                if self.cra_v2:
-                    alts = _clean_alternate_names(node.get("alternate_names", []))
-                    if s_ent != target_name and s_ent.strip().upper() not in INVALID_ALIAS_VALUES and s_ent not in alts:
-                        alts.append(s_ent)
-                    node["alternate_names"] = alts
-                elif s_ent != target_name:
+                if s_ent != target_name:
                     alts = node.get("alternate_names", [])
                     if isinstance(alts, list):
                         if s_ent not in alts:

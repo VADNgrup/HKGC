@@ -1,0 +1,532 @@
+{
+  "source_queries": "dataset/.fined/query_set_VNHXX3045.csv",
+  "audited_queries": "dataset/.fined/query_set_VNHXX3045_audited.csv",
+  "source_rows": 176,
+  "kept_rows": 109,
+  "excluded_rows": 67,
+  "excluded_by_reason": {
+    "duplicate_stem_conflicting_gold_without_options": 24,
+    "explicit_date_after_1945": 41,
+    "manual_gold_key_error": 2
+  },
+  "kept_source_row_ids": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    20,
+    21,
+    22,
+    23,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    38,
+    39,
+    40,
+    42,
+    43,
+    45,
+    47,
+    49,
+    50,
+    51,
+    52,
+    54,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    83,
+    84,
+    85,
+    87,
+    89,
+    90,
+    93,
+    94,
+    95,
+    96,
+    97,
+    101,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    111,
+    112,
+    115,
+    116,
+    118,
+    120,
+    121,
+    122,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    135,
+    142,
+    144,
+    145,
+    150,
+    151,
+    152,
+    153,
+    154,
+    156,
+    157,
+    158,
+    164,
+    166,
+    168,
+    172,
+    173
+  ],
+  "exclusions": [
+    {
+      "row": 3,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong cuộc chiến tranh xâm lược Đông Dương (1945 - 1954), thực dân Pháp có hoạt động nào sau đây?\nA. Hợp tác chặt chẽ với Cuba.\nB. Gia nhập Hội đồng tương trợ kinh tế.\nC. Hợp tác chặt chẽ với Liên Xô.\nD. Tiến công lên căn cứ địa Việt Bắc.",
+      "gold_answer": "Tiến công lên căn cứ địa Việt Bắc."
+    },
+    {
+      "row": 11,
+      "reason": "explicit_date_after_1945",
+      "question": "Thực tiễn 30 năm chiến tranh giải phóng dân tộc và bảo vệ Tổ quốc (1945 - 1975) của nhân dân Việt Nam cho thấy quá trình kết hợp chặt chẽ giữa đấu tranh quân sự với đấu tranh ngoại giao có đặc điểm nào sau đây?\nA. Thắng lợi trên chiến trường luôn là yếu tố quyết định kết quả của đàm phán ngoại giao.\nB. Ngoại giao luôn đi trước một bước để tạo đà cho các thắng lợi trên mặt trận quân sự.\nC. Đấu tranh ngoại giao luôn phụ thuộc hoàn toàn vào sự ủng hộ của bạn bè quốc tế.\nD. Đấu tranh quân sự và đấu tranh ngoại giao luôn có vị trí, vai trò độc lập với nhau.",
+      "gold_answer": "Đấu tranh quân sự và đấu tranh ngoại giao luôn có vị trí, vai trò độc lập với nhau."
+    },
+    {
+      "row": 16,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong giai đoạn 1945 - 1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?\nA. Liên minh châu Âu khủng hoảng và giải thể.\nB. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.\nC. Hiệp hội các quốc gia Đông Nam Á được thành lập.\nD. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.",
+      "gold_answer": "Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô."
+    },
+    {
+      "row": 17,
+      "reason": "explicit_date_after_1945",
+      "question": "Tháng 3 - 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp \"hòa để tiến\" trong bối cảnh nào sau đây?\nA. Trung ương Cục miền Nam ra đời.\nB. Quân giải phóng miền Nam ra đời.\nC. Hiệp ước Hoa - Pháp được kí kết.\nD. Mĩ đã rút hết quân khỏi Việt Nam.",
+      "gold_answer": "Hiệp ước Hoa - Pháp được kí kết."
+    },
+    {
+      "row": 18,
+      "reason": "explicit_date_after_1945",
+      "question": "Nhận định nào sau đây là đúng về Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2 - 1951)?\nA. Đã tập trung hoàn thành triệt để khẩu hiệu \"người cày có ruộng\".\nB. Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân.\nC. Chứng tỏ vai trò của Đảng trong việc hoàn thiện đường lối chung của cách mạng Đông Dương.\nD. Thể hiện sự nhạy bén và linh hoạt của Việt Nam về thay đổi đường lối chiến lược cách mạng.",
+      "gold_answer": "Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân."
+    },
+    {
+      "row": 19,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11 - 1939) chủ trương tạm gác khẩu hiệu \"cách mạng ruộng đất\" nhằm?",
+      "gold_answer": "phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính."
+    },
+    {
+      "row": 24,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong giai đoạn 1945-1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?\nA. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.\nB. Liên minh Châu Âu khủng hoảng và giải thể.\nC. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.\nD. Hiệp hội các quốc gia Đông Nam Á được thành lập.",
+      "gold_answer": "Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô."
+    },
+    {
+      "row": 25,
+      "reason": "explicit_date_after_1945",
+      "question": "Tháng 3 – 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp “hòa để tiến” trong bối cảnh nào sau đây?\nA. Quân giải phóng miền Nam ra đời.\nB. Hiệp ước Hoa – Pháp được kí kết.\nC. Mĩ đã rút hết quân khỏi Việt Nam.\nD. Trung ương Cục miền Nam ra đời.",
+      "gold_answer": "Hiệp ước Hoa – Pháp được kí kết."
+    },
+    {
+      "row": 29,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong cuộc chiến tranh xâm lược Đông Dương (1945 – 1954), thực dân Pháp có hoạt động nào sau đây?\nA. Hợp tác chặt chẽ với Cuba.\nB. Tiến công lên căn cứ địa Việt Bắc.\nC. Hợp tác chặt chẽ với Liên Xô.\nD. Gia nhập Hội đồng tương trợ kinh tế.",
+      "gold_answer": "Tiến công lên căn cứ địa Việt Bắc."
+    },
+    {
+      "row": 35,
+      "reason": "explicit_date_after_1945",
+      "question": "Nhận định nào sau đây là đúng về Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2-1951)?\nA. Chứng tỏ vai trò của Đảng trong việc hoàn thiện đường lối chung của cách mạng Đông Dương\nB. Đã tập trung hoàn thành triệt để khẩu hiệu “người cày có ruộng”\nC. Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân\nD. Thể hiện sự nhạy bén và linh hoạt của Việt Nam về thay đổi đường lối chiến lược cách mạng",
+      "gold_answer": "Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân"
+    },
+    {
+      "row": 36,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11-1939) chủ trương tạm gác khẩu hiệu “cách mạng ruộng đất” nhằm?",
+      "gold_answer": "phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính"
+    },
+    {
+      "row": 37,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong giai đoạn 1945 – 1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?\nA. Hiệp hội các quốc gia Đông Nam Á được thành lập.\nB. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.\nC. Liên minh Châu Âu khủng hoảng và giải thể.\nD. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.",
+      "gold_answer": "Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô."
+    },
+    {
+      "row": 41,
+      "reason": "explicit_date_after_1945",
+      "question": "Tháng 3 – 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp hòa để tiến trong bối cảnh nào sau đây?\nA. Mĩ đã rút hết quân khỏi Việt Nam.\nB. Quân giải phóng miền Nam ra đời.\nC. Trung ương Cục miền Nam ra đời.\nD. Hiệp ước Hoa - Pháp được kí kết.",
+      "gold_answer": "Hiệp ước Hoa - Pháp được kí kết."
+    },
+    {
+      "row": 44,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11 – 1939) chủ trương tạm gác khẩu hiệu \"cách mạng ruộng đất\" nhằm?",
+      "gold_answer": "đánh đổ liên minh thực dân, phát xít và phản động tay sai."
+    },
+    {
+      "row": 46,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11 – 1939) chủ trương tạm gác khẩu hiệu “cách mạng ruộng đất” nhằm?",
+      "gold_answer": "Phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính."
+    },
+    {
+      "row": 48,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong cuộc chiến tranh xâm lược Đông Dương (1945–1954), thực dân Pháp có hoạt động nào sau đây?\nA. Hợp tác chặt chẽ với Cuba.\nB. Tiến công lên căn cứ địa Việt Bắc.\nC. Hợp tác chặt chẽ với Liên Xô.\nD. Gia nhập Hội đồng tương trợ kinh tế.",
+      "gold_answer": "Hợp tác chặt chẽ với Liên Xô."
+    },
+    {
+      "row": 53,
+      "reason": "explicit_date_after_1945",
+      "question": "Tháng 3–1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp \"hòa để tiến\" trong bối cảnh nào sau đây?\nA. Mĩ đã rút hết quân khỏi Việt Nam.\nB. Quân giải phóng miền Nam ra đời.\nC. Hiệp ước Hoa – Pháp được kí kết.\nD. Trung ương Cục miền Nam ra đời.",
+      "gold_answer": "Hiệp ước Hoa – Pháp được kí kết."
+    },
+    {
+      "row": 55,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11–1939) chủ trương tạm gác khẩu hiệu “cách mạng ruộng đất” nhằm?",
+      "gold_answer": "phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính."
+    },
+    {
+      "row": 56,
+      "reason": "explicit_date_after_1945",
+      "question": "Nhận định nào sau đây là đúng về Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2–1951)?\nA. Thể hiện sự nhạy bén và linh hoạt của Việt Nam về thay đổi đường lối chiến lược cách mạng.\nB. Đã tập trung hoàn thành triệt để khẩu hiệu \"người cày có ruộng\".\nC. Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân.\nD. Chứng tỏ vai trò của Đảng trong việc hoàn thiện đường lối chung của cách mạng Đông Dương.",
+      "gold_answer": "Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân."
+    },
+    {
+      "row": 57,
+      "reason": "explicit_date_after_1945",
+      "question": "Tháng 3 – 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp \"hòa để tiến\" trong bối cảnh nào sau đây?\nA. Quân giải phóng miền Nam ra đời.\nB. Hiệp ước Hoa – Pháp được kí kết.\nC. Mĩ đã rút hết quân khỏi Việt Nam.\nD. Trung ương Cục miền Nam ra đời.",
+      "gold_answer": "Hiệp ước Hoa – Pháp được kí kết."
+    },
+    {
+      "row": 58,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong giai đoạn 1945–1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?\nA. Liên minh Châu Âu khủng hoảng và giải thể.\nB. Hiệp hội các quốc gia Đông Nam Á được thành lập.\nC. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.\nD. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.",
+      "gold_answer": "Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô."
+    },
+    {
+      "row": 77,
+      "reason": "explicit_date_after_1945",
+      "question": "Nội dung nào sau đây là cơ sở để cuộc kháng chiến chống Pháp (1945–1954) của nhân dân Việt Nam nhận được sự ủng hộ từ lực lượng tiến bộ trên thế giới?\nA. Thực hiện nhiệm vụ chống chế độ độc tài quân sự.\nB. Góp phần đánh bại chủ nghĩa phát xít ở châu Âu.\nC. Nhằm buộc Mĩ phải từ bỏ chiến lược toàn cầu.\nD. Có tính chất giải phóng dân tộc và chính nghĩa.",
+      "gold_answer": "Có tính chất giải phóng dân tộc và chính nghĩa."
+    },
+    {
+      "row": 82,
+      "reason": "explicit_date_after_1945",
+      "question": "Thực tiễn ở Việt Nam cho thấy, cuộc Cách mạng tháng Tám năm 1945 và phong trào Đồng khởi (1959-1960)?",
+      "gold_answer": "Lực lượng chính trị đóng vai trò chủ yếu, lực lượng vũ trang đóng vai trò hỗ trợ."
+    },
+    {
+      "row": 86,
+      "reason": "explicit_date_after_1945",
+      "question": "Nội dung nào sau đây là cơ sở để cuộc kháng chiến chống Pháp (1945-1954) của nhân dân Việt Nam nhận được sự ủng hộ từ lực lượng tiến bộ trên thế giới?\nA. Nhằm buộc Mĩ phải từ bỏ chiến lược toàn cầu.\nB. Thực hiện nhiệm vụ chống chế độ độc tài quân sự.\nC. Có tính chất giải phóng dân tộc và chính nghĩa.\nD. Góp phần đánh bại chủ nghĩa phát xít ở châu Âu.",
+      "gold_answer": "Có tính chất giải phóng dân tộc và chính nghĩa."
+    },
+    {
+      "row": 88,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong phong trào dân chủ 1936-1939, nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "đấu tranh đòi các quyền dân sinh."
+    },
+    {
+      "row": 91,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là đàn áp phong trào công nhân quốc tế?\nA. Italia.\nB. Nhật Bản.\nC. Mĩ.\nD. Đức.",
+      "gold_answer": "Mĩ."
+    },
+    {
+      "row": 92,
+      "reason": "manual_gold_key_error",
+      "question": "Một trong những sự kiện diễn ra ở khu vực Đông Nam Á năm 1945 là?",
+      "gold_answer": "Cộng đồng châu Âu (EC) ra đời."
+    },
+    {
+      "row": 98,
+      "reason": "explicit_date_after_1945",
+      "question": "Thực tiễn quá trình xây dựng các mặt trận dân tộc thống nhất trong tiến trình cách mạng Việt Nam (1930-1975) cho thấy?",
+      "gold_answer": "mặt trận là một khối đoàn kết không có mâu thuẫn và đấu tranh nội bộ."
+    },
+    {
+      "row": 99,
+      "reason": "manual_gold_key_error",
+      "question": "Trong giai đoạn 1941-1945 cách mạng Việt Nam thực hiện nhiệm vụ nào sau đây?\nA. Hiện đại hóa xã hội chủ nghĩa.\nB. Tiến hành điện khí hóa nông thôn.\nC. Xây dựng lực lượng vũ trang.\nD. Công nghiệp hóa xã hội chủ nghĩa.",
+      "gold_answer": "Tiến hành điện khí hóa nông thôn."
+    },
+    {
+      "row": 100,
+      "reason": "explicit_date_after_1945",
+      "question": "Nhân tố nào sau đây thúc đẩy sự phát triển kinh tế Mỹ trong những năm 1945-1973?\nA. Bị chủ nghĩa khủng bố quốc tế tấn công.\nB. Chính sách quản lí có hiệu quả của nhà nước.\nC. Ngân sách đầu tư cho quốc phòng thấp.\nD. Chiến tranh thế giới thứ nhất kết thúc.",
+      "gold_answer": "Bị chủ nghĩa khủng bố quốc tế tấn công."
+    },
+    {
+      "row": 102,
+      "reason": "explicit_date_after_1945",
+      "question": "Nội dung nào sau đây là đường lối đổi mới về chính trị của Đảng Cộng sản Việt Nam đề ra từ năm 1986?\nA. Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa.\nB. Chỉ phát triển công nghiệp nhẹ.\nC. Duy trì nền kinh tế kế hoạch, tập trung, bao cấp.\nD. Chỉ phát triển kinh tế tập thể.",
+      "gold_answer": "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa."
+    },
+    {
+      "row": 109,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong cuộc chiến tranh xâm lược Việt Nam của thực dân Pháp (1945-1954), kế hoạch Đờ Lát đơ Tátxinhi có điểm khác biệt nào sau đây so với kế hoạch Rove?\nA. Có mục tiêu giành thắng lợi quân sự quyết định để kết thúc chiến tranh.\nB. Diễn ra khi Pháp mất thế chủ động chiến lược trên chiến trường chính.\nC. Được triển khai với nguồn viện trợ quân sự và viện trợ kinh tế của Mĩ.\nD. Được thực hiện trong bối cảnh cuộc đối đầu Đông-Tây đang căng thẳng.",
+      "gold_answer": "Diễn ra khi Pháp mất thế chủ động chiến lược trên chiến trường chính."
+    },
+    {
+      "row": 110,
+      "reason": "explicit_date_after_1945",
+      "question": "Cách mạng tháng Tám năm 1945 ở Việt Nam và Cách mạng Cuba năm 1959 đều?",
+      "gold_answer": "được lãnh đạo bởi những lực lượng xã hội tiên tiến."
+    },
+    {
+      "row": 113,
+      "reason": "explicit_date_after_1945",
+      "question": "Từ năm 1945 đến năm 1954, nhân dân Lào đấu tranh chống lại kẻ thù nào sau đây?\nA. Nam Phi.\nB. Mêhicô.\nC. Hà Lan.\nD. Pháp.",
+      "gold_answer": "Pháp."
+    },
+    {
+      "row": 114,
+      "reason": "explicit_date_after_1945",
+      "question": "Nội dung nào sau đây là điểm nổi bật trong chính sách đối ngoại của các nước Tây Âu trong những năm 1945-1950?\nA. Hợp tác chiến lược với Trung Quốc.\nB. Tìm cách trở lại các thuộc địa cũ.\nC. Hợp tác chiến lược với Liên Xô.\nD. Hợp tác chiến lược với Cuba.",
+      "gold_answer": "Tìm cách trở lại các thuộc địa cũ."
+    },
+    {
+      "row": 117,
+      "reason": "explicit_date_after_1945",
+      "question": "Tiến trình vận động giải phóng dân tộc (1939-1945) và chiến tranh cách mạng (1945-1975) ở Việt Nam đều chịu tác động nào sau đây từ tình hình quốc tế?\nA. Quan hệ vừa hợp tác vừa đối đầu giữa các nước trong trật tự thế giới hai cực.\nB. Cuộc đấu tranh nhằm giải trừ chủ nghĩa thực dân đang diễn ra quyết liệt.\nC. Mĩ triển khai chiến lược toàn cầu nhằm đàn áp phong trào giải phóng dân tộc.\nD. Tình trạng căng thẳng do cuộc đối đầu giữa hai hệ thống xã hội đối lập.",
+      "gold_answer": "Cuộc đấu tranh nhằm giải trừ chủ nghĩa thực dân đang diễn ra quyết liệt."
+    },
+    {
+      "row": 119,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong cuộc chiến tranh xâm lược Việt Nam của thực dân Pháp (1945-1954), kế hoạch Đờ Lát đơ Tátxinhi có điểm khác biệt nào sau đây so với kế hoạch Rơve?\nA. Diễn ra trong bối cảnh quan hệ quốc tế căng thẳng do cuộc đối đầu Đông-Tây.\nB. Được đề ra khi Pháp bước đầu mất thế chủ động chiến lược trên chiến trường chính.\nC. Được triển khai với nguồn viện trợ quân sự và viện trợ kinh tế của Mĩ.\nD. Có mục tiêu giành thắng lợi quân sự quyết định để kết thúc chiến tranh.",
+      "gold_answer": "Được đề ra khi Pháp bước đầu mất thế chủ động chiến lược trên chiến trường chính."
+    },
+    {
+      "row": 123,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong những năm 1945-1975, cách mạng Việt Nam đã có đóng góp nào sau đây đối với cách mạng thế giới?\nA. Đấu tranh chống bộ phận phản động nhất của chủ nghĩa đế quốc.\nB. Góp phần mở rộng hệ thống xã hội chủ nghĩa từ châu Âu đến châu Á.\nC. Góp phần làm suy yếu chủ nghĩa thực dân mới và tân thuộc địa của chúng.\nD. Tham gia cuộc đấu tranh bảo vệ hòa bình của các nước xã hội chủ nghĩa.",
+      "gold_answer": "Đấu tranh chống bộ phận phản động nhất của chủ nghĩa đế quốc."
+    },
+    {
+      "row": 124,
+      "reason": "explicit_date_after_1945",
+      "question": "Tiến trình vận động giải phóng dân tộc (1939-1945) và chiến tranh cách mạng (1945-1975) ở Việt Nam đều chịu tác động của nhân tố quốc tế nào sau đây?\nA. Quan hệ vừa hợp tác vừa đấu tranh giữa các nước trong trật tự thế giới hai cực\nB. Tình trạng căng thẳng do cuộc đối đầu giữa hai hệ thống xã hội đối lập\nC. Thế phát triển của cuộc đấu tranh vì hòa bình, dân chủ và tiến bộ xã hội\nD. Mĩ triển khai chiến lược toàn cầu nhằm đàn áp phong trào giải phóng dân tộc",
+      "gold_answer": "Thế phát triển của cuộc đấu tranh vì hòa bình, dân chủ và tiến bộ xã hội"
+    },
+    {
+      "row": 125,
+      "reason": "explicit_date_after_1945",
+      "question": "Từ năm 1945 đến năm 1973, kinh tế Mỹ?",
+      "gold_answer": "phát triển mạnh mẽ."
+    },
+    {
+      "row": 132,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là đàn áp phong trào giải phóng dân tộc?\nA. Đức.\nB. Mĩ.\nC. Nhật Bản.\nD. Italia.",
+      "gold_answer": "Mĩ."
+    },
+    {
+      "row": 134,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là đàn áp phong trào cộng sản quốc tế?\nA. Nhật Bản.\nB. Đức.\nC. Mĩ.\nD. Italia.",
+      "gold_answer": "Mĩ."
+    },
+    {
+      "row": 136,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là ngăn chặn ảnh hưởng của chủ nghĩa xã hội?\nA. Đức.\nB. Mĩ.\nC. Nhật Bản.\nD. Italia.",
+      "gold_answer": "Mĩ."
+    },
+    {
+      "row": 137,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong phong trào dân chủ 1936-1939, Nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "gửi yêu sách về dân sinh, dân chủ."
+    },
+    {
+      "row": 138,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong hơn một năm kể từ ngày Cách mạng tháng Tám năm 1945 thành công, Nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "thực hiện phong trào xóa nạn mù chữ."
+    },
+    {
+      "row": 139,
+      "reason": "explicit_date_after_1945",
+      "question": "Đường lối đổi mới của Đảng Cộng sản Việt Nam (từ tháng 12-1986) có nội dung nào sau đây?\nA. Chỉ tập trung đổi mới về văn hóa.\nB. Chỉ đổi mới về tổ chức và tư tưởng.\nC. Chỉ tập trung đổi mới về chính trị.\nD. Đổi mới kinh tế là trọng tâm.",
+      "gold_answer": "Đổi mới kinh tế là trọng tâm."
+    },
+    {
+      "row": 140,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong phong trào giải phóng dân tộc 1939-1945, Nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "xây dựng căn cứ địa cách mạng."
+    },
+    {
+      "row": 141,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Luận cương chính trị (tháng 10-1930) của Đảng Cộng sản Đông Dương xác định?",
+      "gold_answer": "nhiệm vụ cách mạng là đánh đổ phong kiến và đế quốc."
+    },
+    {
+      "row": 143,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đề ra chủ trương?",
+      "gold_answer": "thành lập Mặt trận Việt Nam độc lập đồng minh."
+    },
+    {
+      "row": 146,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Phong trào cách mạng 1930-1931, phong trào dân chủ 1936-1939 và phong trào giải phóng dân tộc 1939-1945 ở Việt Nam đều?",
+      "gold_answer": "dựa vào lực lượng chính trị quần chúng."
+    },
+    {
+      "row": 147,
+      "reason": "explicit_date_after_1945",
+      "question": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2-1951) đánh dấu bước phát triển mới trong quá trình lãnh đạo cách mạng của Đảng, vì đã làm gì?",
+      "gold_answer": "đề ra nhiệm vụ phát triển những cơ sở của chế độ mới để tiến lên chủ nghĩa xã hội."
+    },
+    {
+      "row": 148,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Sự ra đời của Hội Văn hóa Cứu quốc Việt Nam năm 1944 là một minh chứng cho?",
+      "gold_answer": "sự thành công trong thực tế của chiến lược đại đoàn kết dân tộc."
+    },
+    {
+      "row": 149,
+      "reason": "explicit_date_after_1945",
+      "question": "Trong những năm 1945-1950, nhân dân Ấn Độ đấu tranh chống thực dân nào sau đây?\nA. Bồ Đào Nha.\nB. Anh.\nC. Tây Ban Nha.\nD. Bỉ.",
+      "gold_answer": "Anh."
+    },
+    {
+      "row": 155,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Luận cương chính trị (tháng 10-1930) của Đảng Cộng sản Đông Dương xác định:?",
+      "gold_answer": "lãnh đạo cách mạng là giai cấp công nhân."
+    },
+    {
+      "row": 159,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đề ra chủ trương:?",
+      "gold_answer": "tiếp tục tạm gác khẩu hiệu cách mạng ruộng đất."
+    },
+    {
+      "row": 160,
+      "reason": "explicit_date_after_1945",
+      "question": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2-1951) đánh dấu bước phát triển mới trong quá trình lãnh đạo cách mạng của Đảng, vì đã:?",
+      "gold_answer": "khẳng định sứ mệnh của tổ chức chính trị cầm quyền trong kháng chiến."
+    },
+    {
+      "row": 161,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Phong trào cách mạng 1930-1931, phong trào dân chủ 1936-1939 và phong trào giải phóng dân tộc 1939-1945 ở Việt Nam đều:?",
+      "gold_answer": "đấu tranh chống lại kẻ thù của dân tộc."
+    },
+    {
+      "row": 162,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Sự ra đời của Hội Văn hóa Cứu quốc Việt Nam năm 1944 là một minh chứng cho:?",
+      "gold_answer": "tinh thần dân tộc của những người hoạt động trên lĩnh vực văn hóa."
+    },
+    {
+      "row": 163,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong hơn một năm kể từ ngày Cách mạng tháng Tám năm 1945 thành công, nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "tiến hành giải quyết nạn đói."
+    },
+    {
+      "row": 165,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "xây dựng Mặt trận Việt Minh."
+    },
+    {
+      "row": 167,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong phong trào giải phóng dân tộc 1939 - 1945, Nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "tiến hành tổng khởi nghĩa."
+    },
+    {
+      "row": 169,
+      "reason": "explicit_date_after_1945",
+      "question": "Đường lối đổi mới của Đảng Cộng sản Việt Nam (từ tháng 12 - 1986) có nội dung nào sau đây?\nA. Chỉ tập trung đổi mới về văn hóa.\nB. Đổi mới kinh tế gắn liền với đổi mới chính trị.\nC. Chỉ đổi mới về tổ chức và tư tưởng.\nD. Chỉ tập trung đổi mới về chính trị.",
+      "gold_answer": "Đổi mới kinh tế gắn liền với đổi mới chính trị."
+    },
+    {
+      "row": 170,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Trong phong trào dân chủ 1936 - 1939, Nhân dân Việt Nam đã làm gì?",
+      "gold_answer": "biểu tình đưa yêu sách về dân chủ."
+    },
+    {
+      "row": 171,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Luận cương chính trị (tháng 10 - 1930) của Đảng Cộng sản Đông Dương xác định?",
+      "gold_answer": "nhiệm vụ cách mạng là đánh đổ phong kiến và đế quốc."
+    },
+    {
+      "row": 174,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5 - 1941) đề ra chủ trương?",
+      "gold_answer": "thành lập Mặt trận Việt Nam độc lập đồng minh."
+    },
+    {
+      "row": 175,
+      "reason": "duplicate_stem_conflicting_gold_without_options",
+      "question": "Phong trào cách mạng 1930 - 1931, phong trào dân chủ 1936 - 1939 và phong trào giải phóng dân tộc 1939 - 1945 ở Việt Nam đều?",
+      "gold_answer": "đấu tranh đòi các quyền lợi cho dân tộc."
+    },
+    {
+      "row": 176,
+      "reason": "explicit_date_after_1945",
+      "question": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2 - 1951) đánh dấu bước phát triển mới trong quá trình lãnh đạo cách mạng của Đảng, vì đã làm gì?",
+      "gold_answer": "hoàn chỉnh chủ trương giải quyết vấn đề dân tộc trong phạm vi từng nước ở Đông Dương."
+    }
+  ],
+  "policy": [
+    "Exclude questions with any explicit year after 1945.",
+    "Exclude no-options duplicate stems when retained gold answers conflict.",
+    "Exclude two manually verified source answer-key errors."
+  ]
+}

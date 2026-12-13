@@ -1,0 +1,673 @@
+﻿RowId,IsAudited,Question,GoldAnswer,minirag_acc,minirag_err,cra_acc,cra_err,tama_acc,tama_err
+1,1,"Trong năm đầu sau Cách mạng tháng Tám (1945), nhân dân Việt Nam tham gia phong trào nào sau đây?
+A. Đòi Áo rút quân về nước.
+B. Chống phân biệt chủng tộc.
+C. Chống biến đổi khí hậu.
+D. Xóa nạn mù chữ.",Xóa nạn mù chữ.,False,False,False,False,False,False
+2,1,"Trong giai đoạn 1939 - 1945, nhân dân Việt Nam có hoạt động nào sau đây?
+A. Yêu cầu Mĩ bồi thường chiến tranh.
+B. Mở chiến dịch Huế - Đà Nẵng.
+C. Xây dựng Khu giải phóng Việt Bắc.
+D. Gia nhập tổ chức Liên hợp quốc.",Xây dựng Khu giải phóng Việt Bắc.,True,False,True,False,True,False
+3,0,"Trong cuộc chiến tranh xâm lược Đông Dương (1945 - 1954), thực dân Pháp có hoạt động nào sau đây?
+A. Hợp tác chặt chẽ với Cuba.
+B. Gia nhập Hội đồng tương trợ kinh tế.
+C. Hợp tác chặt chẽ với Liên Xô.
+D. Tiến công lên căn cứ địa Việt Bắc.",Tiến công lên căn cứ địa Việt Bắc.,True,False,True,False,True,False
+4,1,"Quốc gia nào sau đây ở châu Âu chịu hậu quả nặng nề bởi cuộc Chiến tranh thế giới thứ hai (1939 - 1945)?
+A. Ai Cập.
+B. Ấn Độ.
+C. Liên Xô.
+D. Thái Lan.",Liên Xô.,True,False,True,False,True,False
+5,1,"Ở Việt Nam, trong phong trào cách mạng 1930 - 1931, nhân dân Nghệ An và Hà Tĩnh đã thành lập?",Chính quyền Xô viết.,True,False,False,False,True,False
+6,1,"Tổ chức nào sau đây được thành lập theo quyết định của Hội nghị Ianta (2 - 1945)?
+A. Liên hợp quốc.
+B. Quốc hội châu Âu.
+C. Đảng Quốc đại.
+D. Liên minh châu Âu.",Liên hợp quốc.,True,False,True,False,True,False
+7,1,"Chiến tranh thế giới thứ hai (1939 - 1945) bùng nổ là do nguyên nhân nào sau đây?
+A. Mâu thuẫn giữa các nước đế quốc về vấn đề thuộc địa.
+B. Sự xuất hiện của Tổ chức Hiệp ước Bắc Đại Tây Dương.
+C. Sự xuất hiện, hoạt động của Tổ chức Hiệp ước Vácsava.
+D. Tác động từ sự tan rã của trật tự thế giới hai cực Ianta.",Mâu thuẫn giữa các nước đế quốc về vấn đề thuộc địa.,True,False,True,False,True,False
+8,1,"Nội dung nào sau đây là một trong những nguyên nhân chủ quan dẫn tới thắng lợi của cuộc Cách mạng tháng Tám năm 1945 ở Việt Nam?
+A. Lực lượng vũ trang ba thứ quân đóng vai trò quyết định.
+B. Có sự giúp đỡ của các nước trong hệ thống xã hội chủ nghĩa.
+C. Có sự viện trợ kinh tế, quân sự của Lào và Campuchia.
+D. Sự lãnh đạo đúng đắn của Đảng Cộng sản Đông Dương.",Sự lãnh đạo đúng đắn của Đảng Cộng sản Đông Dương.,True,False,True,False,True,False
+9,1,"Phong trào đấu tranh của nhân dân Việt Nam trong những năm 1936 - 1939 có điểm khác biệt nào sau đây so với những năm 1930 - 1931?
+A. Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.
+B. Khẳng định sự lớn mạnh và vai trò lãnh đạo cách mạng của giai cấp công nhân.
+C. Mang tính chất dân tộc, dân chủ và cách mạng.
+D. Rèn luyện lực lượng chính trị cho cách mạng.","Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.",True,False,True,False,True,False
+10,1,"Ở Việt Nam, Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3 - 1945) chưa phát động toàn dân tổng khởi nghĩa giành chính quyền vì một trong những lí do nào sau đây?
+A. Căn cứ địa cách mạng chưa được xây dựng, phát triển mở rộng.
+B. Quân phiệt Nhật Bản vẫn cấu kết với thực dân Pháp.
+C. Đối tượng chính của cách mạng chưa suy yếu cực độ.
+D. Phe Đồng minh chưa giành được thắng lợi lớn trên chiến trường.",Đối tượng chính của cách mạng chưa suy yếu cực độ.,False,True,False,True,False,True
+11,0,"Thực tiễn 30 năm chiến tranh giải phóng dân tộc và bảo vệ Tổ quốc (1945 - 1975) của nhân dân Việt Nam cho thấy quá trình kết hợp chặt chẽ giữa đấu tranh quân sự với đấu tranh ngoại giao có đặc điểm nào sau đây?
+A. Thắng lợi trên chiến trường luôn là yếu tố quyết định kết quả của đàm phán ngoại giao.
+B. Ngoại giao luôn đi trước một bước để tạo đà cho các thắng lợi trên mặt trận quân sự.
+C. Đấu tranh ngoại giao luôn phụ thuộc hoàn toàn vào sự ủng hộ của bạn bè quốc tế.
+D. Đấu tranh quân sự và đấu tranh ngoại giao luôn có vị trí, vai trò độc lập với nhau.","Đấu tranh quân sự và đấu tranh ngoại giao luôn có vị trí, vai trò độc lập với nhau.",False,True,False,True,False,True
+12,1,"Tháng 9 - 1945, quân đội nước nào sau đây giúp đỡ thực dân Pháp trở lại xâm lược Việt Nam?
+A. Vênêxuêla.
+B. Pêru.
+C. Anh.
+D. Côlômbia.",Anh.,True,False,True,False,True,False
+13,1,Luận cương chính trị (10 - 1930) của Đảng Cộng sản Đông Dương xác định động lực cách mạng là?,giai cấp công nhân và nông dân.,False,True,False,True,False,True
+14,1,"Trong thời gian 1940 - 1945, nhân dân Việt Nam trực tiếp chống lại?",quân phiệt Nhật Bản.,False,True,False,True,False,True
+15,1,"Ở Việt Nam, sự kiện nào sau đây đánh dấu Đảng Cộng sản Đông Dương trở thành Đảng cầm quyền?
+A. Chiến dịch Điện Biên Phủ thắng lợi.
+B. Chiến dịch Hồ Chí Minh thắng lợi.
+C. Đảng Cộng sản Việt Nam ra đời.
+D. Cách mạng tháng Tám thành công.",Cách mạng tháng Tám thành công.,True,False,True,False,True,False
+16,0,"Trong giai đoạn 1945 - 1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?
+A. Liên minh châu Âu khủng hoảng và giải thể.
+B. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.
+C. Hiệp hội các quốc gia Đông Nam Á được thành lập.
+D. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.",Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.,True,False,True,False,True,False
+17,0,"Tháng 3 - 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp ""hòa để tiến"" trong bối cảnh nào sau đây?
+A. Trung ương Cục miền Nam ra đời.
+B. Quân giải phóng miền Nam ra đời.
+C. Hiệp ước Hoa - Pháp được kí kết.
+D. Mĩ đã rút hết quân khỏi Việt Nam.",Hiệp ước Hoa - Pháp được kí kết.,True,False,True,False,True,False
+18,0,"Nhận định nào sau đây là đúng về Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2 - 1951)?
+A. Đã tập trung hoàn thành triệt để khẩu hiệu ""người cày có ruộng"".
+B. Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân.
+C. Chứng tỏ vai trò của Đảng trong việc hoàn thiện đường lối chung của cách mạng Đông Dương.
+D. Thể hiện sự nhạy bén và linh hoạt của Việt Nam về thay đổi đường lối chiến lược cách mạng.",Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân.,False,True,False,True,False,True
+19,0,"Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11 - 1939) chủ trương tạm gác khẩu hiệu ""cách mạng ruộng đất"" nhằm?",phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính.,False,True,False,True,False,True
+20,1,"Nội dung nào sau đây là điểm tương đồng giữa phong trào cách mạng 1930 - 1931 và phong trào dân chủ 1936 - 1939 ở Việt Nam?
+A. Chú trọng đấu tranh giành chính quyền về tay nhân dân.
+B. Xác định giành độc lập và ruộng đất là mục tiêu trước mắt.
+C. Liên kết lực lượng toàn dân tộc chống đế quốc, phát xít.
+D. Có sự tác động của thời đại và mang tính chất dân tộc.",Có sự tác động của thời đại và mang tính chất dân tộc.,True,False,True,False,True,False
+21,1,Luận cương chính trị (10-1930) của Đảng Cộng sản Đông Dương xác định động lực cách mạng là?,giai cấp công nhân và nông dân.,False,True,False,True,False,True
+22,1,"Tháng 9 – 1945, quân đội nước nào sau đây giúp đỡ thực dân Pháp trở lại xâm lược Việt Nam?
+A. Côlômbia.
+B. Vênêxuêla.
+C. Anh.
+D. Pêru.",Anh.,True,False,True,False,True,False
+23,1,"Trong thời gian 1940 – 1945, nhân dân Việt Nam trực tiếp chống lại?",quân phiệt Nhật Bản.,False,True,False,True,False,True
+24,0,"Trong giai đoạn 1945-1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?
+A. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.
+B. Liên minh Châu Âu khủng hoảng và giải thể.
+C. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.
+D. Hiệp hội các quốc gia Đông Nam Á được thành lập.",Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.,True,False,True,False,True,False
+25,0,"Tháng 3 – 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp “hòa để tiến” trong bối cảnh nào sau đây?
+A. Quân giải phóng miền Nam ra đời.
+B. Hiệp ước Hoa – Pháp được kí kết.
+C. Mĩ đã rút hết quân khỏi Việt Nam.
+D. Trung ương Cục miền Nam ra đời.",Hiệp ước Hoa – Pháp được kí kết.,True,False,True,False,True,False
+26,1,"Chiến tranh thế giới thứ hai (1939 – 1945) bùng nổ là do nguyên nhân nào sau đây?
+A. Những tác động từ sự tan rã của trật tự thế giới hai cực Ianta.
+B. Mĩ và Liên Xô đã tuyên bố chấm dứt Chiến tranh lạnh.
+C. Mĩ giúp các nước Tây Âu thực hiện “Kế hoạch Mácsan”.
+D. Tác động của cuộc khủng hoảng kinh tế thế giới 1929-1933.",Tác động của cuộc khủng hoảng kinh tế thế giới 1929-1933.,True,False,True,False,True,False
+27,1,"Ở Việt Nam, Hội nghị Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương (3-1945) chưa phát động toàn dân tổng khởi nghĩa giành chính quyền vì một trong những lí do nào sau đây?
+A. Quân phiệt Nhật Bản vẫn câu kết với thực dân Pháp.
+B. Đối tượng chính của cách mạng chưa suy yếu cực độ.
+C. Phe Đồng minh chưa giành được thắng lợi lớn trên chiến trường.
+D. Căn cứ địa cách mạng chưa được xây dựng, phát triển mở rộng.",Đối tượng chính của cách mạng chưa suy yếu cực độ.,True,False,True,False,False,True
+28,1,"Phong trào đấu tranh của nhân dân Việt Nam trong những năm 1936 – 1939 có điểm khác biệt nào sau đây so với những năm 1930 – 1931?
+A. Khẳng định sự lớn mạnh và vai trò lãnh đạo cách mạng của giai cấp công nhân.
+B. Rèn luyện lực lượng chính trị cho cách mạng.
+C. Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.
+D. Mang tính chất dân tộc, dân chủ và cách mạng.","Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.",True,False,True,False,True,False
+29,0,"Trong cuộc chiến tranh xâm lược Đông Dương (1945 – 1954), thực dân Pháp có hoạt động nào sau đây?
+A. Hợp tác chặt chẽ với Cuba.
+B. Tiến công lên căn cứ địa Việt Bắc.
+C. Hợp tác chặt chẽ với Liên Xô.
+D. Gia nhập Hội đồng tương trợ kinh tế.",Tiến công lên căn cứ địa Việt Bắc.,True,False,True,False,True,False
+30,1,"Quốc gia nào sau đây ở châu Âu chịu hậu quả nặng nề bởi cuộc Chiến tranh thế giới thứ hai (1939-1945)?
+A. Thái Lan.
+B. Liên Xô.
+C. Ấn Độ.
+D. Ai Cập.",Liên Xô.,True,False,True,False,True,False
+31,1,"Ở Việt Nam, trong phong trào cách mạng 1930 – 1931, nhân dân Nghệ An và Hà Tĩnh đã thành lập?",Chính quyền Xô viết.,True,False,True,False,True,False
+32,1,"Trong giai đoạn 1939 – 1945, nhân dân Việt Nam có hoạt động nào sau đây?
+A. Xây dựng Khu giải phóng Việt Bắc.
+B. Yêu cầu Mĩ bồi thường chiến tranh.
+C. Mở chiến dịch Huế – Đà Nẵng.
+D. Gia nhập tổ chức Liên hợp quốc.",Xây dựng Khu giải phóng Việt Bắc.,True,False,True,False,True,False
+33,1,"Tổ chức nào sau đây được thành lập theo quyết định của Hội nghị Ianta (2-1945)?
+A. Liên hợp quốc.
+B. Đảng Quốc đại.
+C. Liên minh châu Âu.
+D. Quốc hội châu Âu.",Liên hợp quốc.,True,False,True,False,True,False
+34,1,"Nội dung nào sau đây là điểm tương đồng giữa phong trào cách mạng 1930 – 1931 và phong trào dân chủ 1936-1939 ở Việt Nam?
+A. Xác định giành độc lập và ruộng đất là mục tiêu trước mắt
+B. Có sự tác động của thời đại và mang tính chất dân tộc
+C. Liên kết lực lượng toàn dân tộc chống đế quốc, phát xít
+D. Chú trọng đấu tranh giành chính quyền về tay nhân dân",Có sự tác động của thời đại và mang tính chất dân tộc,True,False,True,False,True,False
+35,0,"Nhận định nào sau đây là đúng về Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2-1951)?
+A. Chứng tỏ vai trò của Đảng trong việc hoàn thiện đường lối chung của cách mạng Đông Dương
+B. Đã tập trung hoàn thành triệt để khẩu hiệu “người cày có ruộng”
+C. Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân
+D. Thể hiện sự nhạy bén và linh hoạt của Việt Nam về thay đổi đường lối chiến lược cách mạng",Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân,False,True,False,False,False,True
+36,0,Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11-1939) chủ trương tạm gác khẩu hiệu “cách mạng ruộng đất” nhằm?,phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính,False,False,False,False,False,False
+37,0,"Trong giai đoạn 1945 – 1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?
+A. Hiệp hội các quốc gia Đông Nam Á được thành lập.
+B. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.
+C. Liên minh Châu Âu khủng hoảng và giải thể.
+D. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.",Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.,True,False,True,False,True,False
+38,1,"Phong trào đấu tranh của nhân dân Việt Nam trong những năm 1936 – 1939 có điểm khác biệt nào sau đây so với những năm 1930-1931?
+A. Khẳng định sự lớn mạnh và vai trò lãnh đạo cách mạng của giai cấp công nhân.
+B. Mang tính chất dân tộc, dân chủ và cách mạng.
+C. Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.
+D. Rèn luyện lực lượng chính trị cho cách mạng.","Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.",True,False,True,False,True,False
+39,1,"Trong giai đoạn 1939–1945, nhân dân Việt Nam có hoạt động nào sau đây?
+A. Mở chiến dịch Huế – Đà Nẵng.
+B. Xây dựng Khu giải phóng Việt Bắc.
+C. Yêu cầu Mĩ bồi thường chiến tranh.
+D. Gia nhập tổ chức Liên hợp quốc.",Xây dựng Khu giải phóng Việt Bắc.,True,False,True,False,True,False
+40,1,"Chiến tranh thế giới thứ hai (1939-1945) bùng nổ là do nguyên nhân nào sau đây?
+A. Mâu thuẫn giữa các nước đế quốc về vấn đề thuộc địa.
+B. Tác động từ sự tan rã của trật tự thế giới hai cực Ianta.
+C. Sự xuất hiện của Tổ chức Hiệp ước Bắc Đại Tây Dương.
+D. Sự xuất hiện, hoạt động của Tổ chức Hiệp ước Vácsava.",Mâu thuẫn giữa các nước đế quốc về vấn đề thuộc địa.,True,False,True,False,True,False
+41,0,"Tháng 3 – 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp hòa để tiến trong bối cảnh nào sau đây?
+A. Mĩ đã rút hết quân khỏi Việt Nam.
+B. Quân giải phóng miền Nam ra đời.
+C. Trung ương Cục miền Nam ra đời.
+D. Hiệp ước Hoa - Pháp được kí kết.",Hiệp ước Hoa - Pháp được kí kết.,True,False,True,False,True,False
+42,1,"Tổ chức nào sau đây được thành lập theo quyết định của Hội nghị Ianta (2 – 1945)?
+A. Đảng Quốc đại.
+B. Liên minh châu Âu.
+C. Liên hợp quốc.
+D. Quốc hội châu Âu.",Đảng Quốc đại.,False,True,False,True,False,True
+43,1,"Quốc gia nào sau đây ở châu Âu chịu hậu quả nặng nề bởi cuộc Chiến tranh thế giới thứ hai (1939 – 1945)?
+A. Thái Lan.
+B. Liên Xô.
+C. Ai Cập.
+D. Ấn Độ.",Liên Xô.,True,False,True,False,True,False
+44,0,"Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11 – 1939) chủ trương tạm gác khẩu hiệu ""cách mạng ruộng đất"" nhằm?","đánh đổ liên minh thực dân, phát xít và phản động tay sai.",False,False,False,False,False,False
+45,1,"Nội dung nào sau đây là điểm tương đồng giữa phong trào cách mạng 1930 – 1931 và phong trào dân chủ 1936 – 1939 ở Việt Nam?
+A. Liên kết lực lượng toàn dân tộc chống đế quốc, phát xít.
+B. Có sự tác động của thời đại và mang tính chất dân tộc.
+C. Chú trọng đấu tranh giành chính quyền về tay nhân dân.
+D. Xác định giành độc lập và ruộng đất là mục tiêu trước mắt.","Liên kết lực lượng toàn dân tộc chống đế quốc, phát xít.",False,True,False,True,False,True
+46,0,Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11 – 1939) chủ trương tạm gác khẩu hiệu “cách mạng ruộng đất” nhằm?,Phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính.,False,False,False,False,False,False
+47,1,Luận cương chính trị (10–1930) của Đảng Cộng sản Đông Dương xác định động lực cách mạng là?,giai cấp công nhân và nông dân.,False,True,False,True,False,True
+48,0,"Trong cuộc chiến tranh xâm lược Đông Dương (1945–1954), thực dân Pháp có hoạt động nào sau đây?
+A. Hợp tác chặt chẽ với Cuba.
+B. Tiến công lên căn cứ địa Việt Bắc.
+C. Hợp tác chặt chẽ với Liên Xô.
+D. Gia nhập Hội đồng tương trợ kinh tế.",Hợp tác chặt chẽ với Liên Xô.,False,True,False,True,False,True
+49,1,"Ở Việt Nam, trong phong trào cách mạng 1930–1931, nhân dân Nghệ An và Hà Tĩnh đã thành lập?",Chính quyền Xô viết.,True,False,True,False,True,False
+50,1,"Quốc gia nào sau đây ở châu Âu chịu hậu quả nặng nề bởi cuộc Chiến tranh thế giới thứ hai (1939–1945)?
+A. Ấn Độ.
+B. Liên Xô.
+C. Ai Cập.
+D. Thái Lan.",Ai Cập.,False,True,False,True,False,True
+51,1,"Phong trào đấu tranh của nhân dân Việt Nam trong những năm 1936-1939 có điểm khác biệt nào sau đây so với những năm 1930-1931?
+A. Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.
+B. Rèn luyện lực lượng chính trị cho cách mạng.
+C. Khẳng định sự lớn mạnh và vai trò lãnh đạo cách mạng của giai cấp công nhân.
+D. Mang tính chất dân tộc, dân chủ và cách mạng.","Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ.",True,False,True,False,True,False
+52,1,"Chiến tranh thế giới thứ hai (1939–1945) bùng nổ là do nguyên nhân nào sau đây?
+A. Mĩ giúp các nước Tây Âu thực hiện ""Kế hoạch Mácsan"".
+B. Những tác động từ sự tan rã của trật tự thế giới hai cực Ianta.
+C. Mĩ và Liên Xô đã tuyên bố chấm dứt Chiến tranh lạnh.
+D. Tác động của cuộc khủng hoảng kinh tế thế giới 1929–1933.",Tác động của cuộc khủng hoảng kinh tế thế giới 1929–1933.,True,False,True,False,True,False
+53,0,"Tháng 3–1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp ""hòa để tiến"" trong bối cảnh nào sau đây?
+A. Mĩ đã rút hết quân khỏi Việt Nam.
+B. Quân giải phóng miền Nam ra đời.
+C. Hiệp ước Hoa – Pháp được kí kết.
+D. Trung ương Cục miền Nam ra đời.",Hiệp ước Hoa – Pháp được kí kết.,False,True,False,True,True,False
+54,1,"Nội dung nào sau đây là điểm tương đồng giữa phong trào cách mạng 1930–1931 và phong trào dân chủ 1936–1939 ở Việt Nam?
+A. Liên kết lực lượng toàn dân tộc chống đế quốc, phát xít.
+B. Có sự tác động của thời đại và mang tính chất dân tộc.
+C. Chú trọng đấu tranh giành chính quyền về tay nhân dân.
+D. Xác định giành độc lập và ruộng đất là mục tiêu trước mắt.",Có sự tác động của thời đại và mang tính chất dân tộc.,True,False,True,False,True,False
+55,0,Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (11–1939) chủ trương tạm gác khẩu hiệu “cách mạng ruộng đất” nhằm?,phân hóa kẻ thù để tập trung đấu tranh chống kẻ thù chính.,False,True,False,True,False,True
+56,0,"Nhận định nào sau đây là đúng về Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2–1951)?
+A. Thể hiện sự nhạy bén và linh hoạt của Việt Nam về thay đổi đường lối chiến lược cách mạng.
+B. Đã tập trung hoàn thành triệt để khẩu hiệu ""người cày có ruộng"".
+C. Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân.
+D. Chứng tỏ vai trò của Đảng trong việc hoàn thiện đường lối chung của cách mạng Đông Dương.",Định hướng và thúc đẩy sự phát triển của chế độ dân chủ nhân dân.,False,True,False,True,False,True
+57,0,"Tháng 3 – 1946, Ban Thường vụ Trung ương Đảng Cộng sản Đông Dương đã chọn giải pháp ""hòa để tiến"" trong bối cảnh nào sau đây?
+A. Quân giải phóng miền Nam ra đời.
+B. Hiệp ước Hoa – Pháp được kí kết.
+C. Mĩ đã rút hết quân khỏi Việt Nam.
+D. Trung ương Cục miền Nam ra đời.",Hiệp ước Hoa – Pháp được kí kết.,False,True,True,False,True,False
+58,0,"Trong giai đoạn 1945–1952, yếu tố nào sau đây đã tác động đến chính sách đối ngoại của Nhật Bản?
+A. Liên minh Châu Âu khủng hoảng và giải thể.
+B. Hiệp hội các quốc gia Đông Nam Á được thành lập.
+C. Trật tự thế giới hai cực Ianta hoàn toàn sụp đổ.
+D. Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.",Mĩ phát động cuộc Chiến tranh lạnh chống Liên Xô.,True,False,True,False,True,False
+59,1,"Nội dung nào sau đây là điểm tương đồng giữa phong trào cách mạng 1930 - 1931 và phong trào dân chủ 1936-1939 ở Việt Nam?
+A. Liên kết lực lượng toàn dân tộc chống đế quốc, phát xít
+B. Xác định giành độc lập và ruộng đất là mục tiêu trước mắt
+C. Chú trọng đấu tranh giành chính quyền về tay nhân dân
+D. Có sự tác động của thời đại và mang tính chất dân tộc",Có sự tác động của thời đại và mang tính chất dân tộc,True,False,True,False,True,False
+60,1,"Tháng 9-1945, quân đội nước nào sau đây giúp đỡ thực dân Pháp trở lại xâm lược Việt Nam?
+A. Colombia.
+B. Vênêxuêla.
+C. Anh.
+D. Pêru.",Anh.,True,False,True,False,True,False
+61,1,"Phong trào đấu tranh của nhân dân Việt Nam trong những năm 1936-1939 có điểm khác biệt nào sau đây so với những năm 1930-1934?
+A. Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ
+B. Mang tính chất dân tộc, dân chủ và cách mạng
+C. Khẳng định sự lớn mạnh và vai trò lãnh đạo cách mạng của giai cấp công nhân
+D. Rèn luyện lực lượng chính trị cho cách mạng","Hình thành trên thực tế liên minh rộng rãi, có các lực lượng dân chủ và tiến bộ",True,False,True,False,True,False
+62,1,"Trong giai đoạn 1941-1945, cách mạng Việt Nam thực hiện nhiệm vụ nào sau đây?
+A. Chống chế độ phân biệt chủng tộc.
+B. Phát triển nền kinh tế thị trường.
+C. Xây dựng lực lượng chính trị.
+D. Thực hiện điện khí hóa toàn quốc.",Xây dựng lực lượng chính trị.,True,False,True,False,True,False
+63,1,"Ngay sau Cách mạng tháng Tám năm 1945, nước Việt Nam Dân chủ Cộng hòa phải đối phó với kẻ thù nào sau đây?
+A. Thực dân Hà Lan.
+B. Thực dân Pháp.
+C. Nicaragoa.
+D. Braxin.",Thực dân Pháp.,True,False,True,False,True,False
+64,1,"Hội nghị Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 7-1936) đã xác định một trong những nhiệm vụ trực tiếp, trước mắt của cách mạng Đông Dương là?",chống chế độ phản động thuộc địa.,False,True,False,True,False,True
+65,1,Một trong những nguyên nhân bùng nổ cuộc Chiến tranh thế giới thứ hai (1939-1945) là?,"chính sách nhượng bộ của chính phủ các nước Anh, Pháp đối với phe phát xít.",False,True,False,False,False,False
+66,1,"Yếu tố khách quan thuận lợi nào sau đây thúc đẩy phong trào giải phóng dân tộc ở các quốc gia Đông Nam Á bùng nổ ngay trong năm 1945?
+A. Đều có sự lãnh đạo của các chính đảng vô sản.
+B. Nhận sự viện trợ của Liên Xô và các nước Đông Âu.
+C. Sự phát triển mạnh mẽ của tổ chức Liên minh châu Âu.
+D. Phát xít Nhật đầu hàng Đồng minh không điều kiện.",Phát xít Nhật đầu hàng Đồng minh không điều kiện.,True,False,True,False,True,False
+67,1,Hội nghị hợp nhất các tổ chức cộng sản họp đầu năm 1930 tại Hương Cảng (Trung Quốc) đã quyết định lấy tên đảng là?,Đảng Cộng sản Việt Nam.,False,True,False,True,True,False
+68,1,"Năm 1945 ở Việt Nam, khởi nghĩa từng phần có đóng góp nào sau đây đối với cuộc Tổng khởi nghĩa tháng Tám?
+A. Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.
+B. Giành được chính quyền ở một số thành phố lớn, mở rộng căn cứ địa cách mạng.
+C. Mở rộng chiến khu cách mạng, tiến lên đánh đuổi Pháp - Nhật.
+D. Thúc đẩy nhanh quá trình thành lập mặt trận thống nhất ba dân tộc Đông Dương.","Phát triển, củng cố tiềm lực và mở rộng trận địa cách mạng.",True,False,True,False,False,True
+69,1,"Nội dung nào sau đây phản ánh không đúng công tác xây dựng mặt trận dân tộc của Đảng Cộng sản Đông Dương trong những năm 1936-1939?
+A. Điều chỉnh nhiệm vụ chiến lược và đề ra nhiệm vụ trước mắt phù hợp.
+B. Đoàn kết các giai cấp và tầng lớp thực hiện nhiệm vụ chung của cách mạng.
+C. Kết hợp hài hòa giữa nhiệm vụ của dân tộc và lực lượng dân chủ trên thế giới.
+D. Nhằm thực hiện nhiệm vụ chung của phong trào cách mạng thế giới.",Điều chỉnh nhiệm vụ chiến lược và đề ra nhiệm vụ trước mắt phù hợp.,False,True,False,True,False,True
+70,1,"Hội nghị Ban Chấp hành Trung ương tháng 11-1939 và Hội nghị Ban Chấp hành Trung ương tháng 5-1941 của Đảng Cộng sản Đông Dương đều chủ trương tạm gác khẩu hiệu cách mạng ruộng đất nhằm mục đích nào sau đây?
+A. Tập trung mũi nhọn vào kẻ thù chính của dân tộc là chống đế quốc và phát xít.
+B. Tập hợp giai cấp địa chủ phong kiến vào Mặt trận Việt Nam độc lập đồng minh.
+C. Tập trung lực lượng dân tộc nhằm giải quyết nhiệm vụ cao nhất của cách mạng.
+D. Tiến tới thực hiện thổ địa cách mạng trong khuôn khổ từng nước Đông Dương.",Tập trung lực lượng dân tộc nhằm giải quyết nhiệm vụ cao nhất của cách mạng.,True,False,True,False,True,False
+71,1,"Năm 1945, quốc gia nào sau đây ở khu vực Đông Nam Á tuyên bố độc lập?
+A. Nhật Bản.
+B. Anh.
+C. Đức.
+D. In-đô-nê-xi-a.",In-đô-nê-xi-a.,True,False,True,False,True,False
+72,1,"Nội dung nào sau đây là bối cảnh thế giới dẫn đến sự bùng nổ phong trào dân chủ 1936–1939 ở Việt Nam?
+A. Việt Nam đang tiến hành công cuộc đổi mới đất nước.
+B. Chính phủ Mặt trận Nhân dân lên cầm quyền ở Pháp.
+C. Trung ương Cục miền Nam ra đời.
+D. Quân giải phóng miền Nam thành lập.",Chính phủ Mặt trận Nhân dân lên cầm quyền ở Pháp.,True,False,True,False,True,False
+73,1,"Năm 1930, Việt Nam Quốc dân đảng lãnh đạo cuộc khởi nghĩa?",Yên Bái.,True,False,True,False,True,False
+74,1,"Trong giai đoạn 1941–1945, cách mạng Việt Nam thực hiện nhiệm vụ nào sau đây?
+A. Hiện đại hóa xã hội chủ nghĩa.
+B. Tiến hành điện khí hóa nông thôn.
+C. Xây dựng lực lượng vũ trang.
+D. Công nghiệp hóa xã hội chủ nghĩa.",Xây dựng lực lượng vũ trang.,True,False,True,False,True,False
+75,1,"Theo quyết định của Hội nghị Ianta (tháng 2–1945), quân đội nước nào sau đây chiếm đóng Nhật Bản?
+A. Bra-xin.
+B. Mĩ.
+C. Ác-hen-ti-na.
+D. Pê-ru.",Mĩ.,True,False,True,False,True,False
+76,1,"Nội dung nào sau đây là nguyên nhân dẫn đến sự bùng nổ Chiến tranh thế giới thứ hai (1939–1945)?
+A. Chính sách bành trướng, xâm lược của các nước phát xít.
+B. Mĩ ra sức thiết lập trật tự thế giới ""một cực"".
+C. Liên Xô và Mĩ kí Hiệp định hạn chế vũ khí tiến công chiến lược.
+D. Mĩ đề ra và thực hiện Kế hoạch Mác-san.","Chính sách bành trướng, xâm lược của các nước phát xít.",True,False,True,False,True,False
+77,0,"Nội dung nào sau đây là cơ sở để cuộc kháng chiến chống Pháp (1945–1954) của nhân dân Việt Nam nhận được sự ủng hộ từ lực lượng tiến bộ trên thế giới?
+A. Thực hiện nhiệm vụ chống chế độ độc tài quân sự.
+B. Góp phần đánh bại chủ nghĩa phát xít ở châu Âu.
+C. Nhằm buộc Mĩ phải từ bỏ chiến lược toàn cầu.
+D. Có tính chất giải phóng dân tộc và chính nghĩa.",Có tính chất giải phóng dân tộc và chính nghĩa.,True,False,True,False,True,False
+78,1,Cương lĩnh chính trị đầu tiên (năm 1930) của Đảng Cộng sản Việt Nam xác định cách mạng Việt Nam cần?,liên lạc với các dân tộc bị áp bức và vô sản thế giới.,False,False,False,False,False,False
+79,1,"Nội dung nào sau đây phản ánh không đúng công tác xây dựng mặt trận dân tộc của Đảng Cộng sản Đông Dương trong những năm 1936–1939?
+A. Đoàn kết các giai cấp và tầng lớp thực hiện nhiệm vụ chung của cách mạng.
+B. Kết hợp hài hòa giữa nhiệm vụ của dân tộc và lực lượng dân chủ trên thế giới.
+C. Nhằm thực hiện nhiệm vụ chung của phong trào cách mạng thế giới.
+D. Điều chỉnh nhiệm vụ chiến lược và đề ra nhiệm vụ trước mắt phù hợp.",Điều chỉnh nhiệm vụ chiến lược và đề ra nhiệm vụ trước mắt phù hợp.,False,True,False,True,False,True
+80,1,"Hội nghị Ban Chấp hành Trung ương tháng 11–1939 và Hội nghị Ban Chấp hành Trung ương tháng 5–1941 của Đảng Cộng sản Đông Dương đều chủ trương tạm gác khẩu hiệu cách mạng ruộng đất nhằm mục đích nào sau đây?
+A. Tập trung lực lượng dân tộc nhằm giải quyết nhiệm vụ cao nhất của cách mạng.
+B. Tập hợp giai cấp địa chủ phong kiến vào Mặt trận Việt Nam độc lập đồng minh.
+C. Tập trung mũi nhọn vào kẻ thù chính của dân tộc là chống đế quốc và phát xít.
+D. Tiến tới thực hiện thổ địa cách mạng trong khuôn khổ từng nước Đông Dương.",Tập trung lực lượng dân tộc nhằm giải quyết nhiệm vụ cao nhất của cách mạng.,True,False,True,False,True,False
+81,1,"Ở Việt Nam, phong trào cách mạng 1930-1931 có điểm mới nào sau đây so với các phong trào yêu nước trước đó?
+A. Là phong trào diễn ra trên quy mô rộng lớn trong cả nước, trọng tâm ở các đô thị.
+B. Là phong trào cách mạng đầu tiên có sự lãnh đạo trực tiếp của Quốc tế cộng sản.
+C. Có sự tham gia của liên minh công - nông trong một mặt trận dân tộc thống nhất.
+D. Thể hiện tính chất cách mạng triệt để trong việc thực hiện nhiệm vụ chiến lược.",Thể hiện tính chất cách mạng triệt để trong việc thực hiện nhiệm vụ chiến lược.,False,True,False,True,False,True
+82,0,"Thực tiễn ở Việt Nam cho thấy, cuộc Cách mạng tháng Tám năm 1945 và phong trào Đồng khởi (1959-1960)?","Lực lượng chính trị đóng vai trò chủ yếu, lực lượng vũ trang đóng vai trò hỗ trợ.",False,False,False,False,False,False
+83,1,"Trong công cuộc bảo vệ Tổ quốc hiện nay, Đảng Cộng sản Việt Nam đã kế thừa bài học kinh nghiệm nào sau đây từ Cách mạng tháng Tám năm 1945?
+A. Đề ra và thực hiện triệt để, đồng thời nhiệm vụ dân tộc và nhiệm vụ dân chủ.
+B. Nắm bắt tình hình trong nước và thế giới, kịp thời đề ra chủ trương phù hợp.
+C. Tuân thủ luật pháp quốc tế, chủ trương giải quyết các tranh chấp bằng biện pháp hòa bình.
+D. Xác định đấu tranh ngoại giao là mặt trận quyết định để bảo vệ quyền lợi quốc gia dân tộc.","Nắm bắt tình hình trong nước và thế giới, kịp thời đề ra chủ trương phù hợp.",True,False,True,False,True,False
+84,1,"Nội dung nào sau đây là bối cảnh thế giới dẫn đến sự bùng nổ phong trào dân chủ 1936-1939 ở Việt Nam?
+A. Trung ương Cục miền Nam ra đời.
+B. Việt Nam đang tiến hành công cuộc đổi mới đất nước.
+C. Quân giải phóng miền Nam thành lập.
+D. Chính phủ Mặt trận Nhân dân lên cầm quyền ở Pháp.",Chính phủ Mặt trận Nhân dân lên cầm quyền ở Pháp.,True,False,True,False,True,False
+85,1,"Theo quyết định của Hội nghị Ianta (tháng 2-1945), quân đội nước nào sau đây chiếm đóng Nhật Bản?
+A. Ác-hen-ti-na.
+B. Bra-xin.
+C. Pê-ru.
+D. Mĩ.",Mĩ.,True,False,True,False,True,False
+86,0,"Nội dung nào sau đây là cơ sở để cuộc kháng chiến chống Pháp (1945-1954) của nhân dân Việt Nam nhận được sự ủng hộ từ lực lượng tiến bộ trên thế giới?
+A. Nhằm buộc Mĩ phải từ bỏ chiến lược toàn cầu.
+B. Thực hiện nhiệm vụ chống chế độ độc tài quân sự.
+C. Có tính chất giải phóng dân tộc và chính nghĩa.
+D. Góp phần đánh bại chủ nghĩa phát xít ở châu Âu.",Có tính chất giải phóng dân tộc và chính nghĩa.,True,False,True,False,True,False
+87,1,"Nội dung nào sau đây là nguyên nhân dẫn đến sự bùng nổ cuộc Chiến tranh thế giới thứ hai (1939-1945)?
+A. Liên Xô và Mĩ kí Hiệp định hạn chế vũ khí tiến công chiến lược.
+B. Mĩ đề ra và thực hiện Kế hoạch Mác-san.
+C. Mĩ ra sức thiết lập trật tự thế giới ""đơn cực"".
+D. Chính sách bành trướng, xâm lược của các nước phát xít.","Chính sách bành trướng, xâm lược của các nước phát xít.",True,False,True,False,True,False
+88,0,"Trong phong trào dân chủ 1936-1939, nhân dân Việt Nam đã làm gì?",đấu tranh đòi các quyền dân sinh.,True,False,True,False,True,False
+89,1,Lực lượng vũ trang được xây dựng ở Việt Nam trong giai đoạn 1939-1945 là?,Trung đội Cứu quốc quân II.,False,True,False,True,False,True
+90,1,"Theo quyết định của Hội nghị Ianta (tháng 2-1945), quân đội Liên Xô chiếm đóng khu vực nào sau đây?
+A. Tây Đức.
+B. Bắc Triều Tiên.
+C. Tây Âu.
+D. Tây Béclin.",Tây Béclin.,False,True,False,True,False,True
+91,0,"Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là đàn áp phong trào công nhân quốc tế?
+A. Italia.
+B. Nhật Bản.
+C. Mĩ.
+D. Đức.",Mĩ.,True,False,True,False,True,False
+92,0,Một trong những sự kiện diễn ra ở khu vực Đông Nam Á năm 1945 là?,Cộng đồng châu Âu (EC) ra đời.,False,True,False,True,False,True
+93,1,"Sự kiện lịch sử thế giới nào sau đây có ảnh hưởng đến cách mạng Việt Nam trong giai đoạn 1939-1945?
+A. Quân Đồng minh chiến thắng phe phát xít.
+B. Nước Cộng hòa Nhân dân Trung Hoa ra đời.
+C. Liên Xô phóng thành công vệ tinh nhân tạo.
+D. Nước Cộng hòa Ấn Độ được thành lập.",Quân Đồng minh chiến thắng phe phát xít.,True,False,True,False,True,False
+94,1,"Nội dung nào sau đây phản ánh không đúng về phong trào cách mạng 1930-1931 ở Việt Nam?
+A. Chứng minh vai trò của khối liên minh công nông trong thực tiễn.
+B. Khẳng định đường lối cách mạng của Đảng Cộng sản là đúng đắn.
+C. Khẳng định trong thực tiễn quyền lãnh đạo của giai cấp công nhân.
+D. Mở ra kỉ nguyên độc lập, thống nhất, cả nước đi lên chủ nghĩa xã hội.",Khẳng định trong thực tiễn quyền lãnh đạo của giai cấp công nhân.,False,True,False,True,False,True
+95,1,"Cuộc vận động dân chủ 1936-1939 ở Việt Nam là phong trào cách mạng vì một trong những lí do nào sau đây?
+A. Là một bước thắng lợi để tiến lên hoàn thành giải phóng dân tộc.
+B. Trực tiếp ngăn chặn quân phiệt Nhật Bản tiến vào Đông Dương.
+C. Bước đầu thành lập được các hội Cứu quốc ở một số địa phương.
+D. Có sự kết hợp chặt chẽ đấu tranh chính trị với đấu tranh vũ trang.",Là một bước thắng lợi để tiến lên hoàn thành giải phóng dân tộc.,True,False,False,True,True,False
+96,1,"Phong trào cách mạng 1930-1931 để lại bài học kinh nghiệm nào sau đây cho sự nghiệp giải phóng dân tộc ở Việt Nam?
+A. Giải quyết nhiệm vụ dân chủ trước khi thực hiện nhiệm vụ dân tộc.
+B. Chỉ phát lệnh tổng khởi nghĩa khi đã có sự giúp đỡ từ bên ngoài.
+C. Không giải quyết quyền lợi giai cấp để tập trung vào vấn đề dân tộc.
+D. Giải quyết đúng đắn mối quan hệ giữa các lợi ích dân tộc và giai cấp.",Giải quyết nhiệm vụ dân chủ trước khi thực hiện nhiệm vụ dân tộc.,False,True,False,True,False,True
+97,1,"Tính chất dân chủ của các Xô viết ở Nghệ An và Hà Tĩnh (1930-1931) biểu hiện qua một trong những hoạt động nào sau đây?
+A. Thực hiện chính sách bảo đảm quyền lợi về chính trị cho nhân dân.
+B. Xóa bỏ quyền chiếm hữu ruộng đất của giai cấp địa chủ phong kiến.
+C. Thành lập chính quyền cách mạng của nhân dân, do nhân dân bầu ra.
+D. Xóa bỏ các giai cấp bóc lột, đưa công nông lên nắm chính quyền.","Xóa bỏ các giai cấp bóc lột, đưa công nông lên nắm chính quyền.",False,True,False,True,False,True
+98,0,Thực tiễn quá trình xây dựng các mặt trận dân tộc thống nhất trong tiến trình cách mạng Việt Nam (1930-1975) cho thấy?,mặt trận là một khối đoàn kết không có mâu thuẫn và đấu tranh nội bộ.,False,True,False,True,False,True
+99,0,"Trong giai đoạn 1941-1945 cách mạng Việt Nam thực hiện nhiệm vụ nào sau đây?
+A. Hiện đại hóa xã hội chủ nghĩa.
+B. Tiến hành điện khí hóa nông thôn.
+C. Xây dựng lực lượng vũ trang.
+D. Công nghiệp hóa xã hội chủ nghĩa.",Tiến hành điện khí hóa nông thôn.,False,True,False,True,False,True
+100,0,"Nhân tố nào sau đây thúc đẩy sự phát triển kinh tế Mỹ trong những năm 1945-1973?
+A. Bị chủ nghĩa khủng bố quốc tế tấn công.
+B. Chính sách quản lí có hiệu quả của nhà nước.
+C. Ngân sách đầu tư cho quốc phòng thấp.
+D. Chiến tranh thế giới thứ nhất kết thúc.",Bị chủ nghĩa khủng bố quốc tế tấn công.,False,True,False,True,False,True
+101,1,"Năm 1941, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương chủ trương giúp đỡ việc lập mặt trận ở nước nào sau đây?
+A. Lào.
+B. Thụy Điển.
+C. Na Uy.
+D. Thụy Sĩ.",Lào.,True,False,True,False,True,False
+102,0,"Nội dung nào sau đây là đường lối đổi mới về chính trị của Đảng Cộng sản Việt Nam đề ra từ năm 1986?
+A. Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa.
+B. Chỉ phát triển công nghiệp nhẹ.
+C. Duy trì nền kinh tế kế hoạch, tập trung, bao cấp.
+D. Chỉ phát triển kinh tế tập thể.",Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa.,True,False,True,False,True,False
+103,1,"Hội nghị Ianta (tháng 2-1945) đã quyết định vấn đề nào sau đây?
+A. Thành lập Quỹ Tiền tệ quốc tế (IMF).
+B. Thành lập Ngân hàng Thế giới (WB).
+C. Thành lập Liên minh châu Âu (EU).
+D. Tiêu diệt tận gốc quân phiệt Nhật Bản.",Tiêu diệt tận gốc quân phiệt Nhật Bản.,False,False,False,False,False,False
+104,1,Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10-1930) xác định nhiệm vụ chiến lược của cách mạng Việt Nam là?,"đánh đổ phong kiến, đế quốc.",False,True,True,False,False,True
+105,1,"Trong giai đoạn 1939-1945, sự kiện lịch sử thế giới nào sau đây có ảnh hưởng đến cách mạng Việt Nam?
+A. Diễn đàn hợp tác Á-Âu (ASEM) được thành lập.
+B. Hiệp ước Thương mại tự do Bắc Mĩ (NAFTA) ra đời.
+C. Liên Xô tham gia chiến tranh chống phát xít.
+D. Hiệp hội các quốc gia Đông Nam Á (ASEAN) ra đời.",Liên Xô tham gia chiến tranh chống phát xít.,True,False,True,False,True,False
+106,1,"Nội dung nào sau đây là nguyên nhân khách quan dẫn đến thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam?
+A. Phát xít Nhật Bản đầu hàng Đồng minh không điều kiện.
+B. Truyền thống yêu nước của toàn dân tộc được phát huy.
+C. Quá trình chuẩn bị toàn diện của Đảng Cộng sản Đông Dương.
+D. Đường lối đúng đắn, sáng tạo của Đảng Cộng sản Đông Dương.",Phát xít Nhật Bản đầu hàng Đồng minh không điều kiện.,True,False,True,False,True,False
+107,1,"Nội dung nào sau đây phản ánh đúng một trong những thành quả của phong trào cách mạng 1930-1931 ở Việt Nam?
+A. Xây dựng được lực lượng chính trị và lực lượng vũ trang ba thứ quân.
+B. Hai giai cấp chủ lực của cách mạng đoàn kết, trưởng thành trong chiến đấu.
+C. Hoàn thành cải cách ruộng đất tại các vùng do xô viết kiểm soát.
+D. Xây dựng được mặt trận dân tộc trên nền tảng liên minh công-nông.","Hai giai cấp chủ lực của cách mạng đoàn kết, trưởng thành trong chiến đấu.",True,False,True,False,True,False
+108,1,"Nội dung nào sau đây phản ánh đúng tính chất dân chủ của Cách mạng tháng Tám năm 1945 ở Việt Nam?
+A. Giải quyết thành công mọi mâu thuẫn giai cấp trong xã hội thuộc địa.
+B. Lật đổ chế độ phong kiến và xóa bỏ được mọi tàn dư của chế độ cũ.
+C. Đóng góp vào cuộc đấu tranh chống phát xít của các nước xã hội chủ nghĩa.
+D. Đóng góp vào sự nghiệp chung của các lực lượng tiến bộ trên thế giới.",Đóng góp vào sự nghiệp chung của các lực lượng tiến bộ trên thế giới.,True,False,True,False,True,False
+109,0,"Trong cuộc chiến tranh xâm lược Việt Nam của thực dân Pháp (1945-1954), kế hoạch Đờ Lát đơ Tátxinhi có điểm khác biệt nào sau đây so với kế hoạch Rove?
+A. Có mục tiêu giành thắng lợi quân sự quyết định để kết thúc chiến tranh.
+B. Diễn ra khi Pháp mất thế chủ động chiến lược trên chiến trường chính.
+C. Được triển khai với nguồn viện trợ quân sự và viện trợ kinh tế của Mĩ.
+D. Được thực hiện trong bối cảnh cuộc đối đầu Đông-Tây đang căng thẳng.",Diễn ra khi Pháp mất thế chủ động chiến lược trên chiến trường chính.,False,True,False,True,False,True
+110,0,Cách mạng tháng Tám năm 1945 ở Việt Nam và Cách mạng Cuba năm 1959 đều?,được lãnh đạo bởi những lực lượng xã hội tiên tiến.,True,False,True,False,True,False
+111,1,"Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) chủ trương giúp đỡ việc lập mặt trận ở nước nào sau đây?
+A. Thụy Sĩ.
+B. Campuchia.
+C. Na Uy.
+D. Thụy Điển.",Campuchia.,True,False,True,False,True,False
+112,1,"Trong phong trào cách mạng 1930-1931 ở Việt Nam, các xô viết đã ra đời ở địa phương nào sau đây?
+A. Sài Gòn.
+B. Hà Nội.
+C. Đà Nẵng.
+D. Nghệ An, Hà Tĩnh.","Nghệ An, Hà Tĩnh.",True,False,True,False,True,False
+113,0,"Từ năm 1945 đến năm 1954, nhân dân Lào đấu tranh chống lại kẻ thù nào sau đây?
+A. Nam Phi.
+B. Mêhicô.
+C. Hà Lan.
+D. Pháp.",Pháp.,True,False,True,False,True,False
+114,0,"Nội dung nào sau đây là điểm nổi bật trong chính sách đối ngoại của các nước Tây Âu trong những năm 1945-1950?
+A. Hợp tác chiến lược với Trung Quốc.
+B. Tìm cách trở lại các thuộc địa cũ.
+C. Hợp tác chiến lược với Liên Xô.
+D. Hợp tác chiến lược với Cuba.",Tìm cách trở lại các thuộc địa cũ.,True,False,True,False,True,False
+115,1,"Nội dung nào sau đây không là lí do để Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) chủ trương giải quyết vấn đề dân tộc ở từng nước Đông Dương?
+A. Điều kiện lịch sử cụ thể của từng nước Đông Dương.
+B. Cần sớm hoàn thành mục tiêu độc lập dân tộc.
+C. Tính chất cuộc cách mạng ở Đông Dương đã thay đổi.
+D. Nhằm phát huy cao nhất quyền dân tộc tự quyết.",Tính chất cuộc cách mạng ở Đông Dương đã thay đổi.,False,True,False,True,False,True
+116,1,"Ở Việt Nam, phong trào cách mạng 1930-1931 là bước phát triển mới về chất so với các phong trào đấu tranh trước đó vì một trong những lí do nào sau đây?
+A. Xuất hiện liên minh của các lực lượng cách mạng chủ lực.
+B. Hoàn thành triệt để mục tiêu của cách mạng.
+C. Dùng phương pháp bạo lực để đánh đổ kẻ thù của dân tộc.
+D. Thành lập được chính quyền của toàn dân tộc.",Xuất hiện liên minh của các lực lượng cách mạng chủ lực.,True,False,False,True,True,False
+117,0,"Tiến trình vận động giải phóng dân tộc (1939-1945) và chiến tranh cách mạng (1945-1975) ở Việt Nam đều chịu tác động nào sau đây từ tình hình quốc tế?
+A. Quan hệ vừa hợp tác vừa đối đầu giữa các nước trong trật tự thế giới hai cực.
+B. Cuộc đấu tranh nhằm giải trừ chủ nghĩa thực dân đang diễn ra quyết liệt.
+C. Mĩ triển khai chiến lược toàn cầu nhằm đàn áp phong trào giải phóng dân tộc.
+D. Tình trạng căng thẳng do cuộc đối đầu giữa hai hệ thống xã hội đối lập.",Cuộc đấu tranh nhằm giải trừ chủ nghĩa thực dân đang diễn ra quyết liệt.,False,False,False,False,False,False
+118,1,"Trong những năm 1936-1945, cách mạng Việt Nam đã có đóng góp nào sau đây đối với cách mạng thế giới?
+A. Góp phần làm suy yếu chủ nghĩa thực dân mới và tan rã thuộc địa của chúng.
+B. Tham gia cùng các lực lượng tiến bộ đấu tranh vì quyền sống con người.
+C. Góp phần mở rộng hệ thống xã hội chủ nghĩa từ châu Âu đến châu Á.
+D. Tham gia cuộc đấu tranh bảo vệ hòa bình của các nước xã hội chủ nghĩa.",Góp phần mở rộng hệ thống xã hội chủ nghĩa từ châu Âu đến châu Á.,False,False,False,False,False,True
+119,0,"Trong cuộc chiến tranh xâm lược Việt Nam của thực dân Pháp (1945-1954), kế hoạch Đờ Lát đơ Tátxinhi có điểm khác biệt nào sau đây so với kế hoạch Rơve?
+A. Diễn ra trong bối cảnh quan hệ quốc tế căng thẳng do cuộc đối đầu Đông-Tây.
+B. Được đề ra khi Pháp bước đầu mất thế chủ động chiến lược trên chiến trường chính.
+C. Được triển khai với nguồn viện trợ quân sự và viện trợ kinh tế của Mĩ.
+D. Có mục tiêu giành thắng lợi quân sự quyết định để kết thúc chiến tranh.",Được đề ra khi Pháp bước đầu mất thế chủ động chiến lược trên chiến trường chính.,False,True,False,True,True,False
+120,1,"Từ năm 1945, nhân dân Nam Phi đấu tranh chống lại kẻ thù nào sau đây?
+A. Chủ nghĩa thực dân mới.
+B. Chế độ phân biệt chủng tộc.
+C. Chủ nghĩa phát xít.
+D. Chủ nghĩa thực dân cũ.",Chế độ phân biệt chủng tộc.,True,False,True,False,True,False
+121,1,"Ở Việt Nam, phong trào cách mạng 1930-1931 là bước phát triển mới về chất so với các phong trào đấu tranh trước đó là ở một trong những điểm nào sau đây?
+A. Có tổ chức lãnh đạo thống nhất trên cả nước.
+B. Thành lập được chính quyền của toàn dân tộc.
+C. Dùng phương pháp bạo lực để đánh đổ kẻ thù.
+D. Hoàn thành triệt để mục tiêu của cách mạng.",Có tổ chức lãnh đạo thống nhất trên cả nước.,False,True,True,False,False,True
+122,1,"Nội dung nào sau đây không là cơ sở để Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) chủ trương giải quyết vấn đề dân tộc trong khuôn khổ từng nước Đông Dương?
+A. Nhằm phát huy cao nhất quyền dân tộc tự quyết.
+B. Điều kiện lịch sử cụ thể của từng nước Đông Dương.
+C. Cần sớm hoàn thành mục tiêu độc lập dân tộc.
+D. Đặc điểm chiến lược của cách mạng giải quyết vấn đề dân tộc ở các nước Đông Dương.",Nhằm phát huy cao nhất quyền dân tộc tự quyết.,False,True,False,True,False,True
+123,0,"Trong những năm 1945-1975, cách mạng Việt Nam đã có đóng góp nào sau đây đối với cách mạng thế giới?
+A. Đấu tranh chống bộ phận phản động nhất của chủ nghĩa đế quốc.
+B. Góp phần mở rộng hệ thống xã hội chủ nghĩa từ châu Âu đến châu Á.
+C. Góp phần làm suy yếu chủ nghĩa thực dân mới và tân thuộc địa của chúng.
+D. Tham gia cuộc đấu tranh bảo vệ hòa bình của các nước xã hội chủ nghĩa.",Đấu tranh chống bộ phận phản động nhất của chủ nghĩa đế quốc.,False,True,False,True,False,True
+124,0,"Tiến trình vận động giải phóng dân tộc (1939-1945) và chiến tranh cách mạng (1945-1975) ở Việt Nam đều chịu tác động của nhân tố quốc tế nào sau đây?
+A. Quan hệ vừa hợp tác vừa đấu tranh giữa các nước trong trật tự thế giới hai cực
+B. Tình trạng căng thẳng do cuộc đối đầu giữa hai hệ thống xã hội đối lập
+C. Thế phát triển của cuộc đấu tranh vì hòa bình, dân chủ và tiến bộ xã hội
+D. Mĩ triển khai chiến lược toàn cầu nhằm đàn áp phong trào giải phóng dân tộc","Thế phát triển của cuộc đấu tranh vì hòa bình, dân chủ và tiến bộ xã hội",False,True,False,True,False,True
+125,0,"Từ năm 1945 đến năm 1973, kinh tế Mỹ?",phát triển mạnh mẽ.,False,True,False,True,False,False
+126,1,"Hội nghị Yalta (tháng 2-1945) đã quyết định vấn đề nào sau đây?
+A. Tiêu diệt tận gốc chủ nghĩa phát xít Đức.
+B. Thành lập Ngân hàng Thế giới (WB).
+C. Thành lập Quỹ Tiền tệ Quốc tế (IMF).
+D. Thành lập Liên minh châu Âu (EU).",Tiêu diệt tận gốc chủ nghĩa phát xít Đức.,True,False,True,False,True,False
+127,1,"Trong phong trào cách mạng 1930-1931 ở Việt Nam, các Xô viết đã ra đời ở địa phương nào sau đây?
+A. Sài Gòn.
+B. Hà Nội.
+C. Nghệ An.
+D. Đà Nẵng.",Nghệ An.,True,False,True,False,True,False
+128,1,"Trong giai đoạn 1939-1945, sự kiện lịch sử thế giới nào sau đây có ảnh hưởng đến Cách mạng Việt Nam?
+A. Tổ chức Thương mại Thế giới (WTO) được thành lập.
+B. Diễn đàn hợp tác Á-Âu (ASEM) được thành lập.
+C. Hiệp ước Thương mại tự do Bắc Mỹ (NAFTA) ra đời.
+D. Quân phiệt Nhật Bản bành trướng ở Đông Nam Á.",Quân phiệt Nhật Bản bành trướng ở Đông Nam Á.,True,False,True,False,True,False
+129,1,"Trong phong trào cách mạng 1930-1931 ở Việt Nam, các xô viết đã ra đời ở địa phương nào?",Nghệ An.,False,True,False,True,False,True
+130,1,"Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) chủ trương giúp đỡ cách mạng ở nước nào sau đây?
+A. Campuchia.
+B. Lào.
+C. Thụy Sĩ.
+D. Phần Lan.",Lào.,False,True,False,True,False,True
+131,1,"Trong giai đoạn (1939-1945), sự kiện lịch sử thế giới nào sau đây có ảnh hưởng đến cách mạng Việt Nam?
+A. Hiệp ước Thương mại tự do Bắc Mĩ (NAFTA) ra đời.
+B. Hiệp hội các quốc gia Đông Nam Á (ASEAN) ra đời.
+C. Diễn đàn hợp tác Á-Âu (ASEM) được thành lập.
+D. Liên Xô tham gia chiến tranh chống phát xít.",Liên Xô tham gia chiến tranh chống phát xít.,True,False,True,False,True,False
+132,0,"Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là đàn áp phong trào giải phóng dân tộc?
+A. Đức.
+B. Mĩ.
+C. Nhật Bản.
+D. Italia.",Mĩ.,True,False,True,False,True,False
+133,1,"Tính chất dân chủ của các xô viết ở Nghệ An và Hà Tĩnh (1930-1931) biểu hiện qua một trong những hoạt động nào sau đây?
+A. Thành lập chính quyền cách mạng của nhân dân, do nhân dân bầu ra.
+B. Xóa bỏ các giai cấp bóc lột, đưa công nông lên nắm chính quyền.
+C. Xóa bỏ quyền chiếm hữu ruộng đất của giai cấp địa chủ phong kiến.
+D. Thực hiện chính sách bảo đảm quyền lợi về văn hóa cho nhân dân.",Thực hiện chính sách bảo đảm quyền lợi về văn hóa cho nhân dân.,False,True,False,True,False,True
+134,0,"Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là đàn áp phong trào cộng sản quốc tế?
+A. Nhật Bản.
+B. Đức.
+C. Mĩ.
+D. Italia.",Mĩ.,True,False,True,False,True,False
+135,1,"Nội dung nào sau đây phản ảnh không đúng về phong trào cách mạng 1930-1931 ở Việt Nam?
+A. Chứng minh công nhân và nông dân đã đoàn kết trong đấu tranh.
+B. Mở ra kỉ nguyên nhân dân lao động làm chủ vận mệnh dân tộc.
+C. Khẳng định đường lối cách mạng của Đảng Cộng sản là đúng đắn.
+D. Khẳng định trong thực tiễn quyền lãnh đạo của giai cấp công nhân.",Mở ra kỉ nguyên nhân dân lao động làm chủ vận mệnh dân tộc.,False,True,False,True,False,True
+136,0,"Trong những năm 1945-1973, quốc gia nào sau đây triển khai chiến lược toàn cầu với một trong những mục tiêu là ngăn chặn ảnh hưởng của chủ nghĩa xã hội?
+A. Đức.
+B. Mĩ.
+C. Nhật Bản.
+D. Italia.",Mĩ.,True,False,True,False,True,False
+137,0,"Trong phong trào dân chủ 1936-1939, Nhân dân Việt Nam đã làm gì?","gửi yêu sách về dân sinh, dân chủ.",False,False,False,True,False,False
+138,0,"Trong hơn một năm kể từ ngày Cách mạng tháng Tám năm 1945 thành công, Nhân dân Việt Nam đã làm gì?",thực hiện phong trào xóa nạn mù chữ.,False,False,False,True,False,True
+139,0,"Đường lối đổi mới của Đảng Cộng sản Việt Nam (từ tháng 12-1986) có nội dung nào sau đây?
+A. Chỉ tập trung đổi mới về văn hóa.
+B. Chỉ đổi mới về tổ chức và tư tưởng.
+C. Chỉ tập trung đổi mới về chính trị.
+D. Đổi mới kinh tế là trọng tâm.",Đổi mới kinh tế là trọng tâm.,True,False,True,False,True,False
+140,0,"Trong phong trào giải phóng dân tộc 1939-1945, Nhân dân Việt Nam đã làm gì?",xây dựng căn cứ địa cách mạng.,False,False,False,False,False,False
+141,0,Luận cương chính trị (tháng 10-1930) của Đảng Cộng sản Đông Dương xác định?,nhiệm vụ cách mạng là đánh đổ phong kiến và đế quốc.,True,False,False,False,True,False
+142,1,"Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8-1945), Nhân dân Việt Nam đã thực hiện phong trào nào sau đây?
+A. Phá kho thóc, giải quyết nạn đói.
+B. Chấn hưng nội hóa, bài trừ ngoại hóa.
+C. Chống độc quyền cảng Sài Gòn.
+D. Chống độc quyền xuất cảng lúa gạo.","Phá kho thóc, giải quyết nạn đói.",False,False,True,False,True,False
+143,0,"Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đề ra chủ trương?",thành lập Mặt trận Việt Nam độc lập đồng minh.,False,False,False,False,False,False
+144,1,"Nội dung nào sau đây không phản ánh đúng bối cảnh lịch sử của phong trào cách mạng 1930-1931 ở Việt Nam?
+A. Nhật tiến hành cuộc đảo chính Pháp trên toàn Đông Dương.
+B. Pháp tăng cường khủng bố phong trào yêu nước Việt Nam.
+C. Việt Nam chịu tác động của cuộc khủng hoảng kinh tế 1929-1933.
+D. Mâu thuẫn giữa dân tộc Việt Nam với thực dân Pháp gay gắt.",Nhật tiến hành cuộc đảo chính Pháp trên toàn Đông Dương.,True,False,True,False,True,False
+145,1,"Theo quyết định của Hội nghị Ianta (tháng 2-1945), Liên Xô không được phân chia phạm vi ảnh hưởng ở địa bàn nào sau đây?
+A. Đông Béc-lin.
+B. Đông Âu.
+C. Đông Đức.
+D. Tây Âu.",Tây Âu.,True,False,True,False,True,False
+146,0,"Phong trào cách mạng 1930-1931, phong trào dân chủ 1936-1939 và phong trào giải phóng dân tộc 1939-1945 ở Việt Nam đều?",dựa vào lực lượng chính trị quần chúng.,False,False,False,False,False,False
+147,0,"Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2-1951) đánh dấu bước phát triển mới trong quá trình lãnh đạo cách mạng của Đảng, vì đã làm gì?",đề ra nhiệm vụ phát triển những cơ sở của chế độ mới để tiến lên chủ nghĩa xã hội.,True,False,False,True,False,False
+148,0,Sự ra đời của Hội Văn hóa Cứu quốc Việt Nam năm 1944 là một minh chứng cho?,sự thành công trong thực tế của chiến lược đại đoàn kết dân tộc.,False,False,False,False,False,False
+149,0,"Trong những năm 1945-1950, nhân dân Ấn Độ đấu tranh chống thực dân nào sau đây?
+A. Bồ Đào Nha.
+B. Anh.
+C. Tây Ban Nha.
+D. Bỉ.",Anh.,True,False,True,False,True,False
+150,1,"Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8-1945), Nhân dân Việt Nam đấu tranh chống kẻ thù nào sau đây?
+A. Phát xít Nhật.
+B. Thực dân Anh.
+C. Đế quốc Mĩ.
+D. Trung Hoa Dân quốc.",Trung Hoa Dân quốc.,False,True,False,True,False,True
+151,1,"Theo quyết định của Hội nghị I-an-ta (tháng 2-1945), Liên Xô không được phân chia phạm vi ảnh hưởng ở địa bàn nào sau đây?
+A. Đông Âu.
+B. Tây Âu.
+C. Đông Béc-lin.
+D. Đông Đức.",Tây Âu.,True,False,True,False,True,False
+152,1,"Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8-1945), Nhân dân Việt Nam thực hiện khẩu hiệu nào sau đây?
+A. Đánh đổ Trung Hoa Dân quốc.
+B. Đánh đổ thực dân Anh.
+C. Đánh đổ chính quyền Sài Gòn.
+D. Đánh đuổi phát xít Nhật.",Đánh đuổi phát xít Nhật.,True,False,True,False,True,False
+153,1,"Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8-1945), Đảng Cộng sản Đông Dương đề ra khẩu hiệu nào sau đây?
+A. Phá kho thóc, giải quyết nạn đói.
+B. Chấn hưng nội hóa, bài trừ ngoại hóa.
+C. Chống độc quyền xuất cảng lúa gạo.
+D. Chống độc quyền cảng Sài Gòn.","Phá kho thóc, giải quyết nạn đói.",True,False,True,False,True,False
+154,1,"Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đã quyết định?",thành lập Mặt trận Việt Nam độc lập đồng minh.,False,True,False,True,True,False
+155,0,Luận cương chính trị (tháng 10-1930) của Đảng Cộng sản Đông Dương xác định:?,lãnh đạo cách mạng là giai cấp công nhân.,False,False,False,False,False,False
+156,1,"Trong hơn một năm kể từ ngày Cách mạng tháng Tám năm 1945 thành công, Nhân dân Việt Nam đã:?",tiến hành giải quyết nạn đói.,False,True,False,False,False,True
+157,1,"Trong phong trào dân chủ 1936-1939, Nhân dân Việt Nam đã:?",biểu tình đưa yêu sách về dân sinh.,False,False,False,False,False,True
+158,1,"Trong phong trào giải phóng dân tộc 1939-1945, Nhân dân Việt Nam đã:?",xây dựng Mặt trận Việt Minh.,True,False,True,False,False,False
+159,0,"Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5-1941) đề ra chủ trương:?",tiếp tục tạm gác khẩu hiệu cách mạng ruộng đất.,False,False,False,False,False,False
+160,0,"Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2-1951) đánh dấu bước phát triển mới trong quá trình lãnh đạo cách mạng của Đảng, vì đã:?",khẳng định sứ mệnh của tổ chức chính trị cầm quyền trong kháng chiến.,False,True,False,True,False,False
+161,0,"Phong trào cách mạng 1930-1931, phong trào dân chủ 1936-1939 và phong trào giải phóng dân tộc 1939-1945 ở Việt Nam đều:?",đấu tranh chống lại kẻ thù của dân tộc.,True,False,True,False,True,False
+162,0,Sự ra đời của Hội Văn hóa Cứu quốc Việt Nam năm 1944 là một minh chứng cho:?,tinh thần dân tộc của những người hoạt động trên lĩnh vực văn hóa.,True,False,True,False,True,False
+163,0,"Trong hơn một năm kể từ ngày Cách mạng tháng Tám năm 1945 thành công, nhân dân Việt Nam đã làm gì?",tiến hành giải quyết nạn đói.,False,False,False,True,False,False
+164,1,"Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8-1945), nhân dân Việt Nam thực hiện khẩu hiệu nào sau đây?
+A. Đánh đổ chính quyền Sài Gòn.
+B. Đánh đổ Trung Hoa Dân quốc.
+C. Đánh đuổi phát xít Nhật.
+D. Đánh đổ thực dân Anh.",Đánh đuổi phát xít Nhật.,True,False,True,False,True,False
+165,0,"Trong phong trào giải phóng dân tộc 1939-1945, nhân dân Việt Nam đã làm gì?",xây dựng Mặt trận Việt Minh.,False,False,False,False,False,False
+166,1,"Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8-1945), Nhân dân Việt Nam đã thực hiện khẩu hiệu nào sau đây?
+A. Chống độc quyền cảng Sài Gòn.
+B. Phá kho thóc, giải quyết nạn đói.
+C. Chấn hưng nội hóa, bài trừ ngoại hóa.
+D. Chống độc quyền xuất cảng lúa gạo.",Chống độc quyền xuất cảng lúa gạo.,False,True,False,True,False,True
+167,0,"Trong phong trào giải phóng dân tộc 1939 - 1945, Nhân dân Việt Nam đã làm gì?",tiến hành tổng khởi nghĩa.,False,False,False,False,False,False
+168,1,"Trong khởi nghĩa từng phần (từ tháng 3 đến giữa tháng 8 - 1945), Đảng Cộng sản Đông Dương đề ra khẩu hiệu nào sau đây?
+A. Chống độc quyền xuất cảng lúa gạo.
+B. Chống độc quyền cảng Sài Gòn.
+C. Phá kho thóc, giải quyết nạn đói.
+D. Chấn hưng nội hóa, bài trừ ngoại hóa.","Phá kho thóc, giải quyết nạn đói.",True,False,True,False,True,False
+169,0,"Đường lối đổi mới của Đảng Cộng sản Việt Nam (từ tháng 12 - 1986) có nội dung nào sau đây?
+A. Chỉ tập trung đổi mới về văn hóa.
+B. Đổi mới kinh tế gắn liền với đổi mới chính trị.
+C. Chỉ đổi mới về tổ chức và tư tưởng.
+D. Chỉ tập trung đổi mới về chính trị.",Đổi mới kinh tế gắn liền với đổi mới chính trị.,True,False,True,False,True,False
+170,0,"Trong phong trào dân chủ 1936 - 1939, Nhân dân Việt Nam đã làm gì?",biểu tình đưa yêu sách về dân chủ.,False,True,False,False,False,False
+171,0,Luận cương chính trị (tháng 10 - 1930) của Đảng Cộng sản Đông Dương xác định?,nhiệm vụ cách mạng là đánh đổ phong kiến và đế quốc.,True,False,False,False,True,False
+172,1,"Theo quyết định của Hội nghị Ianta (tháng 2 - 1945), Liên Xô không được phân chia phạm vi ảnh hưởng ở địa bàn nào sau đây?
+A. Tây Á.
+B. Đông Âu.
+C. Đông Đức.
+D. Đông Béclin.",Tây Á.,False,False,True,False,True,False
+173,1,"Nội dung nào sau đây không phản ánh đúng bối cảnh lịch sử của phong trào cách mạng 1930 - 1931 ở Việt Nam?
+A. Việt Nam chịu tác động của cuộc khủng hoảng kinh tế 1929 - 1933.
+B. Pháp tăng cường khủng bố phong trào yêu nước Việt Nam.
+C. Nguyễn Ái Quốc đã về nước và trực tiếp lãnh đạo cách mạng.
+D. Mâu thuẫn giữa dân tộc Việt Nam với thực dân Pháp gay gắt.",Nguyễn Ái Quốc đã về nước và trực tiếp lãnh đạo cách mạng.,True,False,True,False,True,False
+174,0,"Để tập trung vào nhiệm vụ giải phóng dân tộc, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương (tháng 5 - 1941) đề ra chủ trương?",thành lập Mặt trận Việt Nam độc lập đồng minh.,True,False,True,False,False,True
+175,0,"Phong trào cách mạng 1930 - 1931, phong trào dân chủ 1936 - 1939 và phong trào giải phóng dân tộc 1939 - 1945 ở Việt Nam đều?",đấu tranh đòi các quyền lợi cho dân tộc.,True,False,True,False,True,False
+176,0,"Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (tháng 2 - 1951) đánh dấu bước phát triển mới trong quá trình lãnh đạo cách mạng của Đảng, vì đã làm gì?",hoàn chỉnh chủ trương giải quyết vấn đề dân tộc trong phạm vi từng nước ở Đông Dương.,False,True,False,True,False,False

@@ -586,7 +586,9 @@ def create_rag(
         fl_enable_neighborhood=not args.no_neighborhood,
         fl_enable_temporal_guard=not args.no_temporal_guard,
         fl_enable_event_desc_guard=not args.no_event_desc_guard,
-        fl_cra_v2=bool(args.cra_v2),
+        fl_tama=bool(args.tama),
+        fl_weighted_neighborhood=not getattr(args, "no_weighted_neighborhood", False),
+        fl_neighborhood_prior=float(getattr(args, "neighborhood_prior", 0.20)),
         enable_extraction_checkpoint=True,
         extraction_checkpoint_path=(
             str(extraction_checkpoint_path)
@@ -602,7 +604,7 @@ def format_metric(value) -> str:
 
 def _ndakg_label(metadata: dict) -> str:
     disabled = metadata.get("cra_ablation_disabled") or []
-    version_tag = "CRA-v2" if metadata.get("cra_v2") else "CRA"
+    version_tag = "TAMA" if metadata.get("tama") else "CRA"
     ablation_note = f", ablation: {', '.join(disabled)}" if disabled else ""
     return f"NDAKG ({version_tag}, shared-neighbor min={metadata['cra_min_shared_neighbors']}{ablation_note})"
 
@@ -801,6 +803,7 @@ def replay_graph_from_checkpoint(
     enable_fuzzy_logic: bool,
     args,
 ) -> None:
+    from tama import TAMAEntityAligner
     from minirag.fuzzy_alignment import FloraEntityAligner
     from minirag.kg.networkx_impl import NetworkXStorage
     from minirag.operate import _merge_edges_then_upsert, _merge_nodes_then_upsert
@@ -813,7 +816,9 @@ def replay_graph_from_checkpoint(
         "fl_enable_neighborhood": not args.no_neighborhood,
         "fl_enable_temporal_guard": not args.no_temporal_guard,
         "fl_enable_event_desc_guard": not args.no_event_desc_guard,
-        "fl_cra_v2": bool(args.cra_v2),
+        "fl_tama": bool(args.tama),
+        "fl_weighted_neighborhood": not getattr(args, "no_weighted_neighborhood", False),
+        "fl_neighborhood_prior": float(getattr(args, "neighborhood_prior", 0.20)),
         "tiktoken_model_name": "gpt-4o-mini",
         "entity_summary_to_max_tokens": 500,
     }
@@ -824,7 +829,8 @@ def replay_graph_from_checkpoint(
 
     async def _replay() -> None:
         if enable_fuzzy_logic:
-            aligner = FloraEntityAligner(
+            aligner_cls = TAMAEntityAligner if args.tama else FloraEntityAligner
+            aligner = aligner_cls(
                 global_config=global_config,
                 embedding_func=None,
                 thres_sim=args.threshold,
@@ -862,19 +868,33 @@ def replay_graph_from_checkpoint(
     _run_coro(_replay())
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(
-        description=(
+def main(
+    argv: list[str] | None = None,
+    forced_tama: bool | None = None,
+    prog: str | None = None,
+    default_run_prefix: str = "",
+) -> None:
+    if forced_tama is True:
+        desc = (
+            "Run entity-dedup evaluation with MiniRAG and TAMA (tama.TAMAEntityAligner)."
+        )
+    elif forced_tama is False:
+        desc = (
+            "Run entity-dedup evaluation with MiniRAG and NDAKG CRA v1 "
+            "(minirag.fuzzy_alignment.FloraEntityAligner)."
+        )
+    else:
+        desc = (
             "Index the entity-evaluation paragraphs with MiniRAG and NDAKG/CRA, "
             "then compare graph nodes against the curated gold entity inventory."
         )
-    )
+    parser = argparse.ArgumentParser(prog=prog, description=desc)
     parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
     parser.add_argument("--gold-entities", type=Path, default=DEFAULT_GOLD)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument(
         "--run-id",
-        default=datetime.now().strftime("%Y%m%d-%H%M%S"),
+        default=f"{default_run_prefix}{datetime.now().strftime('%Y%m%d-%H%M%S')}",
         help="Unique subdirectory name; existing runs are never overwritten.",
     )
     parser.add_argument(
@@ -977,16 +997,41 @@ def main() -> None:
             "calling LLM, Ollama embeddings, or VDB indexing."
         ),
     )
-    parser.add_argument(
-        "--cra-v2",
-        action="store_true",
-        help=(
-            "Enable opt-in CRA-v2 rules: NONE/UNKNOWN filtering, symmetric Jaccard "
-            "identity similarity with PERSON title stripping, guarded complete-linkage "
-            "local clustering, and deterministic best-match alignment."
-        ),
-    )
-    args = parser.parse_args()
+    if forced_tama is None:
+        parser.add_argument(
+            "--tama",
+            dest="tama",
+            action="store_true",
+            help=(
+                "Enable TAMA rules: NONE/UNKNOWN filtering, symmetric Jaccard "
+                "identity similarity with PERSON title stripping, guarded complete-linkage "
+                "local clustering, weighted neighborhood, and deterministic best-match alignment."
+            ),
+        )
+    if forced_tama is not False:
+        parser.add_argument(
+            "--no-weighted-neighborhood",
+            action="store_true",
+            help="TAMA ablation: use unweighted containment neighborhood instead of Adamic-Adar.",
+        )
+        parser.add_argument(
+            "--neighborhood-prior",
+            type=float,
+            default=0.20,
+            help="TAMA Adamic-Adar hub-damping denominator prior (default: 0.20).",
+        )
+    args = parser.parse_args(argv)
+    if forced_tama is False:
+        args.tama = False
+        args.no_weighted_neighborhood = False
+        args.neighborhood_prior = 0.20
+    elif forced_tama is True:
+        args.tama = True
+
+    if forced_tama is True:
+        print("[TAMA] Running evaluation with tama.TAMAEntityAligner")
+    elif forced_tama is False:
+        print("[CRA v1] Running evaluation with minirag.fuzzy_alignment.FloraEntityAligner")
 
     if args.replay_graph_only:
         if args.extraction_checkpoint is None or not args.extraction_checkpoint.is_file():
@@ -1046,6 +1091,8 @@ def main() -> None:
         ablation_disabled.append("no-temporal-guard")
     if args.no_event_desc_guard:
         ablation_disabled.append("no-event-desc-guard")
+    if args.tama and getattr(args, "no_weighted_neighborhood", False):
+        ablation_disabled.append("no-weighted-neighborhood")
 
     metadata = {
         "source_csv": portable_path(args.source),
@@ -1073,7 +1120,15 @@ def main() -> None:
         "cra_enable_neighborhood": not args.no_neighborhood,
         "cra_enable_temporal_guard": not args.no_temporal_guard,
         "cra_enable_event_desc_guard": not args.no_event_desc_guard,
-        "cra_v2": bool(args.cra_v2),
+        "tama": bool(args.tama),
+        **(
+            {
+                "tama_weighted_neighborhood": not getattr(args, "no_weighted_neighborhood", False),
+                "tama_neighborhood_prior": float(getattr(args, "neighborhood_prior", 0.20)),
+            }
+            if args.tama
+            else {}
+        ),
         "cra_ablation_disabled": ablation_disabled,
         "cra_event_description_min_shared_tokens": (
             MIN_EVENT_DESCRIPTION_SHARED_TOKENS
@@ -1174,8 +1229,9 @@ def main() -> None:
             "skipping indexing and re-evaluating..."
         )
     elif args.replay_graph_only:
+        cra_tag = "TAMA" if args.tama else "CRA (v1)"
         print(
-            f"\n[ndakg] Replaying {len(replay_chunks)} extracted chunks with CRA from "
+            f"\n[ndakg] Replaying {len(replay_chunks)} extracted chunks with {cra_tag} from "
             f"{shared_checkpoint_path} (no LLM/Ollama)..."
         )
         replay_graph_from_checkpoint(

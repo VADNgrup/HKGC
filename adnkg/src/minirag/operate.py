@@ -748,12 +748,28 @@ async def extract_entities(
     # 2. KG merging with fuzzy logic
     enable_fl = global_config.get("enable_fuzzy_logic", False)
     if enable_fl:
-        from .fuzzy_alignment import FloraEntityAligner
-        aligner = FloraEntityAligner(
-            global_config=global_config,
-            embedding_func=global_config.get("embedding_func"),
-        )
-        print("Using FLORA fuzzy logic node alignment to reduce duplicate nodes...")
+        if global_config.get("fl_tama", False):
+            import sys
+            from pathlib import Path
+
+            src_root = str(Path(__file__).resolve().parents[1])
+            if src_root not in sys.path:
+                sys.path.insert(0, src_root)
+            from tama import TAMAEntityAligner
+
+            aligner = TAMAEntityAligner(
+                global_config=global_config,
+                embedding_func=global_config.get("embedding_func"),
+            )
+            print("Using TAMA node alignment to reduce duplicate nodes...")
+        else:
+            from .fuzzy_alignment import FloraEntityAligner
+
+            aligner = FloraEntityAligner(
+                global_config=global_config,
+                embedding_func=global_config.get("embedding_func"),
+            )
+            print("Using FLORA fuzzy logic node alignment to reduce duplicate nodes...")
         # Sequential queue logic for small KG alignment
         for result in results:
             if isinstance(result, Exception) or not result:
