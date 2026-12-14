@@ -54,7 +54,10 @@ m4/lt~obsolete.m4
 Makefile
 
 *.pyc
-adnkg/src/.env
+.env
+.env.*
+.venv/
+.venv*/
 __pycache__/
 
 # Local-only thesis, skills, visual demos, check logs & heavy caches

@@ -48,10 +48,10 @@ python src/reproduce/run_vnh3045_qna_eval.py --stage all
 
 | Script | Generated Figure | Target Path |
 | :--- | :--- | :--- |
-| [`draw_tama_pipeline.py`](./draw_tama_pipeline.py) | TAMA 4-stage architecture overview (`Figure 2.1`) | [`tama_pipeline_overview.pdf`](../../../Thesis2026_Ngo_Thi_Tam/thesis-Tam/figs/tama_pipeline_overview.pdf) |
-| [`plot_localgraph_en.py`](./plot_localgraph_en.py) | Before/After node merge diagram (`Figure 2.2`) | [`localgraph.pdf`](../../../Thesis2026_Ngo_Thi_Tam/thesis-Tam/figs/localgraph.pdf) |
-| [`plot_vnxxe_distribution_en.py`](./plot_vnxxe_distribution_en.py) | VNXXE entity & mention distribution (`Figure 3.3`, English) | [`vnh_distribution_en.pdf`](../../../Thesis2026_Ngo_Thi_Tam/thesis-Tam/figs/vnh_distribution_en.pdf) |
-| [`plot_tama_sensitivity.py`](./plot_tama_sensitivity.py) | Hyperparameter sensitivity trade-off & grid (`Figure 4.1`) | [`tama_hyperparam_sensitivity.pdf`](../../../Thesis2026_Ngo_Thi_Tam/thesis-Tam/figs/tama_hyperparam_sensitivity.pdf) |
+| [`draw_tama_pipeline.py`](./draw_tama_pipeline.py) | TAMA 4-stage architecture overview (`Figure 2.1`) | `tama_pipeline_overview.pdf` |
+| [`plot_localgraph_en.py`](./plot_localgraph_en.py) | Before/After node merge diagram (`Figure 2.2`) | `localgraph.pdf` |
+| [`plot_vnxxe_distribution_en.py`](./plot_vnxxe_distribution_en.py) | VNXXE entity & mention distribution (`Figure 3.3`, English) | `vnh_distribution_en.pdf` |
+| [`plot_tama_sensitivity.py`](./plot_tama_sensitivity.py) | Hyperparameter sensitivity trade-off & grid (`Figure 4.1`) | `tama_hyperparam_sensitivity.pdf` |
 
 ---
 
